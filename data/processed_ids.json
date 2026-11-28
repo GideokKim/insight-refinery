@@ -4536,6 +4536,11 @@
       "title": "woman evicted after landlord s ai assistant told her she could delay rent",
       "url": "drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
     },
+    "rss:https://news.ycombinator.com/item?id=50680168": {
+      "at": "2026-11-28T18:57:26.441975+00:00",
+      "title": "donald knuth suspends error bounties due to an influx of ai generated reports",
+      "url": "cs.stanford.edu/~knuth/moratorium.html"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6486,6 +6491,11 @@
       "at": "2026-11-28T00:32:46.347660+00:00",
       "title": "datasette mcp 0 4",
       "url": "simonwillison.net/2026/Nov/27/datasette-mcp"
+    },
+    "rss:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+      "at": "2026-11-28T18:57:26.441938+00:00",
+      "title": "code driven ai illustrations are more useful than images from dedicated image models",
+      "url": "simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
     },
     "rss:https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
       "at": "2026-11-03T12:48:49.199095+00:00",
@@ -11931,10 +11941,20 @@
       "title": "s p considers nvidia credit downgrade over governance and key man risks",
       "url": "techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks"
     },
+    "rss:https://techcrunch.com/?p=3192694": {
+      "at": "2026-11-28T18:57:26.442018+00:00",
+      "title": "sakana ai s ceo says its homegrown models are about more than japan s national security",
+      "url": "techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
+    },
     "rss:https://techcrunch.com/?p=3192803": {
       "at": "2026-11-26T20:10:50.347279+00:00",
       "title": "nvidia hits pause on chip shipments to southeast asia",
       "url": "techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+    },
+    "rss:https://techcrunch.com/?p=3192854": {
+      "at": "2026-11-28T18:57:26.441994+00:00",
+      "title": "openai s new countersuit accuses apple of unlawfully pressuring vendors",
+      "url": "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22276,6 +22296,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-11-28T10:26:54.534571+00:00",
+  "updated_at": "2026-11-28T18:57:26.442068+00:00",
   "version": 2
 }
