@@ -4536,6 +4536,11 @@
       "title": "woman evicted after landlord s ai assistant told her she could delay rent",
       "url": "drmahfouz.substack.com/p/woman-evicted-after-landlords-ai"
     },
+    "rss:https://news.ycombinator.com/item?id=50677861": {
+      "at": "2026-11-29T10:23:24.531578+00:00",
+      "title": "why stop at emacs native apps you or an ai reprogram in clojure while they run",
+      "url": "github.com/RiccardoSottini/AffrescoUI"
+    },
     "rss:https://news.ycombinator.com/item?id=50680168": {
       "at": "2026-11-28T18:57:26.441975+00:00",
       "title": "donald knuth suspends error bounties due to an influx of ai generated reports",
@@ -22306,6 +22311,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-11-29T01:14:55.448422+00:00",
+  "updated_at": "2026-11-29T10:23:24.531683+00:00",
   "version": 2
 }
