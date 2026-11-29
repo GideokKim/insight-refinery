@@ -6497,6 +6497,11 @@
       "title": "code driven ai illustrations are more useful than images from dedicated image models",
       "url": "simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
     },
+    "rss:https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": {
+      "at": "2026-11-29T01:14:55.448381+00:00",
+      "title": "datasette charts pie 0 1a0",
+      "url": "simonwillison.net/2026/Nov/28/datasette-charts-pie"
+    },
     "rss:https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location/": {
       "at": "2026-11-03T12:48:49.199095+00:00",
       "title": "i discovered a sound that leaks your exact location and it s everywhere youtube",
@@ -11955,6 +11960,11 @@
       "at": "2026-11-28T18:57:26.441994+00:00",
       "title": "openai s new countersuit accuses apple of unlawfully pressuring vendors",
       "url": "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+    },
+    "rss:https://techcrunch.com/?p=3192857": {
+      "at": "2026-11-29T01:14:55.448329+00:00",
+      "title": "anthropic denies that claude is trained to sabotage work",
+      "url": "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22296,6 +22306,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-11-28T18:57:26.442068+00:00",
+  "updated_at": "2026-11-29T01:14:55.448422+00:00",
   "version": 2
 }

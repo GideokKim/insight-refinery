@@ -1,28 +1,5 @@
 {
   "version": 1,
-  "last_sent_at": "2026-11-28T00:32:43.817049+00:00",
-  "items": [
-    {
-      "raw": {
-        "source": "Simon Willison",
-        "source_type": "rss",
-        "external_id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "author": null,
-        "published_at": "2026-11-28T17:45:40+00:00"
-      },
-      "insight": {
-        "title_ko": "코드 기반 AI 일러스트레이션의 실무적 효용성",
-        "summary_ko": [
-          "최신 프론티어 LLM은 뛰어난 시각적 추론 능력을 바탕으로 텍스트 기반의 코드 및 SVG 일러스트를 생성합니다.",
-          "코드로 생성된 이미지는 텍스트-이미지 모델과 달리 폰트, 레이어, 요소를 직접 수정하기 용이합니다.",
-          "이러한 코드 기반 접근은 게임 에셋 제작이나 포스터 디자인 등에서 높은 수정 유연성을 제공합니다."
-        ],
-        "category": "LLM",
-        "importance": 4
-      },
-      "provider": "gemini"
-    }
-  ]
+  "last_sent_at": "2026-11-29T01:14:54.230382+00:00",
+  "items": []
 }
