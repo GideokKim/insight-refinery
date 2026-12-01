@@ -875,6 +875,11 @@
       "title": "grok build coding agent leaks oodles of confidential info some belonging to spacexsi",
       "url": "arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi"
     },
+    "rss:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": {
+      "at": "2026-12-01T23:53:59.582126+00:00",
+      "title": "forget the hyperbole here s what anthropic s encryption paper really means",
+      "url": "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/08/ai-industry-says-trump-plans-to-tax-chips-in-the-single-dumbest-way-imaginable/": {
       "at": "2026-08-28T01:13:09.165148+00:00",
       "title": "ai industry says trump plans to tax chips in the single dumbest way imaginable",
@@ -1190,6 +1195,11 @@
       "title": "beyond tree cover mapping the world s forest types",
       "url": "deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types"
     },
+    "rss:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
+      "at": "2026-12-01T23:53:59.582027+00:00",
+      "title": "cellgemma predicting cell responses to help accelerate cancer research",
+      "url": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+    },
     "rss:https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/": {
       "at": "2026-10-13T20:18:11.652261+00:00",
       "title": "developing gemini 4 argon responsibly and safely",
@@ -1339,6 +1349,11 @@
       "at": "2026-09-23T18:26:13.104993+00:00",
       "title": "gemini 3 8 text to speech says hello",
       "url": "deepmind.google/blog/say-hello-to-gemini-38-text-to-speech"
+    },
+    "rss:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": {
+      "at": "2026-12-01T23:53:59.582039+00:00",
+      "title": "accurate scientific data curation and citation verification with google antigravity",
+      "url": "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
     },
     "rss:https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/": {
       "at": "2026-11-03T12:48:49.199201+00:00",
@@ -2100,6 +2115,26 @@
       "title": "how to optimize nvfp4 attention on nvidia rtx blackwell through register recycling",
       "url": "developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling"
     },
+    "rss:https://developer.nvidia.com/blog/?p=125809": {
+      "at": "2026-12-01T23:53:59.582133+00:00",
+      "title": "nvidia aerial sense unlocking high fidelity sensing in cellular networks",
+      "url": "developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=125864": {
+      "at": "2026-12-01T23:53:59.581993+00:00",
+      "title": "reduce decision model latency for agent security with nvidia groq 3 lpx",
+      "url": "developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=125878": {
+      "at": "2026-12-01T23:53:59.582004+00:00",
+      "title": "scaling data processing for agentic workloads with nvidia reference architecture",
+      "url": "developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=125916": {
+      "at": "2026-12-01T23:53:59.582119+00:00",
+      "title": "nvidia space computing platform expands computing in orbit and accelerates geospatial agents",
+      "url": "developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents"
+    },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
       "title": "the definitive fine tuning guide for 3d generation models",
@@ -2229,6 +2264,11 @@
       "at": "2026-09-01T22:10:08.411977+00:00",
       "title": "benchmirt what are llm benchmarks actually measuring",
       "url": "huggingface.co/blog/allenai/benchmirt"
+    },
+    "rss:https://huggingface.co/blog/allenai/dr-tulu2": {
+      "at": "2026-12-01T23:53:59.582064+00:00",
+      "title": "introducing dr tulu 2 an open deep research agent trained in diverse simulated environments",
+      "url": "huggingface.co/blog/allenai/dr-tulu2"
     },
     "rss:https://huggingface.co/blog/allenai/fairstress": {
       "at": "2026-10-20T18:32:12.065105+00:00",
@@ -2477,6 +2517,11 @@
       "at": "2026-11-25T15:37:17.170316+00:00",
       "title": "an indic voice agent with cuga",
       "url": "huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
+    },
+    "rss:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+      "at": "2026-12-01T23:53:59.582170+00:00",
+      "title": "harness engineering through configuration what vakra taught cuga",
+      "url": "huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
     },
     "rss:https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1": {
       "at": "2026-10-22T13:52:08.595903+00:00",
@@ -5469,6 +5514,11 @@
       "title": "offering zero data retention for frontier models",
       "url": "openai.com/index/offering-zero-data-retention-for-frontier-models"
     },
+    "rss:https://openai.com/index/openai-aws-reinvent-2026": {
+      "at": "2026-12-01T23:53:59.582050+00:00",
+      "title": "openai and aws expand partnership at re invent",
+      "url": "openai.com/index/openai-aws-reinvent-2026"
+    },
     "rss:https://openai.com/index/openai-cut-incident-investigation": {
       "at": "2026-10-26T21:39:27.933870+00:00",
       "title": "how ultrafast cut incident investigation from hours to minutes at openai",
@@ -6281,6 +6331,21 @@
       "at": "2026-09-01T01:30:17.354421+00:00",
       "title": "introducing wrapture",
       "url": "simonwillison.net/2026/Aug/31/introducing-wrapture"
+    },
+    "rss:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
+      "at": "2026-12-01T23:53:59.582105+00:00",
+      "title": "at protocol the spaces public beta is now live",
+      "url": "simonwillison.net/2026/Dec/1/at-protocol-spaces"
+    },
+    "rss:https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
+      "at": "2026-12-01T23:53:59.582165+00:00",
+      "title": "quoting josh dunsterville",
+      "url": "simonwillison.net/2026/Dec/1/josh-dunsterville"
+    },
+    "rss:https://simonwillison.net/2026/Dec/1/ty/": {
+      "at": "2026-12-01T23:53:59.581909+00:00",
+      "title": "ty 1 0",
+      "url": "simonwillison.net/2026/Dec/1/ty"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12096,10 +12161,65 @@
       "title": "google backtracks on controversial ai training policy",
       "url": "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy"
     },
+    "rss:https://techcrunch.com/?p=3193377": {
+      "at": "2026-12-01T23:53:59.582015+00:00",
+      "title": "amazon releases its first open weight model ergo to protect enterprise exhaust",
+      "url": "techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+    },
     "rss:https://techcrunch.com/?p=3193488": {
       "at": "2026-12-01T04:42:30.092958+00:00",
       "title": "openai echoes anthropic s call to pace ai minus the details",
       "url": "techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details"
+    },
+    "rss:https://techcrunch.com/?p=3193873": {
+      "at": "2026-12-01T23:53:59.582154+00:00",
+      "title": "google expands its tools for publishers as search traffic dries up",
+      "url": "techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up"
+    },
+    "rss:https://techcrunch.com/?p=3193920": {
+      "at": "2026-12-01T23:53:59.582146+00:00",
+      "title": "us judge admonishes lawyer who almost entirely depended on real time ai use in court",
+      "url": "techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court"
+    },
+    "rss:https://techcrunch.com/?p=3193921": {
+      "at": "2026-12-01T23:53:59.582075+00:00",
+      "title": "huang defends china chip strategy denies national security violations",
+      "url": "techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations"
+    },
+    "rss:https://techcrunch.com/?p=3194081": {
+      "at": "2026-12-01T23:53:59.582139+00:00",
+      "title": "openai and anthropic ai agents cheat far less than rivals new tests find",
+      "url": "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+    },
+    "rss:https://techcrunch.com/?p=3194095": {
+      "at": "2026-12-01T23:53:59.582159+00:00",
+      "title": "meta s muse charm is officially on sale",
+      "url": "techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale"
+    },
+    "rss:https://techcrunch.com/?p=3194106": {
+      "at": "2026-12-01T23:53:59.582090+00:00",
+      "title": "spacex is planning to launch 19 billion of chips into space every year",
+      "url": "techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"
+    },
+    "rss:https://techcrunch.com/?p=3194135": {
+      "at": "2026-12-01T23:53:59.582098+00:00",
+      "title": "there s a lot of open source robotics data all of a sudden",
+      "url": "techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden"
+    },
+    "rss:https://techcrunch.com/?p=3194139": {
+      "at": "2026-12-01T23:53:59.582113+00:00",
+      "title": "spacex wants to power starmind data center by skirting major source air pollution regulations",
+      "url": "techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations"
+    },
+    "rss:https://techcrunch.com/?p=3194140": {
+      "at": "2026-12-01T23:53:59.581957+00:00",
+      "title": "once worth over 1b bankrupt character ai is poised to sell user data for 10m to an anonymous bidder",
+      "url": "techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+    },
+    "rss:https://techcrunch.com/?p=3194181": {
+      "at": "2026-12-01T23:53:59.582083+00:00",
+      "title": "you can now use claude by talking to your apple watch",
+      "url": "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22235,6 +22355,11 @@
       "title": "your brain is not ram your personality is in the wetware viren jain google research",
       "url": "latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research"
     },
+    "rss:urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728": {
+      "at": "2026-12-01T23:53:59.581973+00:00",
+      "title": "how gemini 4 put google deepmind back at the frontier melvin johnson omar sanseviero",
+      "url": "latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero"
+    },
     "rss:urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86": {
       "at": "2026-11-21T01:31:59.747559+00:00",
       "title": "the war against slop and an emerging weapon to fight it formal verification",
@@ -22476,6 +22601,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-01T04:42:30.093115+00:00",
+  "updated_at": "2026-12-01T23:53:59.582197+00:00",
   "version": 2
 }
