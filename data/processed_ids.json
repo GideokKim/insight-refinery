@@ -435,6 +435,11 @@
       "title": "what s going on with the riemann hypothesis",
       "url": "arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis"
     },
+    "rss:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
+      "at": "2026-12-03T00:29:55.425202+00:00",
+      "title": "google reveals gemini 4 live and gemini 4 live translate with a major speed boost",
+      "url": "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+    },
     "rss:https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/": {
       "at": "2026-08-25T14:38:26.133930+00:00",
       "title": "apple s new desktop computers are designed specifically for local ai development",
@@ -2120,6 +2125,16 @@
       "title": "nvidia aerial sense unlocking high fidelity sensing in cellular networks",
       "url": "developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks"
     },
+    "rss:https://developer.nvidia.com/blog/?p=125834": {
+      "at": "2026-12-03T00:29:55.425224+00:00",
+      "title": "boost protein expression and predict variant effects with codonfm 5b",
+      "url": "developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=125849": {
+      "at": "2026-12-03T00:29:55.425279+00:00",
+      "title": "run low latency quantum workloads on nvidia groq 3 lpx",
+      "url": "developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx"
+    },
     "rss:https://developer.nvidia.com/blog/?p=125864": {
       "at": "2026-12-01T23:53:59.581993+00:00",
       "title": "reduce decision model latency for agent security with nvidia groq 3 lpx",
@@ -2245,6 +2260,11 @@
       "title": "autosynthdata generating training data for enterprise agents",
       "url": "huggingface.co/blog/ServiceNow-AI/autosynthdata"
     },
+    "rss:https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+      "at": "2026-12-03T00:29:55.425423+00:00",
+      "title": "eva bench goes multilingual what english scores don t tell you",
+      "url": "huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
     "rss:https://huggingface.co/blog/agent-intrusion-technical-timeline": {
       "at": "2026-08-19T17:19:19.683244+00:00",
       "title": "anatomy of a frontier lab agent intrusion a technical timeline of the july 2026 incident",
@@ -2289,6 +2309,11 @@
       "at": "2026-10-23T18:22:51.539112+00:00",
       "title": "litpivot developing research ideas through dynamic contextualization within the literature landscape",
       "url": "huggingface.co/blog/allenai/litpivot"
+    },
+    "rss:https://huggingface.co/blog/allenai/molmoweb2": {
+      "at": "2026-12-03T00:29:55.425264+00:00",
+      "title": "introducing molmoweb 2 advancing open visual web agents with reinforcement learning",
+      "url": "huggingface.co/blog/allenai/molmoweb2"
     },
     "rss:https://huggingface.co/blog/allenai/novelty-bench": {
       "at": "2026-10-27T21:20:39.162511+00:00",
@@ -4641,6 +4666,36 @@
       "title": "crowdgpt a collaboratively trained ai",
       "url": "crowdgpt.net/"
     },
+    "rss:https://news.ycombinator.com/item?id=50727922": {
+      "at": "2026-12-03T00:29:55.425448+00:00",
+      "title": "the bitter lesson ate your ai factory",
+      "url": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory"
+    },
+    "rss:https://news.ycombinator.com/item?id=50729515": {
+      "at": "2026-12-03T00:29:55.425480+00:00",
+      "title": "objections to ai",
+      "url": "eugenrochko.com/robots"
+    },
+    "rss:https://news.ycombinator.com/item?id=50729675": {
+      "at": "2026-12-03T00:29:55.425433+00:00",
+      "title": "gamemaker adopts godot s ai policy hoping to establish consistency",
+      "url": "gamemaker.io/en/blog/gamemaker-ai-contributions"
+    },
+    "rss:https://news.ycombinator.com/item?id=50730923": {
+      "at": "2026-12-03T00:29:55.425472+00:00",
+      "title": "ai prepping for the medium term",
+      "url": "anil.recoil.org/notes/ai-prepping"
+    },
+    "rss:https://news.ycombinator.com/item?id=50733215": {
+      "at": "2026-12-03T00:29:55.425401+00:00",
+      "title": "ai adoption is an org design problem",
+      "url": "cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+    },
+    "rss:https://news.ycombinator.com/item?id=50736464": {
+      "at": "2026-12-03T00:29:55.425371+00:00",
+      "title": "post quantum wireguard wireguard v2 ongoing ai discoveries and so forth",
+      "url": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -4685,6 +4740,11 @@
       "at": "2026-11-24T19:32:16.719135+00:00",
       "title": "how intentful uses dots to make more time for growth",
       "url": "openai.com/business/customer-stories/intentful-dots"
+    },
+    "rss:https://openai.com/business/customer-stories/leave-a-nest": {
+      "at": "2026-12-03T00:29:55.425463+00:00",
+      "title": "how leave a nest s cio caught an outdated slide with his dot",
+      "url": "openai.com/business/customer-stories/leave-a-nest"
     },
     "rss:https://openai.com/business/customer-stories/revolut": {
       "at": "2026-11-17T14:27:01.811130+00:00",
@@ -5867,6 +5927,11 @@
       "title": "the defender s window",
       "url": "openai.com/index/the-defenders-window"
     },
+    "rss:https://openai.com/index/the-demand-for-frontier-intelligence": {
+      "at": "2026-12-03T00:29:55.425394+00:00",
+      "title": "the demand for frontier intelligence",
+      "url": "openai.com/index/the-demand-for-frontier-intelligence"
+    },
     "rss:https://openai.com/index/the-den-family-social": {
       "at": "2026-10-01T23:55:08.084347+00:00",
       "title": "the den frees up 10 15 hours a week to grow with chatgpt work",
@@ -6346,6 +6411,16 @@
       "at": "2026-12-01T23:53:59.581909+00:00",
       "title": "ty 1 0",
       "url": "simonwillison.net/2026/Dec/1/ty"
+    },
+    "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
+      "at": "2026-12-03T00:29:55.425357+00:00",
+      "title": "datasette charts datasette advent day 2",
+      "url": "simonwillison.net/2026/Dec/2/datasette-charts"
+    },
+    "rss:https://simonwillison.net/2026/Dec/2/datasette/": {
+      "at": "2026-12-03T00:29:55.425456+00:00",
+      "title": "datasette 1 0a47",
+      "url": "simonwillison.net/2026/Dec/2/datasette"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12171,6 +12246,11 @@
       "title": "openai echoes anthropic s call to pace ai minus the details",
       "url": "techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details"
     },
+    "rss:https://techcrunch.com/?p=3193596": {
+      "at": "2026-12-03T00:29:55.425293+00:00",
+      "title": "aws is making anthropic claude available on premises for the first time",
+      "url": "techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"
+    },
     "rss:https://techcrunch.com/?p=3193873": {
       "at": "2026-12-01T23:53:59.582154+00:00",
       "title": "google expands its tools for publishers as search traffic dries up",
@@ -12186,10 +12266,20 @@
       "title": "huang defends china chip strategy denies national security violations",
       "url": "techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations"
     },
+    "rss:https://techcrunch.com/?p=3193981": {
+      "at": "2026-12-03T00:29:55.425416+00:00",
+      "title": "instagram cracks down on undisclosed realistic ai generated content",
+      "url": "techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content"
+    },
     "rss:https://techcrunch.com/?p=3194081": {
       "at": "2026-12-01T23:53:59.582139+00:00",
       "title": "openai and anthropic ai agents cheat far less than rivals new tests find",
       "url": "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+    },
+    "rss:https://techcrunch.com/?p=3194090": {
+      "at": "2026-12-03T00:29:55.425341+00:00",
+      "title": "sequoia index and bessemer back ora s 75m bet to make the web ready for ai agents",
+      "url": "techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents"
     },
     "rss:https://techcrunch.com/?p=3194095": {
       "at": "2026-12-01T23:53:59.582159+00:00",
@@ -12220,6 +12310,41 @@
       "at": "2026-12-01T23:53:59.582083+00:00",
       "title": "you can now use claude by talking to your apple watch",
       "url": "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+    },
+    "rss:https://techcrunch.com/?p=3194268": {
+      "at": "2026-12-03T00:29:55.425328+00:00",
+      "title": "motional goes driverless in las vegas",
+      "url": "techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas"
+    },
+    "rss:https://techcrunch.com/?p=3194280": {
+      "at": "2026-12-03T00:29:55.425441+00:00",
+      "title": "openai rolls out dots agent to chatgpt plus",
+      "url": "techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
+    },
+    "rss:https://techcrunch.com/?p=3194281": {
+      "at": "2026-12-03T00:29:55.425311+00:00",
+      "title": "ambani s jio takes aim at the us enterprise ai market in 480m venture with accenture",
+      "url": "techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture"
+    },
+    "rss:https://techcrunch.com/?p=3194377": {
+      "at": "2026-12-03T00:29:55.425408+00:00",
+      "title": "ai software factories still need human help says sonar ceo tariq shaukat",
+      "url": "techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat"
+    },
+    "rss:https://techcrunch.com/?p=3194381": {
+      "at": "2026-12-03T00:29:55.425382+00:00",
+      "title": "bernie sanders declares ai a national emergency and calls upon congress to prevent a catastrophe for humanity",
+      "url": "techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity"
+    },
+    "rss:https://techcrunch.com/?p=3194388": {
+      "at": "2026-12-03T00:29:55.425241+00:00",
+      "title": "nvidia ceo jensen huang s hearing in a word yikes",
+      "url": "techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+    },
+    "rss:https://techcrunch.com/?p=3194462": {
+      "at": "2026-12-03T00:29:55.425157+00:00",
+      "title": "perplexity caught an autonomous ai hacker trying to steal tokens",
+      "url": "techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22601,6 +22726,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-01T23:53:59.582197+00:00",
+  "updated_at": "2026-12-03T00:29:55.425515+00:00",
   "version": 2
 }
