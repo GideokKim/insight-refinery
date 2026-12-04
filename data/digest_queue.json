@@ -265,6 +265,204 @@
         "importance": 4
       },
       "provider": "groq"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+        "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "author": "Basil Chatha",
+        "published_at": "2026-12-04T19:48:56+00:00"
+      },
+      "insight": {
+        "title_ko": "Anthropic의 15억 달러 AI 서비스 기업 투자",
+        "summary_ko": [
+          "Anthropic과 사모펀드들이 15억 달러를 투자해 설립한 AI 서비스 기업 Ode의 비즈니스 모델을 다룬다.",
+          "Ode는 별도의 플랫폼 구축 대신 모델 자체를 플랫폼으로 활용하며 대기업의 복잡한 AI 전환 작업을 수행한다.",
+          "모델 활용 능력이 중요해짐에 따라 기존의 시간제 청구 방식 서비스 기업들이 위기를 맞이하고 있다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+        "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "author": "Latent.Space",
+        "published_at": "2026-12-04T18:24:42+00:00"
+      },
+      "insight": {
+        "title_ko": "Artificial Analysis v5 리더보드 개편",
+        "summary_ko": [
+          "Artificial Analysis가 공개 테스트 오버피팅 문제를 해결하기 위해 Intelligence Index v5를 새롭게 개편했습니다.",
+          "개편된 인덱스는 공정하고 정확한 평가를 위해 60%의 가중치를 비공개 테스트 세트와 유보된 정답에 부여합니다.",
+          "또한 벤치마크 점수 기반으로 최저 비용 모델을 라우팅하는 오픈소스 토큰 라우터인 Tokedex를 새롭게 출시했습니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=125118",
+        "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+        "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+        "author": "Rajath Narasimha",
+        "published_at": "2026-12-04T17:49:23+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA NIM 튜닝을 통한 오픈 모델 처리량 2배 향상",
+        "summary_ko": [
+          "추론 팀은 새로운 오픈 모델을 프로덕션에 빠르게 배포하기 위해 체크포인트, 정밀도, 추론 엔진을 선택해야 합니다.",
+          "이후 각 GPU에서 지연 시간과 처리량 목표를 달성하기 위해 KV 캐시, 배치 크기, CUDA 그래프 등을 튜닝합니다.",
+          "NVIDIA NIM 튜닝은 이러한 복잡한 최적화 과정을 거쳐 오픈 모델의 처리량을 2배 향상시키는 방법을 제공합니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Google Research Blog",
+        "source_type": "rss",
+        "external_id": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "title": "Commitment tuning: Training reasoning models without annotated rationales",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "author": null,
+        "published_at": "2026-12-04T16:05:12+00:00"
+      },
+      "insight": {
+        "title_ko": "주석 없는 추론 모델 학습 방법 공개",
+        "summary_ko": [
+          "Google Research는 주석 처리된 근거 없이 추론 모델을 학습하는 Commitment tuning 기법을 발표했습니다.",
+          "본 연구는 모델이 복잡한 추론 과정을 스스로 학습할 수 있도록 지원하는 방법론을 다룹니다.",
+          "추론 성능 향상을 위한 데이터 효율적인 학습 기법으로 실무적 활용이 기대됩니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126127",
+        "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+        "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+        "author": "Connor Pedersen",
+        "published_at": "2026-12-04T16:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA Tensor Flop Utilization 소개",
+        "summary_ko": [
+          "본문은 LLM 학습의 효율성을 측정하는 새로운 지표인 Tensor Flop Utilization을 소개합니다.",
+          "이 지표는 기존의 복잡한 FLOPs 공식 대신 GPU 텔레메트리를 통해 MFU의 대안을 제공합니다.",
+          "대규모 NVIDIA GPU 클러스터 환경에서 효율적으로 연산 효율성을 측정할 수 있습니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50760520",
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "author": "sheep1165",
+        "published_at": "2026-12-04T13:35:38+00:00"
+      },
+      "insight": {
+        "title_ko": "GCP Vertex AI 비용 알림 지연과 과다 청구 논란",
+        "summary_ko": [
+          "구글 클라우드 플랫폼(GCP)에서 Vertex AI 관련 사용량 알림이 10시간 지연되어 발송되는 사고가 발생했습니다.",
+          "이로 인해 개발자가 7만 6천 달러에 달하는 과다한 요금 폭탄을 맞고 추심 업체에 넘겨지는 피해를 입었습니다.",
+          "클라우드 서비스의 실시간 모니터링과 비용 관리 시스템의 안정성 확보가 실무에서 얼마나 중요한지 보여줍니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+        "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+        "author": "Tim Bradshaw, Financial Times",
+        "published_at": "2026-11-30T14:40:03+00:00"
+      },
+      "insight": {
+        "title_ko": "OpenAI, Apple을 상대로 하드웨어 사업 방해 소송 제기",
+        "summary_ko": [
+          "OpenAI는 Apple이 자사의 영업비밀을 탈취하고 하드웨어 공급망 접근을 차단했다고 주장하며 캘리포니아 법원에 소송을 제기했습니다.",
+          "이번 소송은 Apple이 지난 여름 OpenAI가 자사의 기밀 정보를 훔쳤다고 비난한 것에 대한 반격으로 시작되었습니다.",
+          "과거 아이폰에 ChatGPT를 통합하며 협력했던 두 실리콘밸리 기업의 관계가 법적 분쟁으로 인해 더욱 악화되고 있습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Import AI",
+        "source_type": "rss",
+        "external_id": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+        "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "author": "Jack Clark",
+        "published_at": "2026-11-30T13:31:36+00:00"
+      },
+      "insight": {
+        "title_ko": "Import AI 483호 주요 AI 연구 동향",
+        "summary_ko": [
+          "싱가포르 국립대학교 연구진은 AI 로봇의 시뮬레이션 성능을 평가하는 벤치마크인 WorldLeague를 개발했습니다.",
+          "테스트 결과 Claude Fable 5.2와 GPT 시리즈 등 주요 프라이어터리 모델들이 로봇 제어 작업에서 서로 다른 강점을 보였습니다.",
+          "상하이교통대학교 등의 연구진은 LLM의 자율 과학 실험 수행 능력을 평가하는 MatScope 벤치마크를 공개했습니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "OpenAI News",
+        "source_type": "rss",
+        "external_id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "author": null,
+        "published_at": "2026-11-30T00:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 안전 기준 제안 및 통제권 유지 방안",
+        "summary_ko": [
+          "OpenAI는 인공지능의 능력이 향상됨에 따라 인간이 통제력을 유지할 수 있도록 돕는 공유 안전 표준을 제안했습니다.",
+          "이번 제안은 AI 기술 발전 속도에 맞춰 인류가 미래의 주도권을 잃지 않도록 보장하기 위한 시작점을 제공합니다.",
+          "실무적으로 AI 시스템 개발과 배포 과정에서 안전 기준 준수와 거버넌스의 중요성을 강조하는 내용입니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }

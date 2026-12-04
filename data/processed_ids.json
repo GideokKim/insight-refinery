@@ -445,6 +445,11 @@
       "title": "google reveals gemini 4 live and gemini 4 live translate with a major speed boost",
       "url": "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
     },
+    "rss:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": {
+      "at": "2026-12-04T22:03:16.339083+00:00",
+      "title": "robo soldier startup imploding after co founder firing missed payrolls",
+      "url": "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls"
+    },
     "rss:https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/": {
       "at": "2026-08-25T14:38:26.133930+00:00",
       "title": "apple s new desktop computers are designed specifically for local ai development",
@@ -890,6 +895,11 @@
       "title": "forget the hyperbole here s what anthropic s encryption paper really means",
       "url": "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
     },
+    "rss:https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": {
+      "at": "2026-12-04T22:03:16.338985+00:00",
+      "title": "ars live how to make sure ai benefits society",
+      "url": "arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/08/ai-industry-says-trump-plans-to-tax-chips-in-the-single-dumbest-way-imaginable/": {
       "at": "2026-08-28T01:13:09.165148+00:00",
       "title": "ai industry says trump plans to tax chips in the single dumbest way imaginable",
@@ -1154,6 +1164,11 @@
       "at": "2026-11-18T19:25:53.312984+00:00",
       "title": "muse privacy invasions are freaking out meta staffers internal chats show",
       "url": "arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/": {
+      "at": "2026-12-04T22:03:16.338945+00:00",
+      "title": "openai says apple is trying to crush its hardware ambitions",
+      "url": "arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
     },
     "rss:https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/": {
       "at": "2026-11-23T22:49:13.968813+00:00",
@@ -2040,6 +2055,11 @@
       "title": "post training nvidia nemotron to increase accuracy in your scientific domain",
       "url": "developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain"
     },
+    "rss:https://developer.nvidia.com/blog/?p=125118": {
+      "at": "2026-12-04T22:03:16.338885+00:00",
+      "title": "how nvidia nim tuning delivers 2x throughput for open models",
+      "url": "developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models"
+    },
     "rss:https://developer.nvidia.com/blog/?p=125124": {
       "at": "2026-11-14T00:54:36.321872+00:00",
       "title": "faster scientific simulations with new fp64 algorithms in nvidia cublas",
@@ -2175,6 +2195,11 @@
       "title": "combine tile code and simt library calls in one kernel with nvidia cuda tile",
       "url": "developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126127": {
+      "at": "2026-12-04T22:03:16.338924+00:00",
+      "title": "measure gpu compute efficiency at scale with nvidia tensor flop utilization",
+      "url": "developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization"
+    },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
       "title": "the definitive fine tuning guide for 3d generation models",
@@ -2249,6 +2274,11 @@
       "at": "2026-08-19T14:23:12.191277+00:00",
       "title": "lfm2 5 q4 _0 checkpoints from quantization aware distillation",
       "url": "huggingface.co/blog/LiquidAI/qad"
+    },
+    "rss:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+      "at": "2026-12-04T22:03:16.339024+00:00",
+      "title": "ash a leading physical ai model built for the edge",
+      "url": "huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     "rss:https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation": {
       "at": "2026-08-19T17:19:19.683222+00:00",
@@ -2658,6 +2688,11 @@
       "title": "meta is back with muse glimmer local agentic multimodal and open source",
       "url": "huggingface.co/blog/muse-glimmer"
     },
+    "rss:https://huggingface.co/blog/nvidia/autofa": {
+      "at": "2026-12-04T22:03:16.339055+00:00",
+      "title": "autofa towards targeted ai improvement",
+      "url": "huggingface.co/blog/nvidia/autofa"
+    },
     "rss:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
       "at": "2026-11-26T10:53:38.398100+00:00",
       "title": "building on nemotron 3 5 parse open data fine tuning and faster inference",
@@ -2892,6 +2927,11 @@
       "at": "2026-11-28T00:32:46.347624+00:00",
       "title": "import ai 482 huawei kernel benchmarks airborne drone detection and a national lab s ai science benchmark",
       "url": "importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks"
+    },
+    "rss:https://importai.substack.com/p/import-ai-483-googles-self-healing": {
+      "at": "2026-12-04T22:03:16.338956+00:00",
+      "title": "import ai 483 google s self healing datacenter autonomous electrical engineering ai and the scientific method",
+      "url": "importai.substack.com/p/import-ai-483-googles-self-healing"
     },
     "rss:https://news.ycombinator.com/item?id=49299282": {
       "at": "2026-08-19T14:23:12.191457+00:00",
@@ -4706,10 +4746,20 @@
       "title": "donald knuth suspends error bounties due to an influx of ai generated reports",
       "url": "cs.stanford.edu/~knuth/moratorium.html"
     },
+    "rss:https://news.ycombinator.com/item?id=50699176": {
+      "at": "2026-12-04T22:03:16.339070+00:00",
+      "title": "ai is now smarter than me",
+      "url": "geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+    },
     "rss:https://news.ycombinator.com/item?id=50705136": {
       "at": "2026-12-01T04:42:30.092981+00:00",
       "title": "crowdgpt a collaboratively trained ai",
       "url": "crowdgpt.net/"
+    },
+    "rss:https://news.ycombinator.com/item?id=50713966": {
+      "at": "2026-12-04T22:03:16.339031+00:00",
+      "title": "squashfs fix a lot of ai issues and ai style issues",
+      "url": "lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
     },
     "rss:https://news.ycombinator.com/item?id=50727922": {
       "at": "2026-12-03T00:29:55.425448+00:00",
@@ -4765,6 +4815,16 @@
       "at": "2026-12-04T14:03:30.134743+00:00",
       "title": "intellectual debt after generative ai",
       "url": "noemamag.com/intellectual-debt-after-generative-ai"
+    },
+    "rss:https://news.ycombinator.com/item?id=50760520": {
+      "at": "2026-12-04T22:03:16.338934+00:00",
+      "title": "google sent me to collections gcp s 20 min ai alert fired 10h late 76k bill",
+      "url": "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai"
+    },
+    "rss:https://news.ycombinator.com/item?id=50762585": {
+      "at": "2026-12-04T22:03:16.339006+00:00",
+      "title": "did ai rediscover a cryptographic attack nsa had known since 2015",
+      "url": "an.dywa.ng/ecc.html"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -4831,6 +4891,11 @@
       "title": "momentic builds software tests that adapt as products change",
       "url": "openai.com/business/customer-stories/momentic"
     },
+    "rss:https://openai.com/business/customer-stories/netomi-2026": {
+      "at": "2026-12-04T22:03:16.339076+00:00",
+      "title": "netomi unlocks the agentic web for the enterprise",
+      "url": "openai.com/business/customer-stories/netomi-2026"
+    },
     "rss:https://openai.com/business/customer-stories/pillsbury": {
       "at": "2026-12-04T14:03:30.134754+00:00",
       "title": "pillsbury is rethinking access to its collective legal knowledge",
@@ -4850,6 +4915,11 @@
       "at": "2026-11-14T00:54:36.322008+00:00",
       "title": "shield helps technicians hand off legacy portal work with openai",
       "url": "openai.com/business/customer-stories/shield"
+    },
+    "rss:https://openai.com/business/customer-stories/smart-biz-it-dots": {
+      "at": "2026-12-04T22:03:16.339091+00:00",
+      "title": "smart biz it builds a cyber coach for small businesses with dots",
+      "url": "openai.com/business/customer-stories/smart-biz-it-dots"
     },
     "rss:https://openai.com/business/customer-stories/sumitomo-life": {
       "at": "2026-11-19T01:54:11.351285+00:00",
@@ -5243,6 +5313,11 @@
       "at": "2026-08-31T15:35:36.937285+00:00",
       "title": "a milestone in expanding access to ai",
       "url": "openai.com/index/expanding-access-to-ai-with-chatgpt-ads"
+    },
+    "rss:https://openai.com/index/expanding-ai-access-california-government": {
+      "at": "2026-12-04T22:03:16.339015+00:00",
+      "title": "expanding ai access for california s public servants",
+      "url": "openai.com/index/expanding-ai-access-california-government"
     },
     "rss:https://openai.com/index/expanding-ai-access-us-government": {
       "at": "2026-09-10T17:44:00.126845+00:00",
@@ -5784,6 +5859,11 @@
       "title": "paul christiano joins openai foundation board",
       "url": "openai.com/index/paul-christiano-joins-openai-foundation-board"
     },
+    "rss:https://openai.com/index/people-must-remain-in-control-of-the-future": {
+      "at": "2026-12-04T22:03:16.338968+00:00",
+      "title": "people must remain in control of the future",
+      "url": "openai.com/index/people-must-remain-in-control-of-the-future"
+    },
     "rss:https://openai.com/index/perplexity-and-intelligence": {
       "at": "2026-11-22T18:31:31.887275+00:00",
       "title": "perplexity and intelligence",
@@ -6192,6 +6272,11 @@
       "title": "automating coherent long form video generation",
       "url": "research.google/blog/coherent-long-form-video-generation"
     },
+    "rss:https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/": {
+      "at": "2026-12-04T22:03:16.338895+00:00",
+      "title": "commitment tuning training reasoning models without annotated rationales",
+      "url": "research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
+    },
     "rss:https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/": {
       "at": "2026-11-05T21:08:12.372713+00:00",
       "title": "detecting signs of hypertension using wearable sensors",
@@ -6522,6 +6607,11 @@
       "title": "datasette 1 0a46",
       "url": "simonwillison.net/2026/Dec/1/datasette-2"
     },
+    "rss:https://simonwillison.net/2026/Dec/1/datasette/": {
+      "at": "2026-12-04T22:03:16.339048+00:00",
+      "title": "datasette 1 0a45",
+      "url": "simonwillison.net/2026/Dec/1/datasette"
+    },
     "rss:https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
       "at": "2026-12-01T23:53:59.582165+00:00",
       "title": "quoting josh dunsterville",
@@ -6561,6 +6651,11 @@
       "at": "2026-12-04T14:03:30.134689+00:00",
       "title": "quoting matthew prince",
       "url": "simonwillison.net/2026/Dec/3/matthew-prince"
+    },
+    "rss:https://simonwillison.net/2026/Dec/4/november/": {
+      "at": "2026-12-04T22:03:16.339097+00:00",
+      "title": "november sponsors only newsletter",
+      "url": "simonwillison.net/2026/Dec/4/november"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12550,6 +12645,16 @@
       "at": "2026-12-04T03:12:55.040752+00:00",
       "title": "nvidia ceo jensen huang s credibility takes a beating in the senate",
       "url": "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+    },
+    "rss:https://techcrunch.com/?p=3195389": {
+      "at": "2026-12-04T22:03:16.338992+00:00",
+      "title": "jensen huang s testimony has made nvidia s mess a lot bigger",
+      "url": "techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger"
+    },
+    "rss:https://techcrunch.com/?p=3195408": {
+      "at": "2026-12-04T22:03:16.338977+00:00",
+      "title": "openai is restricting its independent evaluators apollo research exec says",
+      "url": "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22635,6 +22740,11 @@
       "title": "building for two complementary modes of ai work",
       "url": "technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work"
     },
+    "rss:https://www.technologyreview.com/?p=1148915": {
+      "at": "2026-12-04T22:03:16.339062+00:00",
+      "title": "greater zurich a frontier lab for physical ai",
+      "url": "technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai"
+    },
     "rss:https://www.technologyreview.com/?p=1149399": {
       "at": "2026-11-20T19:06:25.504039+00:00",
       "title": "the most misunderstood graph in ai just got a major update",
@@ -22669,6 +22779,11 @@
       "at": "2026-12-01T04:42:30.092861+00:00",
       "title": "ai has helped crack the no 1 problem in math what now",
       "url": "technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now"
+    },
+    "rss:https://www.technologyreview.com/?p=1150237": {
+      "at": "2026-12-04T22:03:16.339039+00:00",
+      "title": "anthropic s bombshell cryptography breakthrough is kind of fine actually",
+      "url": "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
     },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
@@ -22719,6 +22834,11 @@
       "at": "2026-12-04T14:03:30.134646+00:00",
       "title": "deep dive on grok bot 1 0 lauren tan matt palmer spacexsi",
       "url": "latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi"
+    },
+    "rss:urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55": {
+      "at": "2026-12-04T22:03:16.338873+00:00",
+      "title": "inside artificial analysis v5 how the ai leaderboard got rebuilt",
+      "url": "latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
     },
     "rss:urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86": {
       "at": "2026-11-21T01:31:59.747559+00:00",
@@ -22865,6 +22985,11 @@
       "title": "scaling linear s gtm to 100m arr cristina cordova coo",
       "url": "latent.space/p/linear-scaling"
     },
+    "rss:urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8": {
+      "at": "2026-12-04T22:03:16.338830+00:00",
+      "title": "inside ode with anthropic s 1 5b ai services bet eddie siegel hugh wimberly",
+      "url": "latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly"
+    },
     "rss:urn:latent-space:post:post_ae3c512d-675f-4368-9e24-ad45b6d484fd": {
       "at": "2026-11-17T14:27:01.811041+00:00",
       "title": "ainews perplexity hits a 1b revenue run rate up 4x in 2026",
@@ -22976,6 +23101,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-04T14:03:30.134848+00:00",
+  "updated_at": "2026-12-04T22:03:16.339134+00:00",
   "version": 2
 }
