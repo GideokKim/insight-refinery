@@ -2783,6 +2783,11 @@
       "title": "botpsy on device personal assistant with a sub billion parameter agentic language model",
       "url": "huggingface.co/blog/qvac/botpsy"
     },
+    "rss:https://huggingface.co/blog/qvac/visionpsy2-blog": {
+      "at": "2026-12-04T14:03:30.134695+00:00",
+      "title": "visionpsy2 pushing the sub 1b frontier for on device vlms",
+      "url": "huggingface.co/blog/qvac/visionpsy2-blog"
+    },
     "rss:https://huggingface.co/blog/qwen4": {
       "at": "2026-12-04T03:12:55.040554+00:00",
       "title": "welcome qwen 4 cutting edge intelligence on device",
@@ -2862,6 +2867,11 @@
       "at": "2026-11-27T15:05:22.584054+00:00",
       "title": "taking trainium3 to the track generating videos with ltx 2 5",
       "url": "huggingface.co/blog/video-trainium3"
+    },
+    "rss:https://huggingface.co/blog/voice-code-bench": {
+      "at": "2026-12-04T14:03:30.134802+00:00",
+      "title": "voice code bench joins the open asr leaderboard",
+      "url": "huggingface.co/blog/voice-code-bench"
     },
     "rss:https://huggingface.co/blog/webgpu-kernels": {
       "at": "2026-09-01T17:32:37.259677+00:00",
@@ -4731,6 +4741,11 @@
       "title": "post quantum wireguard wireguard v2 ongoing ai discoveries and so forth",
       "url": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
     },
+    "rss:https://news.ycombinator.com/item?id=50742477": {
+      "at": "2026-12-04T14:03:30.134819+00:00",
+      "title": "a fictional and simplified account of an ai enabled attack",
+      "url": "ai-killchain.airwars.org/"
+    },
     "rss:https://news.ycombinator.com/item?id=50749819": {
       "at": "2026-12-04T03:12:55.040661+00:00",
       "title": "goldman sachs is seeing the first signs of ai taking american jobs",
@@ -4746,6 +4761,11 @@
       "title": "i quit big tech to build with ai",
       "url": "drawsolve.com/blog/building-with-ai"
     },
+    "rss:https://news.ycombinator.com/item?id=50757517": {
+      "at": "2026-12-04T14:03:30.134743+00:00",
+      "title": "intellectual debt after generative ai",
+      "url": "noemamag.com/intellectual-debt-after-generative-ai"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -4760,6 +4780,11 @@
       "at": "2026-11-25T03:33:16.398212+00:00",
       "title": "clay helps sales teams win with codex and chatgpt",
       "url": "openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    "rss:https://openai.com/business/customer-stories/godaddy": {
+      "at": "2026-12-04T14:03:30.134780+00:00",
+      "title": "how godaddy brings openai daybreak into everyday security work",
+      "url": "openai.com/business/customer-stories/godaddy"
     },
     "rss:https://openai.com/business/customer-stories/gondola": {
       "at": "2026-11-13T01:06:54.458552+00:00",
@@ -4800,6 +4825,16 @@
       "at": "2026-12-03T00:29:55.425463+00:00",
       "title": "how leave a nest s cio caught an outdated slide with his dot",
       "url": "openai.com/business/customer-stories/leave-a-nest"
+    },
+    "rss:https://openai.com/business/customer-stories/momentic": {
+      "at": "2026-12-04T14:03:30.134795+00:00",
+      "title": "momentic builds software tests that adapt as products change",
+      "url": "openai.com/business/customer-stories/momentic"
+    },
+    "rss:https://openai.com/business/customer-stories/pillsbury": {
+      "at": "2026-12-04T14:03:30.134754+00:00",
+      "title": "pillsbury is rethinking access to its collective legal knowledge",
+      "url": "openai.com/business/customer-stories/pillsbury"
     },
     "rss:https://openai.com/business/customer-stories/revolut": {
       "at": "2026-11-17T14:27:01.811130+00:00",
@@ -4990,6 +5025,11 @@
       "at": "2026-08-26T18:46:54.599712+00:00",
       "title": "bringing chatgpt for teachers to more u s school districts",
       "url": "openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts"
+    },
+    "rss:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+      "at": "2026-12-04T14:03:30.134721+00:00",
+      "title": "bringing dots to more people in chatgpt",
+      "url": "openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     "rss:https://openai.com/index/broad-access-through-consistent-standards": {
       "at": "2026-10-21T23:19:26.489605+00:00",
@@ -5224,6 +5264,11 @@
       "title": "expanding openai s presence in brazil",
       "url": "openai.com/index/expanding-our-presence-in-brazil"
     },
+    "rss:https://openai.com/index/expanding-our-salesforce-partnership": {
+      "at": "2026-12-04T14:03:30.134775+00:00",
+      "title": "openai and salesforce expand partnership to bring salesforce workflows to chatgpt and dots",
+      "url": "openai.com/index/expanding-our-salesforce-partnership"
+    },
     "rss:https://openai.com/index/fair-use-benefits-everyone": {
       "at": "2026-10-31T02:23:49.402393+00:00",
       "title": "fair use benefits everyone",
@@ -5369,6 +5414,11 @@
       "title": "how we detect frontier model misalignment",
       "url": "openai.com/index/how-we-detect-frontier-model-misalignment"
     },
+    "rss:https://openai.com/index/how-we-measure-alignment": {
+      "at": "2026-12-04T14:03:30.134664+00:00",
+      "title": "how we measure alignment",
+      "url": "openai.com/index/how-we-measure-alignment"
+    },
     "rss:https://openai.com/index/how-we-will-do-better-for-australia": {
       "at": "2026-09-29T08:32:03.504246+00:00",
       "title": "how we will do better for australia",
@@ -5513,6 +5563,11 @@
       "at": "2026-11-12T01:55:03.664671+00:00",
       "title": "jiostar s chief architect on ai discovery at 500m user scale",
       "url": "openai.com/index/jiostar-vijay-seshadri"
+    },
+    "rss:https://openai.com/index/joint-statement-post-quantum-cryptography": {
+      "at": "2026-12-04T14:03:30.134705+00:00",
+      "title": "joint statement on transition to post quantum cryptography",
+      "url": "openai.com/index/joint-statement-post-quantum-cryptography"
     },
     "rss:https://openai.com/index/jump-trading": {
       "at": "2026-10-07T02:24:06.366898+00:00",
@@ -6462,10 +6517,20 @@
       "title": "at protocol the spaces public beta is now live",
       "url": "simonwillison.net/2026/Dec/1/at-protocol-spaces"
     },
+    "rss:https://simonwillison.net/2026/Dec/1/datasette-2/": {
+      "at": "2026-12-04T14:03:30.134813+00:00",
+      "title": "datasette 1 0a46",
+      "url": "simonwillison.net/2026/Dec/1/datasette-2"
+    },
     "rss:https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
       "at": "2026-12-01T23:53:59.582165+00:00",
       "title": "quoting josh dunsterville",
       "url": "simonwillison.net/2026/Dec/1/josh-dunsterville"
+    },
+    "rss:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": {
+      "at": "2026-12-04T14:03:30.134807+00:00",
+      "title": "large csv imports in datasette datasette advent day 1",
+      "url": "simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"
     },
     "rss:https://simonwillison.net/2026/Dec/1/ty/": {
       "at": "2026-12-01T23:53:59.581909+00:00",
@@ -6491,6 +6556,11 @@
       "at": "2026-12-04T03:12:55.040816+00:00",
       "title": "datasette graphql 3 1a0",
       "url": "simonwillison.net/2026/Dec/3/datasette-graphql"
+    },
+    "rss:https://simonwillison.net/2026/Dec/3/matthew-prince/": {
+      "at": "2026-12-04T14:03:30.134689+00:00",
+      "title": "quoting matthew prince",
+      "url": "simonwillison.net/2026/Dec/3/matthew-prince"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12421,6 +12491,11 @@
       "title": "perplexity caught an autonomous ai hacker trying to steal tokens",
       "url": "techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
     },
+    "rss:https://techcrunch.com/?p=3194696": {
+      "at": "2026-12-04T14:03:30.134770+00:00",
+      "title": "openai reverses cursor cutoff after new deal with spacex",
+      "url": "techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+    },
     "rss:https://techcrunch.com/?p=3194749": {
       "at": "2026-12-04T03:12:55.040879+00:00",
       "title": "dew s new web browser is an arc alternative with ai agents",
@@ -12460,6 +12535,11 @@
       "at": "2026-12-04T03:12:55.040785+00:00",
       "title": "vibe coding startups look to advertising for growth but spam risks loom",
       "url": "techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
+    },
+    "rss:https://techcrunch.com/?p=3195095": {
+      "at": "2026-12-04T14:03:30.134738+00:00",
+      "title": "the biggest obstacle to runaway ai is paying for compute",
+      "url": "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute"
     },
     "rss:https://techcrunch.com/?p=3195185": {
       "at": "2026-12-04T03:12:55.040764+00:00",
@@ -22525,6 +22605,11 @@
       "title": "building trustworthy ai by fencing it in not predicting it",
       "url": "technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it"
     },
+    "rss:https://www.technologyreview.com/?p=1148615": {
+      "at": "2026-12-04T14:03:30.134727+00:00",
+      "title": "building the next cognitive network",
+      "url": "technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network"
+    },
     "rss:https://www.technologyreview.com/?p=1148624": {
       "at": "2026-11-16T21:04:15.374945+00:00",
       "title": "the open source movement wants jensen huang back",
@@ -22540,6 +22625,16 @@
       "title": "this smell startup says its ai nose is as good as a human s",
       "url": "technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans"
     },
+    "rss:https://www.technologyreview.com/?p=1148873": {
+      "at": "2026-12-04T14:03:30.134749+00:00",
+      "title": "rethinking governance for ai at scale",
+      "url": "technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale"
+    },
+    "rss:https://www.technologyreview.com/?p=1148908": {
+      "at": "2026-12-04T14:03:30.134657+00:00",
+      "title": "building for two complementary modes of ai work",
+      "url": "technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work"
+    },
     "rss:https://www.technologyreview.com/?p=1149399": {
       "at": "2026-11-20T19:06:25.504039+00:00",
       "title": "the most misunderstood graph in ai just got a major update",
@@ -22554,6 +22649,11 @@
       "at": "2026-11-25T15:37:17.170302+00:00",
       "title": "ai is straining america s open records systems",
       "url": "technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems"
+    },
+    "rss:https://www.technologyreview.com/?p=1149847": {
+      "at": "2026-12-04T14:03:30.134732+00:00",
+      "title": "securing the enterprise with ai detection and response",
+      "url": "technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response"
     },
     "rss:https://www.technologyreview.com/?p=1149877": {
       "at": "2026-11-30T11:35:11.908529+00:00",
@@ -22610,6 +22710,16 @@
       "title": "how gemini 4 put google deepmind back at the frontier melvin johnson omar sanseviero",
       "url": "latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero"
     },
+    "rss:urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19": {
+      "at": "2026-12-04T14:03:30.134759+00:00",
+      "title": "why llms may get the scientific method before they get biology sri kosuri octant",
+      "url": "latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant"
+    },
+    "rss:urn:latent-space:post:pod_ep_01a23f3d-c179-7886-a294-334b61bfce00": {
+      "at": "2026-12-04T14:03:30.134646+00:00",
+      "title": "deep dive on grok bot 1 0 lauren tan matt palmer spacexsi",
+      "url": "latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi"
+    },
     "rss:urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86": {
       "at": "2026-11-21T01:31:59.747559+00:00",
       "title": "the war against slop and an emerging weapon to fight it formal verification",
@@ -22644,6 +22754,11 @@
       "at": "2026-11-21T09:50:22.093493+00:00",
       "title": "ainews riemann hypothesis proved twice independently",
       "url": "latent.space/p/ainews-riemann-hypothesis-proved-twice-independently"
+    },
+    "rss:urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c": {
+      "at": "2026-12-04T14:03:30.134592+00:00",
+      "title": "ainews nsa frontier labs and hyperscalers raise highest alert to move to post quantum cryptography now",
+      "url": "latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n"
     },
     "rss:urn:latent-space:post:post_46e4845e-1c40-414a-8538-c0bf636fb11a": {
       "at": "2026-10-23T18:22:51.539062+00:00",
@@ -22780,6 +22895,11 @@
       "title": "ainews math proofs are landing faster than we can read them",
       "url": "latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them"
     },
+    "rss:urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc": {
+      "at": "2026-12-04T14:03:30.134713+00:00",
+      "title": "ainews amazon ergo 1 1t a55b new us open weights leader beating thinky",
+      "url": "latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky"
+    },
     "rss:urn:latent-space:post:post_c965535e-89a8-4755-b38e-4e9eda7f9bb3": {
       "at": "2026-11-09T02:40:03.910496+00:00",
       "title": "how stanford teaches ai native engineering mihail eric monaco",
@@ -22845,12 +22965,17 @@
       "title": "ainews inkling 2 small 17a 594b trained in 68 hours on 12t tokens beating muse spark",
       "url": "latent.space/p/ainews-inkling-2-small-17a-594b-trained-in-68-hours-on-12t-tokens-beating-muse-spark"
     },
+    "rss:urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9": {
+      "at": "2026-12-04T14:03:30.134629+00:00",
+      "title": "ainews bots drive cognition to 78b baseten at 30b bots are hot",
+      "url": "latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot"
+    },
     "rss:urn:latent-space:post:post_fd221542-e3ff-41a0-bb96-ef372fda447e": {
       "at": "2026-11-05T13:15:07.644947+00:00",
       "title": "ainews it s swapping season",
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-04T03:12:55.040914+00:00",
+  "updated_at": "2026-12-04T14:03:30.134848+00:00",
   "version": 2
 }
