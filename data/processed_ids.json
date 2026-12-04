@@ -435,6 +435,11 @@
       "title": "what s going on with the riemann hypothesis",
       "url": "arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis"
     },
+    "rss:https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/": {
+      "at": "2026-12-04T03:12:55.040618+00:00",
+      "title": "amazon tightens safety rules after ai toys teach kids about knives and sex",
+      "url": "arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
+    },
     "rss:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
       "at": "2026-12-03T00:29:55.425202+00:00",
       "title": "google reveals gemini 4 live and gemini 4 live translate with a major speed boost",
@@ -1169,6 +1174,11 @@
       "at": "2026-11-16T21:04:15.374775+00:00",
       "title": "us moves to cut china s remote access to ai chips",
       "url": "arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": {
+      "at": "2026-12-04T03:12:55.040826+00:00",
+      "title": "microsoft sued by families sick of data center s 24 7 noise high pitched squealing",
+      "url": "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing"
     },
     "rss:https://deepmind.google/blog/accelerating-antimicrobial-discovery/": {
       "at": "2026-10-15T18:20:26.786763+00:00",
@@ -2135,6 +2145,11 @@
       "title": "run low latency quantum workloads on nvidia groq 3 lpx",
       "url": "developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx"
     },
+    "rss:https://developer.nvidia.com/blog/?p=125853": {
+      "at": "2026-12-04T03:12:55.040732+00:00",
+      "title": "enable reasoning based robotic navigation with nvidia alpamayo",
+      "url": "developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo"
+    },
     "rss:https://developer.nvidia.com/blog/?p=125864": {
       "at": "2026-12-01T23:53:59.581993+00:00",
       "title": "reduce decision model latency for agent security with nvidia groq 3 lpx",
@@ -2149,6 +2164,16 @@
       "at": "2026-12-01T23:53:59.582119+00:00",
       "title": "nvidia space computing platform expands computing in orbit and accelerates geospatial agents",
       "url": "developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126063": {
+      "at": "2026-12-04T03:12:55.040673+00:00",
+      "title": "how to validate an ai factory software stack ahead of hardware delivery",
+      "url": "developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126113": {
+      "at": "2026-12-04T03:12:55.040651+00:00",
+      "title": "combine tile code and simt library calls in one kernel with nvidia cuda tile",
+      "url": "developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2309,6 +2334,11 @@
       "at": "2026-10-23T18:22:51.539112+00:00",
       "title": "litpivot developing research ideas through dynamic contextualization within the literature landscape",
       "url": "huggingface.co/blog/allenai/litpivot"
+    },
+    "rss:https://huggingface.co/blog/allenai/molmo3": {
+      "at": "2026-12-04T03:12:55.040721+00:00",
+      "title": "molmo 3 bringing 3d understanding and grounding to an open vision language model",
+      "url": "huggingface.co/blog/allenai/molmo3"
     },
     "rss:https://huggingface.co/blog/allenai/molmoweb2": {
       "at": "2026-12-03T00:29:55.425264+00:00",
@@ -2752,6 +2782,11 @@
       "at": "2026-11-11T09:26:37.824482+00:00",
       "title": "botpsy on device personal assistant with a sub billion parameter agentic language model",
       "url": "huggingface.co/blog/qvac/botpsy"
+    },
+    "rss:https://huggingface.co/blog/qwen4": {
+      "at": "2026-12-04T03:12:55.040554+00:00",
+      "title": "welcome qwen 4 cutting edge intelligence on device",
+      "url": "huggingface.co/blog/qwen4"
     },
     "rss:https://huggingface.co/blog/reflection-beam": {
       "at": "2026-10-16T13:16:45.733239+00:00",
@@ -4696,6 +4731,21 @@
       "title": "post quantum wireguard wireguard v2 ongoing ai discoveries and so forth",
       "url": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
     },
+    "rss:https://news.ycombinator.com/item?id=50749819": {
+      "at": "2026-12-04T03:12:55.040661+00:00",
+      "title": "goldman sachs is seeing the first signs of ai taking american jobs",
+      "url": "finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=50752383": {
+      "at": "2026-12-04T03:12:55.040796+00:00",
+      "title": "redmond wa police secretly implemented ai mass surveillance",
+      "url": "eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance"
+    },
+    "rss:https://news.ycombinator.com/item?id=50754860": {
+      "at": "2026-12-04T03:12:55.040742+00:00",
+      "title": "i quit big tech to build with ai",
+      "url": "drawsolve.com/blog/building-with-ai"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -4740,6 +4790,11 @@
       "at": "2026-11-24T19:32:16.719135+00:00",
       "title": "how intentful uses dots to make more time for growth",
       "url": "openai.com/business/customer-stories/intentful-dots"
+    },
+    "rss:https://openai.com/business/customer-stories/intuit": {
+      "at": "2026-12-04T03:12:55.040858+00:00",
+      "title": "intuit and openai build nightfalcon to secure complex workflows",
+      "url": "openai.com/business/customer-stories/intuit"
     },
     "rss:https://openai.com/business/customer-stories/leave-a-nest": {
       "at": "2026-12-03T00:29:55.425463+00:00",
@@ -6147,6 +6202,11 @@
       "title": "how mobility gives language models a deeper understanding of place",
       "url": "research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place"
     },
+    "rss:https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/": {
+      "at": "2026-12-04T03:12:55.040698+00:00",
+      "title": "introducing medgemma 2 our most capable open model for health ai developers",
+      "url": "research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+    },
     "rss:https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/": {
       "at": "2026-08-19T17:19:19.683265+00:00",
       "title": "introducing tabfm a zero shot foundation model for tabular data",
@@ -6421,6 +6481,16 @@
       "at": "2026-12-03T00:29:55.425456+00:00",
       "title": "datasette 1 0a47",
       "url": "simonwillison.net/2026/Dec/2/datasette"
+    },
+    "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
+      "at": "2026-12-04T03:12:55.040774+00:00",
+      "title": "creating tables and data entry in datasette datasette advent day 3",
+      "url": "simonwillison.net/2026/Dec/3/creating-tables-and-data-entry"
+    },
+    "rss:https://simonwillison.net/2026/Dec/3/datasette-graphql/": {
+      "at": "2026-12-04T03:12:55.040816+00:00",
+      "title": "datasette graphql 3 1a0",
+      "url": "simonwillison.net/2026/Dec/3/datasette-graphql"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12341,10 +12411,65 @@
       "title": "nvidia ceo jensen huang s hearing in a word yikes",
       "url": "techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
     },
+    "rss:https://techcrunch.com/?p=3194410": {
+      "at": "2026-12-04T03:12:55.040805+00:00",
+      "title": "the most important indicator in ai hasn t turned red yet",
+      "url": "techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
+    },
     "rss:https://techcrunch.com/?p=3194462": {
       "at": "2026-12-03T00:29:55.425157+00:00",
       "title": "perplexity caught an autonomous ai hacker trying to steal tokens",
       "url": "techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+    },
+    "rss:https://techcrunch.com/?p=3194749": {
+      "at": "2026-12-04T03:12:55.040879+00:00",
+      "title": "dew s new web browser is an arc alternative with ai agents",
+      "url": "techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents"
+    },
+    "rss:https://techcrunch.com/?p=3194755": {
+      "at": "2026-12-04T03:12:55.040849+00:00",
+      "title": "amid reorganization automattic buys an ai design tool for wordpress",
+      "url": "techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress"
+    },
+    "rss:https://techcrunch.com/?p=3194851": {
+      "at": "2026-12-04T03:12:55.040838+00:00",
+      "title": "warren tears into nvidia s huang over china chip sales and trump ties",
+      "url": "techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties"
+    },
+    "rss:https://techcrunch.com/?p=3194858": {
+      "at": "2026-12-04T03:12:55.040633+00:00",
+      "title": "nvidia ceo jensen huang blamed supply chain leakages for chip smuggling",
+      "url": "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
+    },
+    "rss:https://techcrunch.com/?p=3194863": {
+      "at": "2026-12-04T03:12:55.040867+00:00",
+      "title": "aikido quadruples its valuation to 4b becoming europe s most valuable cybersecurity startup",
+      "url": "techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup"
+    },
+    "rss:https://techcrunch.com/?p=3194874": {
+      "at": "2026-12-04T03:12:55.040683+00:00",
+      "title": "the board did not ask me to leave jensen huang says",
+      "url": "techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says"
+    },
+    "rss:https://techcrunch.com/?p=3194880": {
+      "at": "2026-12-04T03:12:55.040711+00:00",
+      "title": "huang explains why nvidia banned megaspeed in june 2025",
+      "url": "techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025"
+    },
+    "rss:https://techcrunch.com/?p=3194990": {
+      "at": "2026-12-04T03:12:55.040785+00:00",
+      "title": "vibe coding startups look to advertising for growth but spam risks loom",
+      "url": "techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
+    },
+    "rss:https://techcrunch.com/?p=3195185": {
+      "at": "2026-12-04T03:12:55.040764+00:00",
+      "title": "jensen huang lied to congress and should be prosecuted warren says",
+      "url": "techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says"
+    },
+    "rss:https://techcrunch.com/?p=3195196": {
+      "at": "2026-12-04T03:12:55.040752+00:00",
+      "title": "nvidia ceo jensen huang s credibility takes a beating in the senate",
+      "url": "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22726,6 +22851,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-03T00:29:55.425515+00:00",
+  "updated_at": "2026-12-04T03:12:55.040914+00:00",
   "version": 2
 }
