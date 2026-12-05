@@ -4916,6 +4916,11 @@
       "title": "shield helps technicians hand off legacy portal work with openai",
       "url": "openai.com/business/customer-stories/shield"
     },
+    "rss:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+      "at": "2026-12-05T04:22:52.951546+00:00",
+      "title": "sierra completes 3 months of work in 2 days with codex",
+      "url": "openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
     "rss:https://openai.com/business/customer-stories/smart-biz-it-dots": {
       "at": "2026-12-04T22:03:16.339091+00:00",
       "title": "smart biz it builds a cyber coach for small businesses with dots",
@@ -6652,10 +6657,20 @@
       "title": "quoting matthew prince",
       "url": "simonwillison.net/2026/Dec/3/matthew-prince"
     },
+    "rss:https://simonwillison.net/2026/Dec/4/datasette-lite/": {
+      "at": "2026-12-05T04:22:52.951531+00:00",
+      "title": "datasette in webassembly using datasette lite datasette advent day 4",
+      "url": "simonwillison.net/2026/Dec/4/datasette-lite"
+    },
     "rss:https://simonwillison.net/2026/Dec/4/november/": {
       "at": "2026-12-04T22:03:16.339097+00:00",
       "title": "november sponsors only newsletter",
       "url": "simonwillison.net/2026/Dec/4/november"
+    },
+    "rss:https://simonwillison.net/2026/Dec/4/talk-python/": {
+      "at": "2026-12-05T04:22:52.951555+00:00",
+      "title": "talk python hello python 3 15 now we can use 3 11",
+      "url": "simonwillison.net/2026/Dec/4/talk-python"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12655,6 +12670,21 @@
       "at": "2026-12-04T22:03:16.338977+00:00",
       "title": "openai is restricting its independent evaluators apollo research exec says",
       "url": "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+    },
+    "rss:https://techcrunch.com/?p=3195443": {
+      "at": "2026-12-05T04:22:52.951512+00:00",
+      "title": "openai s annualized revenue reportedly hovers at 50b",
+      "url": "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
+    },
+    "rss:https://techcrunch.com/?p=3195549": {
+      "at": "2026-12-05T04:22:52.951479+00:00",
+      "title": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
+      "url": "techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
+    },
+    "rss:https://techcrunch.com/?p=3195652": {
+      "at": "2026-12-05T04:22:52.951497+00:00",
+      "title": "in new sec filing nvidia faults its own bosses as huang probe continues",
+      "url": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22840,6 +22870,11 @@
       "title": "inside artificial analysis v5 how the ai leaderboard got rebuilt",
       "url": "latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
     },
+    "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
+      "at": "2026-12-05T04:22:52.951425+00:00",
+      "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
+      "url": "latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve"
+    },
     "rss:urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86": {
       "at": "2026-11-21T01:31:59.747559+00:00",
       "title": "the war against slop and an emerging weapon to fight it formal verification",
@@ -23101,6 +23136,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-04T22:03:16.339134+00:00",
+  "updated_at": "2026-12-05T04:22:52.951593+00:00",
   "version": 2
 }
