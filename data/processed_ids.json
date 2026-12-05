@@ -6672,6 +6672,11 @@
       "title": "talk python hello python 3 15 now we can use 3 11",
       "url": "simonwillison.net/2026/Dec/4/talk-python"
     },
+    "rss:https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
+      "at": "2026-12-05T14:22:09.243811+00:00",
+      "title": "quoting lawrence lessig",
+      "url": "simonwillison.net/2026/Dec/5/lawrence-lessig"
+    },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
       "title": "if in doubt delete the uv lock file",
@@ -23136,6 +23141,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-05T04:22:52.951593+00:00",
+  "updated_at": "2026-12-05T14:22:09.243883+00:00",
   "version": 2
 }
