@@ -5649,6 +5649,11 @@
       "title": "joint statement on transition to post quantum cryptography",
       "url": "openai.com/index/joint-statement-post-quantum-cryptography"
     },
+    "rss:https://openai.com/index/joint-statement-recent-advances-cryptography": {
+      "at": "2026-12-05T23:15:50.376547+00:00",
+      "title": "joint statement from openai and anthropic on recent advances in cryptography",
+      "url": "openai.com/index/joint-statement-recent-advances-cryptography"
+    },
     "rss:https://openai.com/index/jump-trading": {
       "at": "2026-10-07T02:24:06.366898+00:00",
       "title": "how jump trading is scaling quant research with chatgpt",
@@ -6671,6 +6676,11 @@
       "at": "2026-12-05T04:22:52.951555+00:00",
       "title": "talk python hello python 3 15 now we can use 3 11",
       "url": "simonwillison.net/2026/Dec/4/talk-python"
+    },
+    "rss:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
+      "at": "2026-12-05T23:15:50.376505+00:00",
+      "title": "quoting joint statement from openai and anthropic",
+      "url": "simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
     },
     "rss:https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
       "at": "2026-12-05T14:22:09.243811+00:00",
@@ -12690,6 +12700,21 @@
       "at": "2026-12-05T04:22:52.951497+00:00",
       "title": "in new sec filing nvidia faults its own bosses as huang probe continues",
       "url": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"
+    },
+    "rss:https://techcrunch.com/?p=3195721": {
+      "at": "2026-12-05T23:15:50.376595+00:00",
+      "title": "jensen huang does not recall",
+      "url": "techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
+    },
+    "rss:https://techcrunch.com/?p=3195729": {
+      "at": "2026-12-05T23:15:50.376582+00:00",
+      "title": "youtube says it s cutting off fully ai tracks from subscription payouts",
+      "url": "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
+    },
+    "rss:https://techcrunch.com/?p=3195735": {
+      "at": "2026-12-05T23:15:50.376561+00:00",
+      "title": "openai and anthropic say newfound cryptography vulnerabilities aren t an immediate threat",
+      "url": "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23141,6 +23166,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-05T14:22:09.243883+00:00",
+  "updated_at": "2026-12-05T23:15:50.376622+00:00",
   "version": 2
 }
