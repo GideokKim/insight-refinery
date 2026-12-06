@@ -12736,6 +12736,11 @@
       "title": "openai and anthropic say newfound cryptography vulnerabilities aren t an immediate threat",
       "url": "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
     },
+    "rss:https://techcrunch.com/?p=3195745": {
+      "at": "2026-12-06T19:16:39.243201+00:00",
+      "title": "pangram ceo says we should not pretend its ai detector is infallible",
+      "url": "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -23191,6 +23196,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-06T10:22:57.684057+00:00",
+  "updated_at": "2026-12-06T19:16:39.243278+00:00",
   "version": 2
 }
