@@ -4826,6 +4826,16 @@
       "title": "did ai rediscover a cryptographic attack nsa had known since 2015",
       "url": "an.dywa.ng/ecc.html"
     },
+    "rss:https://news.ycombinator.com/item?id=50773867": {
+      "at": "2026-12-06T10:22:57.684009+00:00",
+      "title": "ai driven scam economy persuasion knowledge consumer vulnerability empowerment",
+      "url": "journals.sagepub.com/doi/10.1177/10949968261487442"
+    },
+    "rss:https://news.ycombinator.com/item?id=50777949": {
+      "at": "2026-12-06T10:22:57.683909+00:00",
+      "title": "brazil sends google the bill for youtube s fake ai doctors",
+      "url": "latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6676,6 +6686,16 @@
       "at": "2026-12-05T04:22:52.951555+00:00",
       "title": "talk python hello python 3 15 now we can use 3 11",
       "url": "simonwillison.net/2026/Dec/4/talk-python"
+    },
+    "rss:https://simonwillison.net/2026/Dec/5/datasette-agent/": {
+      "at": "2026-12-06T10:22:57.683977+00:00",
+      "title": "datasette agent an ai assistant for analyzing data in sqlite datasette advent day 4",
+      "url": "simonwillison.net/2026/Dec/5/datasette-agent"
+    },
+    "rss:https://simonwillison.net/2026/Dec/5/datasette-llm/": {
+      "at": "2026-12-06T10:22:57.683996+00:00",
+      "title": "datasette llm 0 2a0",
+      "url": "simonwillison.net/2026/Dec/5/datasette-llm"
     },
     "rss:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
       "at": "2026-12-05T23:15:50.376505+00:00",
@@ -22900,6 +22920,11 @@
       "title": "inside artificial analysis v5 how the ai leaderboard got rebuilt",
       "url": "latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt"
     },
+    "rss:urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971": {
+      "at": "2026-12-06T10:22:57.683954+00:00",
+      "title": "top 100 papers of 2026 neurips 2026 preview with alphaxiv",
+      "url": "latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -23166,6 +23191,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-05T23:15:50.376622+00:00",
+  "updated_at": "2026-12-06T10:22:57.684057+00:00",
   "version": 2
 }

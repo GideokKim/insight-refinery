@@ -1,5 +1,28 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-05T23:15:48.696254+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50777949",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "author": "gnabgib",
+        "published_at": "2026-12-05T21:20:56+00:00"
+      },
+      "insight": {
+        "title_ko": "브라질, 유튜브 내 허위 AI 의사 관련 구글에 책임을 묻다",
+        "summary_ko": [
+          "브라질 정부가 유튜브에 확산된 허위 AI 의사 콘텐츠와 관련하여 구글에 책임을 묻는 조치를 취했습니다.",
+          "AI 기술을 악용한 가짜 의료 정보가 플랫폼을 통해 유포되면서 사회적 문제로 대두되었습니다.",
+          "이번 사건은 빅테크 기업들이 자사 플랫폼 내 생성형 AI 및 허위 콘텐츠 유통에 대해 지는 법적 책임을 강화하는 계기가 될 수 있습니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
