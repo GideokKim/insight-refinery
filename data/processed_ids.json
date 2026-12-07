@@ -6722,6 +6722,11 @@
       "title": "datasette apps build custom html js apps against your data in datasette datasette advent day 6",
       "url": "simonwillison.net/2026/Dec/6/datasette-apps"
     },
+    "rss:https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
+      "at": "2026-12-07T11:33:09.336217+00:00",
+      "title": "llm ui smells how to avoid them",
+      "url": "simonwillison.net/2026/Dec/7/llm-ui-smells"
+    },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
       "title": "if in doubt delete the uv lock file",
@@ -23231,6 +23236,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-07T01:52:44.807675+00:00",
+  "updated_at": "2026-12-07T11:33:09.336299+00:00",
   "version": 2
 }
