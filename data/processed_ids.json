@@ -2858,6 +2858,11 @@
       "title": "rumble 2 flash an open 0 5b speech model for 40 languages",
       "url": "huggingface.co/blog/rumble-2-flash"
     },
+    "rss:https://huggingface.co/blog/ssh-post-quantum": {
+      "at": "2026-12-08T16:45:07.889524+00:00",
+      "title": "post quantum ssh on the hub",
+      "url": "huggingface.co/blog/ssh-post-quantum"
+    },
     "rss:https://huggingface.co/blog/state-of-open-models-summer-2026": {
       "at": "2026-08-19T14:23:12.191390+00:00",
       "title": "state of open models summer 2026 observations",
@@ -5788,6 +5793,11 @@
       "at": "2026-11-06T03:27:37.209487+00:00",
       "title": "merge builds product and business tools with openai technology",
       "url": "openai.com/index/merge-builds-with-openai"
+    },
+    "rss:https://openai.com/index/millennium-expands-openai-access": {
+      "at": "2026-12-08T16:45:07.889512+00:00",
+      "title": "millennium expands access to openai models and expertise",
+      "url": "openai.com/index/millennium-expands-openai-access"
     },
     "rss:https://openai.com/index/model-misalignment-reporting-framework": {
       "at": "2026-09-16T22:57:26.123754+00:00",
@@ -12846,6 +12856,11 @@
       "title": "cohere updates its open source transcription model launches a nano version",
       "url": "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
     },
+    "rss:https://techcrunch.com/?p=3195971": {
+      "at": "2026-12-08T16:45:07.889496+00:00",
+      "title": "inco ai wants to speed up ai inference using you guessed it ai agents",
+      "url": "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents"
+    },
     "rss:https://techcrunch.com/?p=3196015": {
       "at": "2026-12-08T03:32:36.433078+00:00",
       "title": "suno wants to redefine what counts as ai generated music with new label",
@@ -12856,10 +12871,40 @@
       "title": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
       "url": "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up"
     },
+    "rss:https://techcrunch.com/?p=3196135": {
+      "at": "2026-12-08T16:45:07.889475+00:00",
+      "title": "grubhub co founder s ai native food ordering startup bites raises 6 million",
+      "url": "techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million"
+    },
     "rss:https://techcrunch.com/?p=3196240": {
       "at": "2026-12-08T03:32:36.432955+00:00",
       "title": "instinct and doordash team up for agent led deliveries",
       "url": "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries"
+    },
+    "rss:https://techcrunch.com/?p=3196300": {
+      "at": "2026-12-08T16:45:07.889412+00:00",
+      "title": "nothing s 199 notetaking earbuds is the company s first bet at ai productivity",
+      "url": "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity"
+    },
+    "rss:https://techcrunch.com/?p=3196352": {
+      "at": "2026-12-08T16:45:07.889457+00:00",
+      "title": "the new york times sues spacexai for allegedly training grok on its copyrighted work",
+      "url": "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work"
+    },
+    "rss:https://techcrunch.com/?p=3196361": {
+      "at": "2026-12-08T16:45:07.889537+00:00",
+      "title": "nori launches an ai agent to help families manage their everyday lives",
+      "url": "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives"
+    },
+    "rss:https://techcrunch.com/?p=3196374": {
+      "at": "2026-12-08T16:45:07.889445+00:00",
+      "title": "roblox brings its ai game creation tool build to the us",
+      "url": "techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+    },
+    "rss:https://techcrunch.com/?p=3196399": {
+      "at": "2026-12-08T16:45:07.889432+00:00",
+      "title": "nvidia keeps finding out about chip diversion from journalists",
+      "url": "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23065,6 +23110,11 @@
       "title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
       "url": "latent.space/p/multiply"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6": {
+      "at": "2026-12-08T16:45:07.889325+00:00",
+      "title": "the state of agentic commerce jan čurn ceo of apify",
+      "url": "latent.space/p/apify"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -23084,6 +23134,11 @@
       "at": "2026-11-17T23:51:57.314202+00:00",
       "title": "cloudflare joins the jevolution and labels itself a neolab",
       "url": "latent.space/p/cloudflare"
+    },
+    "rss:urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069": {
+      "at": "2026-12-08T16:45:07.889394+00:00",
+      "title": "ainews top 100 papers of 2026 and neurips 2026 field report",
+      "url": "latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report"
     },
     "rss:urn:latent-space:post:post_1866fd28-0c9b-4270-b4c4-208e0ee9626e": {
       "at": "2026-10-27T07:51:59.875319+00:00",
@@ -23334,8 +23389,13 @@
       "at": "2026-11-05T13:15:07.644947+00:00",
       "title": "ainews it s swapping season",
       "url": "latent.space/p/ainews-it-s-swapping-season"
+    },
+    "rss:urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e": {
+      "at": "2026-12-08T16:45:07.889374+00:00",
+      "title": "how web time travel helps post train models in forecasting",
+      "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-08T03:32:36.433135+00:00",
+  "updated_at": "2026-12-08T16:45:07.889584+00:00",
   "version": 2
 }

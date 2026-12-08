@@ -1,5 +1,72 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-08T03:32:33.686421+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
+        "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+        "url": "https://latent.space/p/apify/",
+        "author": "Latent.Space",
+        "published_at": "2026-12-08T16:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "에이전트 커머스와 Apify의 머신 페이먼트",
+        "summary_ko": [
+          "AI 에이전트가 직접 API 호출 비용을 지불하는 에이전트 커머스의 실무적 변화를 다루고 있습니다.",
+          "Apify는 개발자 생태계를 통해 크리에이터에게 월 200만 달러 이상을 지급하며 급성장하고 있습니다.",
+          "x402와 머신 페이먼트 프로토콜을 활용해 에이전트가 지갑을 갖고 툴을 결제하는 방식을 조명합니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e",
+        "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+        "url": "https://latent.space/p/time-travel/",
+        "author": "Richard MacManus",
+        "published_at": "2026-12-08T15:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "웹 타임머신을 활용한 AI 모델 예측 학습",
+        "summary_ko": [
+          "웹 아카이브 데이터를 활용해 과거 특정 시점의 웹 검색을 지원하는 기술이 AI 모델의 사후 학습(post-training)에 도입되고 있습니다.",
+          "Parallel, Perplexity, Exa, Epochal 등의 기업들이 시점별 웹 검색 API를 출시하여 에이전트의 미래 예측 능력 향상을 돕고 있습니다.",
+          "과거 데이터를 활용한 통제된 환경을 제공함으로써 실시간 검색 시 발생하는 보상 해킹(reward hacking) 문제를 방지할 수 있습니다."
+        ],
+        "category": "LLM",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
+        "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+        "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+        "author": "swyx .ai",
+        "published_at": "2026-12-08T04:26:52+00:00"
+      },
+      "insight": {
+        "title_ko": "NeurIPS 2026 주요 논문 및 AI 보안 동향",
+        "summary_ko": [
+          "시드니에서 개최된 NeurIPS 2026은 3만 건이 넘는 역대 최대 규모의 논문 제출을 기록하며 성황리에 진행되었다.",
+          "이번 학회에서는 확산 아키텍처, 사전 학습 및 중간 학습, 순환 에이전트 등 모델 구조와 학습 방식에 대한 연구가 주목받았다.",
+          "또한 Anthropic과 OpenAI의 미출시 모델이 암호체계의 수학적 취약점을 독자적으로 발견하면서 보안 및 규제 논의가 급부상했다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
