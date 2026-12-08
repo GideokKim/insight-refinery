@@ -440,6 +440,11 @@
       "title": "amazon tightens safety rules after ai toys teach kids about knives and sex",
       "url": "arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
     },
+    "rss:https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/": {
+      "at": "2026-12-08T03:32:36.433015+00:00",
+      "title": "paradox admits to ai assisted writing after crusader kings 3 fans get suspicious",
+      "url": "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+    },
     "rss:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
       "at": "2026-12-03T00:29:55.425202+00:00",
       "title": "google reveals gemini 4 live and gemini 4 live translate with a major speed boost",
@@ -609,6 +614,16 @@
       "at": "2026-11-10T18:42:12.047955+00:00",
       "title": "ukraine s fiber optic drones get squeezed by ai data center demand",
       "url": "arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand"
+    },
+    "rss:https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/": {
+      "at": "2026-12-08T03:32:36.432995+00:00",
+      "title": "iran claims it captured us drone boat that rescued f 16 pilot near strait of hormuz",
+      "url": "arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz"
+    },
+    "rss:https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/": {
+      "at": "2026-12-08T03:32:36.433042+00:00",
+      "title": "tidal is getting rid of 29 million ai songs nobody asked for",
+      "url": "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service"
     },
     "rss:https://arstechnica.com/gaming/2026/08/pockets-ai-made-my-game-ideas-real-now-meta-controls-the-results/": {
       "at": "2026-08-31T15:35:36.937264+00:00",
@@ -2529,6 +2544,11 @@
       "at": "2026-11-20T19:06:25.504145+00:00",
       "title": "introducing harness adapters adapt your favorite model to your harness to improve performance and cost",
       "url": "huggingface.co/blog/harness-adapters-at-scale"
+    },
+    "rss:https://huggingface.co/blog/harness-adapters-for-all": {
+      "at": "2026-12-08T03:32:36.432933+00:00",
+      "title": "harness adapters for all now",
+      "url": "huggingface.co/blog/harness-adapters-for-all"
     },
     "rss:https://huggingface.co/blog/hf-torchneuron": {
       "at": "2026-10-19T21:34:08.060841+00:00",
@@ -4846,6 +4866,21 @@
       "title": "studybolt every ai study tool combined into one platform",
       "url": "studybolt.ai/"
     },
+    "rss:https://news.ycombinator.com/item?id=50792109": {
+      "at": "2026-12-08T03:32:36.433061+00:00",
+      "title": "what ai math is like a look into the sub n log n multiplication algorithm",
+      "url": "vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=50796504": {
+      "at": "2026-12-08T03:32:36.433025+00:00",
+      "title": "ask hn is ai skill irrelevant",
+      "url": "news.ycombinator.com/item?id=50796504"
+    },
+    "rss:https://news.ycombinator.com/item?id=50798847": {
+      "at": "2026-12-08T03:32:36.433005+00:00",
+      "title": "nyc schools shut off ai features in google search we are taking a stand",
+      "url": "thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6722,10 +6757,25 @@
       "title": "datasette apps build custom html js apps against your data in datasette datasette advent day 6",
       "url": "simonwillison.net/2026/Dec/6/datasette-apps"
     },
+    "rss:https://simonwillison.net/2026/Dec/7/datasette-llm-2/": {
+      "at": "2026-12-08T03:32:36.433070+00:00",
+      "title": "datasette llm 0 3a0",
+      "url": "simonwillison.net/2026/Dec/7/datasette-llm-2"
+    },
     "rss:https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
       "at": "2026-12-07T11:33:09.336217+00:00",
       "title": "llm ui smells how to avoid them",
       "url": "simonwillison.net/2026/Dec/7/llm-ui-smells"
+    },
+    "rss:https://simonwillison.net/2026/Dec/7/llm/": {
+      "at": "2026-12-08T03:32:36.432943+00:00",
+      "title": "the llm cli tool with reasoning openai endpoints and integration with datasette datasette advent day 7",
+      "url": "simonwillison.net/2026/Dec/7/llm"
+    },
+    "rss:https://simonwillison.net/2026/Dec/7/transcribe-2/": {
+      "at": "2026-12-08T03:32:36.432985+00:00",
+      "title": "a web app for running live transcription through cohere transcribe 2",
+      "url": "simonwillison.net/2026/Dec/7/transcribe-2"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12731,6 +12781,11 @@
       "title": "openai s annualized revenue reportedly hovers at 50b",
       "url": "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
     },
+    "rss:https://techcrunch.com/?p=3195535": {
+      "at": "2026-12-08T03:32:36.433095+00:00",
+      "title": "qiz security raises 19m series a promising better encryption in a time of cyber anxiety",
+      "url": "techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety"
+    },
     "rss:https://techcrunch.com/?p=3195549": {
       "at": "2026-12-05T04:22:52.951479+00:00",
       "title": "tsmc adds 100b to arizona factory because everyone is thirsty for chips",
@@ -12775,6 +12830,36 @@
       "at": "2026-12-07T01:52:44.807580+00:00",
       "title": "vibe coding startup anything shuts down its ai app builder a year after reaching 100m valuation",
       "url": "techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+    },
+    "rss:https://techcrunch.com/?p=3195793": {
+      "at": "2026-12-08T03:32:36.432874+00:00",
+      "title": "openai seeks to dismiss school shooting lawsuits as judge rejects bid to seal chatgpt conversations",
+      "url": "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+    },
+    "rss:https://techcrunch.com/?p=3195834": {
+      "at": "2026-12-08T03:32:36.433087+00:00",
+      "title": "tesla spacex call off merger over disagreements on valuation",
+      "url": "techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+    },
+    "rss:https://techcrunch.com/?p=3195839": {
+      "at": "2026-12-08T03:32:36.433052+00:00",
+      "title": "cohere updates its open source transcription model launches a nano version",
+      "url": "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
+    },
+    "rss:https://techcrunch.com/?p=3196015": {
+      "at": "2026-12-08T03:32:36.433078+00:00",
+      "title": "suno wants to redefine what counts as ai generated music with new label",
+      "url": "techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label"
+    },
+    "rss:https://techcrunch.com/?p=3196131": {
+      "at": "2026-12-08T03:32:36.432804+00:00",
+      "title": "nvidia s secret deal with beijing regulators helped chinese ai labs catch up",
+      "url": "techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up"
+    },
+    "rss:https://techcrunch.com/?p=3196240": {
+      "at": "2026-12-08T03:32:36.432955+00:00",
+      "title": "instinct and doordash team up for agent led deliveries",
+      "url": "techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -22905,6 +22990,16 @@
       "title": "anthropic s bombshell cryptography breakthrough is kind of fine actually",
       "url": "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
     },
+    "rss:https://www.technologyreview.com/?p=1151253": {
+      "at": "2026-12-08T03:32:36.432918+00:00",
+      "title": "openai s chief scientist we must establish a stopping point",
+      "url": "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+    },
+    "rss:https://www.technologyreview.com/?p=1151431": {
+      "at": "2026-12-08T03:32:36.432857+00:00",
+      "title": "ai s cryptography scare exposed a communication problem that isn t going away",
+      "url": "technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -22964,6 +23059,11 @@
       "at": "2026-12-06T10:22:57.683954+00:00",
       "title": "top 100 papers of 2026 neurips 2026 preview with alphaxiv",
       "url": "latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
+    },
+    "rss:urn:latent-space:post:pod_ep_01a252aa-c85c-708e-b8aa-620c9f56ea67": {
+      "at": "2026-12-08T03:32:36.432969+00:00",
+      "title": "robotics for personal cell therapy with batch size 1 fred parietti multiply labs",
+      "url": "latent.space/p/multiply"
     },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
@@ -23236,6 +23336,6 @@
       "url": "latent.space/p/ainews-it-s-swapping-season"
     }
   },
-  "updated_at": "2026-12-07T11:33:09.336299+00:00",
+  "updated_at": "2026-12-08T03:32:36.433135+00:00",
   "version": 2
 }
