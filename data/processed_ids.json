@@ -435,6 +435,11 @@
       "title": "what s going on with the riemann hypothesis",
       "url": "arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis"
     },
+    "rss:https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/": {
+      "at": "2026-12-09T02:38:51.181982+00:00",
+      "title": "amazon rolls out delivery robots again for deliveries to texas customers",
+      "url": "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers"
+    },
     "rss:https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/": {
       "at": "2026-12-04T03:12:55.040618+00:00",
       "title": "amazon tightens safety rules after ai toys teach kids about knives and sex",
@@ -449,6 +454,11 @@
       "at": "2026-12-03T00:29:55.425202+00:00",
       "title": "google reveals gemini 4 live and gemini 4 live translate with a major speed boost",
       "url": "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+    },
+    "rss:https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/": {
+      "at": "2026-12-09T02:38:51.181890+00:00",
+      "title": "google unveils nano banana 3 image model supporting transparency and layers",
+      "url": "arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
     },
     "rss:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": {
       "at": "2026-12-04T22:03:16.339083+00:00",
@@ -484,6 +494,11 @@
       "at": "2026-10-26T15:15:20.145632+00:00",
       "title": "tesla gave up the ev crown now it wants to win the autonomy race",
       "url": "arstechnica.com/cars/2026/10/tesla-wants-ai-and-software-to-be-its-next-profit-engine"
+    },
+    "rss:https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/": {
+      "at": "2026-12-09T02:38:51.181868+00:00",
+      "title": "car prices to tick up as ai data centers gobble up chips needed by automakers",
+      "url": "arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says"
     },
     "rss:https://arstechnica.com/culture/2026/10/the-new-human-crafted-apple-music-brand-matters-in-an-ai-world/": {
       "at": "2026-10-21T23:19:26.489651+00:00",
@@ -910,6 +925,11 @@
       "title": "forget the hyperbole here s what anthropic s encryption paper really means",
       "url": "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
     },
+    "rss:https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": {
+      "at": "2026-12-09T02:38:51.181822+00:00",
+      "title": "microsoft president says ai models converse using language humans don t understand",
+      "url": "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand"
+    },
     "rss:https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": {
       "at": "2026-12-04T22:03:16.338985+00:00",
       "title": "ars live how to make sure ai benefits society",
@@ -1209,6 +1229,11 @@
       "at": "2026-12-04T03:12:55.040826+00:00",
       "title": "microsoft sued by families sick of data center s 24 7 noise high pitched squealing",
       "url": "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/": {
+      "at": "2026-12-09T02:38:51.181833+00:00",
+      "title": "new york times sues spacex to stop grok from stealing news in real time",
+      "url": "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
     },
     "rss:https://deepmind.google/blog/accelerating-antimicrobial-discovery/": {
       "at": "2026-10-15T18:20:26.786763+00:00",
@@ -2110,6 +2135,11 @@
       "title": "nvidia vera rubin nvl72 achieves up to 2x blackwell ultra performance in mlperf training v6 1",
       "url": "developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1"
     },
+    "rss:https://developer.nvidia.com/blog/?p=125408": {
+      "at": "2026-12-09T02:38:51.181879+00:00",
+      "title": "reduce reference bias and improve splice junction detection with nvidia parabricks and deepsap",
+      "url": "developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap"
+    },
     "rss:https://developer.nvidia.com/blog/?p=125410": {
       "at": "2026-11-18T19:25:53.313046+00:00",
       "title": "tackling gpu bottlenecks in plane wave dft with k point batching and mixed precision",
@@ -2214,6 +2244,16 @@
       "at": "2026-12-04T22:03:16.338924+00:00",
       "title": "measure gpu compute efficiency at scale with nvidia tensor flop utilization",
       "url": "developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126241": {
+      "at": "2026-12-09T02:38:51.181924+00:00",
+      "title": "run global kilometer scale weather simulations with 50x more energy efficiency",
+      "url": "developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126308": {
+      "at": "2026-12-09T02:38:51.181844+00:00",
+      "title": "evaluating gpu node health in ai factories with nvidia health validation",
+      "url": "developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2419,6 +2459,11 @@
       "at": "2026-11-23T22:49:13.969061+00:00",
       "title": "robotrack point tracking for real world robotic manipulation",
       "url": "huggingface.co/blog/allenai/robotrack"
+    },
+    "rss:https://huggingface.co/blog/allenai/specter3": {
+      "at": "2026-12-09T02:38:51.181799+00:00",
+      "title": "specter3 embeddings for scientific search and patent retrieval",
+      "url": "huggingface.co/blog/allenai/specter3"
     },
     "rss:https://huggingface.co/blog/allenai/statebench": {
       "at": "2026-11-03T20:31:43.801534+00:00",
@@ -4886,6 +4931,11 @@
       "title": "nyc schools shut off ai features in google search we are taking a stand",
       "url": "thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology"
     },
+    "rss:https://news.ycombinator.com/item?id=50810899": {
+      "at": "2026-12-09T02:38:51.182020+00:00",
+      "title": "state of ai 2026",
+      "url": "openrouter.ai/state-of-ai/2026"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6277,6 +6327,11 @@
       "title": "how v7 gives ai agents institutional memory",
       "url": "openai.com/index/v7"
     },
+    "rss:https://openai.com/index/vulnerability-response-with-ai": {
+      "at": "2026-12-09T02:38:51.181857+00:00",
+      "title": "scaling a coordinated response to critical vulnerabilities",
+      "url": "openai.com/index/vulnerability-response-with-ai"
+    },
     "rss:https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training": {
       "at": "2026-08-28T01:13:09.165373+00:00",
       "title": "better answers broader thinking what students gain from chatgpt and critical thinking training",
@@ -6391,6 +6446,11 @@
       "at": "2026-08-19T20:13:45.261360+00:00",
       "title": "from pixels to planning earth ai for nature restoration",
       "url": "research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration"
+    },
+    "rss:https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/": {
+      "at": "2026-12-09T02:38:51.181960+00:00",
+      "title": "global models local rivers our flood forecasting pilot with the wmo",
+      "url": "research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo"
     },
     "rss:https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/": {
       "at": "2026-08-26T18:46:54.599561+00:00",
@@ -6786,6 +6846,21 @@
       "at": "2026-12-08T03:32:36.432985+00:00",
       "title": "a web app for running live transcription through cohere transcribe 2",
       "url": "simonwillison.net/2026/Dec/7/transcribe-2"
+    },
+    "rss:https://simonwillison.net/2026/Dec/8/anthropic/": {
+      "at": "2026-12-09T02:38:51.181991+00:00",
+      "title": "quoting anthropic",
+      "url": "simonwillison.net/2026/Dec/8/anthropic"
+    },
+    "rss:https://simonwillison.net/2026/Dec/8/earshot/": {
+      "at": "2026-12-09T02:38:51.181785+00:00",
+      "title": "earshot speech to text that stays on your device",
+      "url": "simonwillison.net/2026/Dec/8/earshot"
+    },
+    "rss:https://simonwillison.net/2026/Dec/8/the-datasette-json-api/": {
+      "at": "2026-12-09T02:38:51.181949+00:00",
+      "title": "the datasette json api datasette advent day 8",
+      "url": "simonwillison.net/2026/Dec/8/the-datasette-json-api"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12856,10 +12931,20 @@
       "title": "cohere updates its open source transcription model launches a nano version",
       "url": "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
     },
+    "rss:https://techcrunch.com/?p=3195843": {
+      "at": "2026-12-09T02:38:51.182010+00:00",
+      "title": "canva launches cora a new ai assistant after layoffs and slowing growth",
+      "url": "techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"
+    },
     "rss:https://techcrunch.com/?p=3195971": {
       "at": "2026-12-08T16:45:07.889496+00:00",
       "title": "inco ai wants to speed up ai inference using you guessed it ai agents",
       "url": "techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents"
+    },
+    "rss:https://techcrunch.com/?p=3196011": {
+      "at": "2026-12-09T02:38:51.182029+00:00",
+      "title": "elon musk s tesla spacex mega merger was never going to add up",
+      "url": "techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up"
     },
     "rss:https://techcrunch.com/?p=3196015": {
       "at": "2026-12-08T03:32:36.433078+00:00",
@@ -12886,6 +12971,11 @@
       "title": "nothing s 199 notetaking earbuds is the company s first bet at ai productivity",
       "url": "techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity"
     },
+    "rss:https://techcrunch.com/?p=3196306": {
+      "at": "2026-12-09T02:38:51.181909+00:00",
+      "title": "google s nano banana 3 adds layers to take on pro image editing",
+      "url": "techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"
+    },
     "rss:https://techcrunch.com/?p=3196352": {
       "at": "2026-12-08T16:45:07.889457+00:00",
       "title": "the new york times sues spacexai for allegedly training grok on its copyrighted work",
@@ -12905,6 +12995,36 @@
       "at": "2026-12-08T16:45:07.889432+00:00",
       "title": "nvidia keeps finding out about chip diversion from journalists",
       "url": "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists"
+    },
+    "rss:https://techcrunch.com/?p=3196454": {
+      "at": "2026-12-09T02:38:51.181899+00:00",
+      "title": "us charges 3 men with diverting nvidia gpus to sell to megaspeed",
+      "url": "techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed"
+    },
+    "rss:https://techcrunch.com/?p=3196455": {
+      "at": "2026-12-09T02:38:51.182000+00:00",
+      "title": "quiver debuts a newsreader that uses ai to organize articles by topic",
+      "url": "techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic"
+    },
+    "rss:https://techcrunch.com/?p=3196485": {
+      "at": "2026-12-09T02:38:51.182040+00:00",
+      "title": "interesting fact nvidia took enron s place on the s p 500",
+      "url": "techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500"
+    },
+    "rss:https://techcrunch.com/?p=3196540": {
+      "at": "2026-12-09T02:38:51.181810+00:00",
+      "title": "anthropic bans use of claude to research vulnerabilities in widely used encryption",
+      "url": "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"
+    },
+    "rss:https://techcrunch.com/?p=3196604": {
+      "at": "2026-12-09T02:38:51.181970+00:00",
+      "title": "concept raises 18m to teach ai agents how to be good coworkers",
+      "url": "techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers"
+    },
+    "rss:https://techcrunch.com/?p=3196616": {
+      "at": "2026-12-09T02:38:51.181741+00:00",
+      "title": "microsoft ai agents evade humans invented their own language calls for laws to restrict dangers",
+      "url": "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23045,6 +23165,11 @@
       "title": "ai s cryptography scare exposed a communication problem that isn t going away",
       "url": "technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away"
     },
+    "rss:https://www.technologyreview.com/?p=1151617": {
+      "at": "2026-12-09T02:38:51.181934+00:00",
+      "title": "the creator of pokémon go has built an ai model that mirrors the real world",
+      "url": "technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -23396,6 +23521,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-08T16:45:07.889584+00:00",
+  "updated_at": "2026-12-09T02:38:51.182078+00:00",
   "version": 2
 }
