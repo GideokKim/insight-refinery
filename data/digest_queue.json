@@ -1,5 +1,116 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-09T02:38:47.467931+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126296",
+        "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+        "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+        "author": "Stephen Sachs",
+        "published_at": "2026-12-09T18:09:51+00:00"
+      },
+      "insight": {
+        "title_ko": "런타임 진단으로 NCCL 통신 문제 해결하기",
+        "summary_ko": [
+          "NVIDIA NCCL은 다중 GPU 및 노드 간 통신을 최적화하는 핵심 라이브러리 역할을 담당합니다.",
+          "통신 실패 시 발생하는 오류는 전체 컴퓨팅 패브릭에 영향을 미치는 NCCL 에러로 나타납니다.",
+          "새로운 런타임 진단 기능을 활용하면 이러한 복잡한 통신 문제를 더 빠르게 해결할 수 있습니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "OpenAI News",
+        "source_type": "rss",
+        "external_id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "author": null,
+        "published_at": "2026-12-09T16:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "Mazda와 OpenAI의 Astra 기반 자동차 디자인 혁신",
+        "summary_ko": [
+          "Mazda와 OpenAI는 AI Agent를 활용해 자동차 디자인 과정을 재정의하는 협력을 탐색하고 있습니다.",
+          "시뮬레이션을 통해 충돌 부품을 테스트하고 공기역학을 개선하여 미래 연구에 반영합니다.",
+          "이번 협업은 인공지능 기술이 실제 차량 제조 및 설계 영역으로 확장되는 중요한 사례입니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57",
+        "title": "[AINews] Nano Banana 3: Editability is All You Need",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "author": "swyx .ai",
+        "published_at": "2026-12-09T12:07:44+00:00"
+      },
+      "insight": {
+        "title_ko": "Google DeepMind, 이미지 편집 특화 모델 Nano Banana 3 공개",
+        "summary_ko": [
+          "Google DeepMind은 객체 분리 및 레이어 편집 기능에 초점을 맞춘 이미지 편집 모델 Nano Banana 3를 출시했습니다.",
+          "이 모델은 일관된 캐릭터 유지, 정밀한 색상 제어, 투명 배경 및 SVG 레이어 출력 등 향상된 편집 기능을 제공합니다.",
+          "Gemini API와 AI Studio를 비롯해 Google의 다양한 소비자 및 엔터프라이즈 제품군 전반에 즉시 적용되었습니다."
+        ],
+        "category": "Vision",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hugging Face Blog",
+        "source_type": "rss",
+        "external_id": "https://huggingface.co/blog/recall-eval",
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "url": "https://huggingface.co/blog/recall-eval",
+        "author": null,
+        "published_at": "2026-12-09T00:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "에이전트 메모리 평가 도구 recall-eval 소개",
+        "summary_ko": [
+          "Hugging Face는 AI 에이전트의 메모리 능력을 평가하기 위한 recall-eval을 공개했습니다.",
+          "이 도구는 에이전트가 방대한 정보 속에서 필요한 답변을 정확히 찾아내는지 측정합니다.",
+          "에이전트 기반 시스템의 성능을 검증하고 개선하는 데 실무적으로 활용될 수 있습니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126332",
+        "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+        "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+        "author": "Amr Elmeleegy",
+        "published_at": "2026-12-08T15:33:42+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA Blackwell과 Rubin에서의 Amazon Ergo 활용",
+        "summary_ko": [
+          "Amazon Frontier Model Research는 소프트웨어 엔지니어링과 장기 에이전트 워크플로우를 위해 설계된 오픈 웨이트 모델 Amazon Ergo를 공개했습니다.",
+          "장기 실행 코딩 작업은 에이전트가 소스 파일을 넘나들며 문서를 참고하고 반복적으로 편집 및 테스트를 수행해야 합니다.",
+          "NVIDIA Vera Rubin과 NVIDIA Blackwell 아키텍처는 다수의 코딩 에이전트를 서비스할 때 세션 응답성을 유지하고 높은 총 처리량을 지원합니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }

@@ -1395,6 +1395,11 @@
       "title": "introducing weathernext 3 our most advanced and accurate global weather ai model",
       "url": "deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model"
     },
+    "rss:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
+      "at": "2026-12-09T19:01:11.513288+00:00",
+      "title": "nano banana 3 brings precise creative control to your images",
+      "url": "deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images"
+    },
     "rss:https://deepmind.google/blog/on-device-ai-scam-detection-mddi/": {
       "at": "2026-10-14T07:38:25.402355+00:00",
       "title": "google deepmind and singapore government collaborate to build fine tuned ai model for scam detection",
@@ -2250,10 +2255,20 @@
       "title": "run global kilometer scale weather simulations with 50x more energy efficiency",
       "url": "developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126296": {
+      "at": "2026-12-09T19:01:11.513019+00:00",
+      "title": "solve nccl communication issues faster with runtime diagnostics",
+      "url": "developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126308": {
       "at": "2026-12-09T02:38:51.181844+00:00",
       "title": "evaluating gpu node health in ai factories with nvidia health validation",
       "url": "developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126332": {
+      "at": "2026-12-09T19:01:11.513090+00:00",
+      "title": "scale coding agents with amazon ergo on nvidia vera rubin and nvidia blackwell",
+      "url": "developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2668,6 +2683,11 @@
       "title": "an indic voice agent with cuga",
       "url": "huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"
     },
+    "rss:https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+      "at": "2026-12-09T19:01:11.513101+00:00",
+      "title": "agents that wake up how cuga listens acts and reports back",
+      "url": "huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+    },
     "rss:https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
       "at": "2026-12-01T23:53:59.582170+00:00",
       "title": "harness engineering through configuration what vakra taught cuga",
@@ -2892,6 +2912,11 @@
       "at": "2026-12-04T03:12:55.040554+00:00",
       "title": "welcome qwen 4 cutting edge intelligence on device",
       "url": "huggingface.co/blog/qwen4"
+    },
+    "rss:https://huggingface.co/blog/recall-eval": {
+      "at": "2026-12-09T19:01:11.513080+00:00",
+      "title": "can your agent s memory find the answer introducing recall eval",
+      "url": "huggingface.co/blog/recall-eval"
     },
     "rss:https://huggingface.co/blog/reflection-beam": {
       "at": "2026-10-16T13:16:45.733239+00:00",
@@ -4936,6 +4961,26 @@
       "title": "state of ai 2026",
       "url": "openrouter.ai/state-of-ai/2026"
     },
+    "rss:https://news.ycombinator.com/item?id=50812260": {
+      "at": "2026-12-09T19:01:11.513281+00:00",
+      "title": "i am curious about the anti ai motivations",
+      "url": "twitter.com/ID_AA_Carmack/status/2130364067005251907"
+    },
+    "rss:https://news.ycombinator.com/item?id=50816789": {
+      "at": "2026-12-09T19:01:11.513274+00:00",
+      "title": "ai made me quit my developer career",
+      "url": "isellsoap.net/articles/ai-made-me-quit-my-developer-career"
+    },
+    "rss:https://news.ycombinator.com/item?id=50822944": {
+      "at": "2026-12-09T19:01:11.513261+00:00",
+      "title": "why are we taking ai executives seriously",
+      "url": "news.ycombinator.com/item?id=50822944"
+    },
+    "rss:https://news.ycombinator.com/item?id=50823054": {
+      "at": "2026-12-09T19:01:11.513253+00:00",
+      "title": "americans sour on nvidia ceo huang skeptical of ai reuters ipsos poll finds",
+      "url": "reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5005,6 +5050,11 @@
       "at": "2026-12-04T22:03:16.339076+00:00",
       "title": "netomi unlocks the agentic web for the enterprise",
       "url": "openai.com/business/customer-stories/netomi-2026"
+    },
+    "rss:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+      "at": "2026-12-09T19:01:11.513230+00:00",
+      "title": "perplexity builds and secures ai search with codex and daybreak",
+      "url": "openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     "rss:https://openai.com/business/customer-stories/pillsbury": {
       "at": "2026-12-04T14:03:30.134754+00:00",
@@ -5833,6 +5883,11 @@
       "at": "2026-11-19T01:54:11.351136+00:00",
       "title": "managing frontier ai risk from training to deployment",
       "url": "openai.com/index/managing-frontier-ai-risk"
+    },
+    "rss:https://openai.com/index/mazda-openai-automotive-design-astra": {
+      "at": "2026-12-09T19:01:11.513055+00:00",
+      "title": "how mazda and openai are rethinking automotive design with astra",
+      "url": "openai.com/index/mazda-openai-automotive-design-astra"
     },
     "rss:https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
       "at": "2026-11-06T20:28:28.296506+00:00",
@@ -6852,6 +6907,11 @@
       "title": "quoting anthropic",
       "url": "simonwillison.net/2026/Dec/8/anthropic"
     },
+    "rss:https://simonwillison.net/2026/Dec/8/datasette/": {
+      "at": "2026-12-09T19:01:11.513294+00:00",
+      "title": "datasette 0 65 7",
+      "url": "simonwillison.net/2026/Dec/8/datasette"
+    },
     "rss:https://simonwillison.net/2026/Dec/8/earshot/": {
       "at": "2026-12-09T02:38:51.181785+00:00",
       "title": "earshot speech to text that stays on your device",
@@ -6861,6 +6921,16 @@
       "at": "2026-12-09T02:38:51.181949+00:00",
       "title": "the datasette json api datasette advent day 8",
       "url": "simonwillison.net/2026/Dec/8/the-datasette-json-api"
+    },
+    "rss:https://simonwillison.net/2026/Dec/9/datasette/": {
+      "at": "2026-12-09T19:01:11.513211+00:00",
+      "title": "datasette 1 0a48",
+      "url": "simonwillison.net/2026/Dec/9/datasette"
+    },
+    "rss:https://simonwillison.net/2026/Dec/9/dbshare-town/": {
+      "at": "2026-12-09T19:01:11.513221+00:00",
+      "title": "dbshare town publishes sqlite databases via at protocol and bluesky",
+      "url": "simonwillison.net/2026/Dec/9/dbshare-town"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -12991,10 +13061,20 @@
       "title": "roblox brings its ai game creation tool build to the us",
       "url": "techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
     },
+    "rss:https://techcrunch.com/?p=3196396": {
+      "at": "2026-12-09T19:01:11.513185+00:00",
+      "title": "this tiny pink gadget from amazon listened to my conversations for four days and everyone else s too",
+      "url": "techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device"
+    },
     "rss:https://techcrunch.com/?p=3196399": {
       "at": "2026-12-08T16:45:07.889432+00:00",
       "title": "nvidia keeps finding out about chip diversion from journalists",
       "url": "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists"
+    },
+    "rss:https://techcrunch.com/?p=3196405": {
+      "at": "2026-12-09T19:01:11.513112+00:00",
+      "title": "founder who sold fig to amazon raises 41m to bring vibe coding to businesses",
+      "url": "techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses"
     },
     "rss:https://techcrunch.com/?p=3196454": {
       "at": "2026-12-09T02:38:51.181899+00:00",
@@ -13016,6 +13096,11 @@
       "title": "anthropic bans use of claude to research vulnerabilities in widely used encryption",
       "url": "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption"
     },
+    "rss:https://techcrunch.com/?p=3196547": {
+      "at": "2026-12-09T19:01:11.513194+00:00",
+      "title": "reflection robotics new model aims to one shot electronics manufacturing",
+      "url": "techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing"
+    },
     "rss:https://techcrunch.com/?p=3196604": {
       "at": "2026-12-09T02:38:51.181970+00:00",
       "title": "concept raises 18m to teach ai agents how to be good coworkers",
@@ -13025,6 +13110,31 @@
       "at": "2026-12-09T02:38:51.181741+00:00",
       "title": "microsoft ai agents evade humans invented their own language calls for laws to restrict dangers",
       "url": "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+    },
+    "rss:https://techcrunch.com/?p=3196668": {
+      "at": "2026-12-09T19:01:11.513125+00:00",
+      "title": "billionaire investor chamath palihapitiya is betting arizona will be the next ai data center hotspot",
+      "url": "techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"
+    },
+    "rss:https://techcrunch.com/?p=3196813": {
+      "at": "2026-12-09T19:01:11.513165+00:00",
+      "title": "google launches gemini minis cute assistants like dots and muse meant to help you with work",
+      "url": "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"
+    },
+    "rss:https://techcrunch.com/?p=3197099": {
+      "at": "2026-12-09T19:01:11.513139+00:00",
+      "title": "agentphone raises 4 5m to give ai agents their own phone numbers",
+      "url": "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers"
+    },
+    "rss:https://techcrunch.com/?p=3197210": {
+      "at": "2026-12-09T19:01:11.513246+00:00",
+      "title": "chatgpt is once again apple s most downloaded free iphone app in the us",
+      "url": "techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us"
+    },
+    "rss:https://techcrunch.com/?p=3197217": {
+      "at": "2026-12-09T19:01:11.513237+00:00",
+      "title": "as google launches its ai agent minis meta s muse comes to messenger",
+      "url": "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23105,6 +23215,11 @@
       "title": "rethinking governance for ai at scale",
       "url": "technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale"
     },
+    "rss:https://www.technologyreview.com/?p=1148896": {
+      "at": "2026-12-09T19:01:11.513178+00:00",
+      "title": "fraud prevention as a catalyst for growth",
+      "url": "technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth"
+    },
     "rss:https://www.technologyreview.com/?p=1148908": {
       "at": "2026-12-04T14:03:30.134657+00:00",
       "title": "building for two complementary modes of ai work",
@@ -23169,6 +23284,11 @@
       "at": "2026-12-09T02:38:51.181934+00:00",
       "title": "the creator of pokémon go has built an ai model that mirrors the real world",
       "url": "technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
+    },
+    "rss:https://www.technologyreview.com/?p=1151901": {
+      "at": "2026-12-09T19:01:11.513149+00:00",
+      "title": "a landmark report forecast ai doom by 2030 we checked if it s on track",
+      "url": "technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
     },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
@@ -23410,6 +23530,11 @@
       "title": "ainews kimi 3 1 pro 104ba 2 8t fable 5 1 class open weights narrows closed ai lead to 1 month and pro highspeed api with 2 3 speed",
       "url": "latent.space/p/ainews-kimi-31"
     },
+    "rss:urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57": {
+      "at": "2026-12-09T19:01:11.513067+00:00",
+      "title": "ainews nano banana 3 editability is all you need",
+      "url": "latent.space/p/ainews-nano-banana-3-editability-is-all-you-need"
+    },
     "rss:urn:latent-space:post:post_b104ae7d-0991-4ed4-b1c3-402861a8cd00": {
       "at": "2026-11-13T09:32:49.138387+00:00",
       "title": "ai ambition artcraft cloned photoshop and now wants to rebuild everything",
@@ -23521,6 +23646,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-09T02:38:51.182078+00:00",
+  "updated_at": "2026-12-09T19:01:11.513323+00:00",
   "version": 2
 }
