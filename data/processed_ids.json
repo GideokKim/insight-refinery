@@ -1235,6 +1235,11 @@
       "title": "new york times sues spacex to stop grok from stealing news in real time",
       "url": "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
     },
+    "rss:https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/": {
+      "at": "2026-12-10T08:51:45.125965+00:00",
+      "title": "unsealed texts show alice huang s alleged role in smuggling nvidia chips to china",
+      "url": "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china"
+    },
     "rss:https://deepmind.google/blog/accelerating-antimicrobial-discovery/": {
       "at": "2026-10-15T18:20:26.786763+00:00",
       "title": "accelerating the search for antimicrobial peptides with google antigravity",
@@ -2294,6 +2299,11 @@
       "at": "2026-08-19T12:28:12.501822+00:00",
       "title": "same cluster 33 points more utilization what changed was the order",
       "url": "huggingface.co/blog/Dharma-AI/gpu-management-pt2"
+    },
+    "rss:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+      "at": "2026-12-10T08:51:45.125988+00:00",
+      "title": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx nvidia gb10",
+      "url": "huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
     },
     "rss:https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time": {
       "at": "2026-11-18T19:25:53.312995+00:00",
@@ -4981,6 +4991,16 @@
       "title": "americans sour on nvidia ceo huang skeptical of ai reuters ipsos poll finds",
       "url": "reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09"
     },
+    "rss:https://news.ycombinator.com/item?id=50828791": {
+      "at": "2026-12-10T08:51:45.125973+00:00",
+      "title": "how much water and electricity does ai use",
+      "url": "openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    "rss:https://news.ycombinator.com/item?id=50833479": {
+      "at": "2026-12-10T08:51:45.125879+00:00",
+      "title": "us draft law that could restrict publication of open weights ai models pdf",
+      "url": "sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6382,6 +6402,11 @@
       "title": "how v7 gives ai agents institutional memory",
       "url": "openai.com/index/v7"
     },
+    "rss:https://openai.com/index/violence-interventions-in-chatgpt": {
+      "at": "2026-12-10T08:51:45.125908+00:00",
+      "title": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
+      "url": "openai.com/index/violence-interventions-in-chatgpt"
+    },
     "rss:https://openai.com/index/vulnerability-response-with-ai": {
       "at": "2026-12-09T02:38:51.181857+00:00",
       "title": "scaling a coordinated response to critical vulnerabilities",
@@ -6817,6 +6842,16 @@
       "title": "ty 1 0",
       "url": "simonwillison.net/2026/Dec/1/ty"
     },
+    "rss:https://simonwillison.net/2026/Dec/10/claude-model-4/": {
+      "at": "2026-12-10T08:51:45.125825+00:00",
+      "title": "quoting claude model 4",
+      "url": "simonwillison.net/2026/Dec/10/claude-model-4"
+    },
+    "rss:https://simonwillison.net/2026/Dec/10/donate/": {
+      "at": "2026-12-10T08:51:45.126010+00:00",
+      "title": "psf fundraiser campaign for 2026",
+      "url": "simonwillison.net/2026/Dec/10/donate"
+    },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
       "title": "datasette charts datasette advent day 2",
@@ -6922,6 +6957,11 @@
       "title": "the datasette json api datasette advent day 8",
       "url": "simonwillison.net/2026/Dec/8/the-datasette-json-api"
     },
+    "rss:https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/": {
+      "at": "2026-12-10T08:51:45.125929+00:00",
+      "title": "datasette llama server mac 1 1 1a0",
+      "url": "simonwillison.net/2026/Dec/9/datasette-llama-server-mac"
+    },
     "rss:https://simonwillison.net/2026/Dec/9/datasette/": {
       "at": "2026-12-09T19:01:11.513211+00:00",
       "title": "datasette 1 0a48",
@@ -6931,6 +6971,11 @@
       "at": "2026-12-09T19:01:11.513221+00:00",
       "title": "dbshare town publishes sqlite databases via at protocol and bluesky",
       "url": "simonwillison.net/2026/Dec/9/dbshare-town"
+    },
+    "rss:https://simonwillison.net/2026/Dec/9/running-local-llms/": {
+      "at": "2026-12-10T08:51:45.125917+00:00",
+      "title": "running local llms like qwen inside datasette to analyze data and build custom apps advent day 9",
+      "url": "simonwillison.net/2026/Dec/9/running-local-llms"
     },
     "rss:https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/": {
       "at": "2026-11-01T23:35:58.850282+00:00",
@@ -13121,10 +13166,20 @@
       "title": "google launches gemini minis cute assistants like dots and muse meant to help you with work",
       "url": "techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"
     },
+    "rss:https://techcrunch.com/?p=3196905": {
+      "at": "2026-12-10T08:51:45.126004+00:00",
+      "title": "nothing plans to be more than a challenger in ai wearables says carl pei",
+      "url": "techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei"
+    },
     "rss:https://techcrunch.com/?p=3197099": {
       "at": "2026-12-09T19:01:11.513139+00:00",
       "title": "agentphone raises 4 5m to give ai agents their own phone numbers",
       "url": "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers"
+    },
+    "rss:https://techcrunch.com/?p=3197200": {
+      "at": "2026-12-10T08:51:45.125957+00:00",
+      "title": "world mechanics launches with 30 million to peer inside the ai that powers robots",
+      "url": "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots"
     },
     "rss:https://techcrunch.com/?p=3197210": {
       "at": "2026-12-09T19:01:11.513246+00:00",
@@ -13135,6 +13190,41 @@
       "at": "2026-12-09T19:01:11.513237+00:00",
       "title": "as google launches its ai agent minis meta s muse comes to messenger",
       "url": "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+    },
+    "rss:https://techcrunch.com/?p=3197251": {
+      "at": "2026-12-10T08:51:45.125995+00:00",
+      "title": "claude s new explore page will let you find artifacts created by your colleagues",
+      "url": "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues"
+    },
+    "rss:https://techcrunch.com/?p=3197273": {
+      "at": "2026-12-10T08:51:45.125940+00:00",
+      "title": "former product chief at x launches trust infrastructure startup called foil",
+      "url": "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil"
+    },
+    "rss:https://techcrunch.com/?p=3197286": {
+      "at": "2026-12-10T08:51:45.125981+00:00",
+      "title": "senator hawley introduces a data center moratorium bill the first from a republican",
+      "url": "techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican"
+    },
+    "rss:https://techcrunch.com/?p=3197301": {
+      "at": "2026-12-10T08:51:45.125897+00:00",
+      "title": "ai s jevons paradox may be losing steam",
+      "url": "techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
+    },
+    "rss:https://techcrunch.com/?p=3197412": {
+      "at": "2026-12-10T08:51:45.125948+00:00",
+      "title": "ai drug discovery startup valkai hits 1 5b valuation after checks from sequoia index a16z",
+      "url": "techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z"
+    },
+    "rss:https://techcrunch.com/?p=3197414": {
+      "at": "2026-12-10T08:51:45.126016+00:00",
+      "title": "nvidia has reduced ceo jensen huang s salary to 1",
+      "url": "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1"
+    },
+    "rss:https://techcrunch.com/?p=3197455": {
+      "at": "2026-12-10T08:51:45.125888+00:00",
+      "title": "nvidia just issued a slew of new warnings about problems with its business",
+      "url": "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23440,6 +23530,11 @@
       "title": "coding from the himalayas with an offline ai agent",
       "url": "latent.space/p/offline-coding"
     },
+    "rss:urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d": {
+      "at": "2026-12-10T08:51:45.125862+00:00",
+      "title": "ainews the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
+      "url": "latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus"
+    },
     "rss:urn:latent-space:post:post_5b764e38-11dc-428b-b25b-2b9b740ebb8b": {
       "at": "2026-10-31T16:06:21.825999+00:00",
       "title": "agents prompt people using agents for long horizon financial work",
@@ -23646,6 +23741,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-09T19:01:11.513323+00:00",
+  "updated_at": "2026-12-10T08:51:45.126046+00:00",
   "version": 2
 }
