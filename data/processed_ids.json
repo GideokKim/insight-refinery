@@ -2310,6 +2310,11 @@
       "title": "scale coding agents with amazon ergo on nvidia vera rubin and nvidia blackwell",
       "url": "developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126519": {
+      "at": "2026-12-12T12:19:50.711107+00:00",
+      "title": "serve more shoppers at once scale your retail ai assistant with nvidia nemotron",
+      "url": "developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron"
+    },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
       "title": "the definitive fine tuning guide for 3d generation models",
@@ -2600,6 +2605,11 @@
       "title": "the model that didn t exist so you made it yourself",
       "url": "huggingface.co/blog/building-with-ml-intern"
     },
+    "rss:https://huggingface.co/blog/color-speech": {
+      "at": "2026-12-12T12:19:50.711178+00:00",
+      "title": "accelerating color s beta development with open models",
+      "url": "huggingface.co/blog/color-speech"
+    },
     "rss:https://huggingface.co/blog/cwe-bench": {
       "at": "2026-11-04T03:01:01.667290+00:00",
       "title": "cwe bench v2 more coverage quality and transparency",
@@ -2614,6 +2624,11 @@
       "at": "2026-09-22T18:13:43.596069+00:00",
       "title": "how uk aisi and evaleval are making benchmark results reproducible",
       "url": "huggingface.co/blog/evaleval-aisi"
+    },
+    "rss:https://huggingface.co/blog/evaleval-eu-ai-office": {
+      "at": "2026-12-12T12:19:50.711139+00:00",
+      "title": "open standardized reporting for the eu ai office s harmful manipulation evaluations",
+      "url": "huggingface.co/blog/evaleval-eu-ai-office"
     },
     "rss:https://huggingface.co/blog/flux-3": {
       "at": "2026-10-15T18:20:26.786827+00:00",
@@ -5111,6 +5126,16 @@
       "title": "updating the alignment and ai r d risk assessments from our august risk report",
       "url": "anthropic.com/news/risk-report-updates"
     },
+    "rss:https://news.ycombinator.com/item?id=50854831": {
+      "at": "2026-12-12T12:19:50.711163+00:00",
+      "title": "ask hn technical books for learning ai",
+      "url": "news.ycombinator.com/item?id=50854831"
+    },
+    "rss:https://news.ycombinator.com/item?id=50863065": {
+      "at": "2026-12-12T12:19:50.711079+00:00",
+      "title": "search smuggling ai rigs its research to prove its point",
+      "url": "danshapiro.com/blog/2026/12/search-smuggling"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -7007,6 +7032,21 @@
       "title": "sqlite utils 4 3",
       "url": "simonwillison.net/2026/Dec/10/sqlite-utils"
     },
+    "rss:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
+      "at": "2026-12-12T12:19:50.711098+00:00",
+      "title": "adding graphql support to datasette and assembling queries with datasette agent advent day 11",
+      "url": "simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+    },
+    "rss:https://simonwillison.net/2026/Dec/11/datasette-graphql/": {
+      "at": "2026-12-12T12:19:50.711156+00:00",
+      "title": "datasette graphql 3 2a0",
+      "url": "simonwillison.net/2026/Dec/11/datasette-graphql"
+    },
+    "rss:https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
+      "at": "2026-12-12T12:19:50.711071+00:00",
+      "title": "gpt 6 3 astra",
+      "url": "simonwillison.net/2026/Dec/11/gpt-63-astra"
+    },
     "rss:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {
       "at": "2026-12-11T21:58:57.313096+00:00",
       "title": "unpatched critical vulnerabilities in orjson",
@@ -7121,6 +7161,11 @@
       "at": "2026-12-10T08:51:45.125929+00:00",
       "title": "datasette llama server mac 1 1 1a0",
       "url": "simonwillison.net/2026/Dec/9/datasette-llama-server-mac"
+    },
+    "rss:https://simonwillison.net/2026/Dec/9/datasette-llama-server/": {
+      "at": "2026-12-12T12:19:50.711149+00:00",
+      "title": "datasette llama server 0 1a0",
+      "url": "simonwillison.net/2026/Dec/9/datasette-llama-server"
     },
     "rss:https://simonwillison.net/2026/Dec/9/datasette/": {
       "at": "2026-12-09T19:01:11.513211+00:00",
@@ -13450,6 +13495,11 @@
       "at": "2026-12-11T21:58:57.313237+00:00",
       "title": "sex drugs and security clearances the trouble with nationalizing ai",
       "url": "techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
+    },
+    "rss:https://techcrunch.com/?p=3198032": {
+      "at": "2026-12-12T12:19:50.711086+00:00",
+      "title": "zoox co founder s newest project is a shape shifting delivery robot",
+      "url": "techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
     },
     "rss:https://techcrunch.com/?p=3198112": {
       "at": "2026-12-11T21:58:57.313301+00:00",
@@ -23775,6 +23825,11 @@
       "title": "coding from the himalayas with an offline ai agent",
       "url": "latent.space/p/offline-coding"
     },
+    "rss:urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457": {
+      "at": "2026-12-12T12:19:50.711063+00:00",
+      "title": "ainews trace act tracks open weights downloads",
+      "url": "latent.space/p/ainews-template-substack-style-02ee96225573512b"
+    },
     "rss:urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d": {
       "at": "2026-12-10T08:51:45.125862+00:00",
       "title": "ainews the race for the personal superintelligence muse 30m mau 32 d14 retention beating chatgpt muse charm positive reviews",
@@ -23844,6 +23899,11 @@
       "at": "2026-11-11T18:43:32.733931+00:00",
       "title": "ainews mercor 750m series d at 20b valuation 3b run rate",
       "url": "latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate"
+    },
+    "rss:urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff": {
+      "at": "2026-12-12T12:19:50.711020+00:00",
+      "title": "ainews gpt 6 3 astra openai s 11th birthday gift is smarter 3x cheaper cost per task native audio video incredible at 3d rendering persistent mode",
+      "url": "latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07"
     },
     "rss:urn:latent-space:post:post_a954b2a3-7633-4f51-bdca-627a4cc7f380": {
       "at": "2026-11-20T10:01:49.694534+00:00",
@@ -23991,6 +24051,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-11T21:58:57.313351+00:00",
+  "updated_at": "2026-12-12T12:19:50.711204+00:00",
   "version": 2
 }
