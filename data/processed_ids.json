@@ -5141,6 +5141,16 @@
       "title": "search smuggling ai rigs its research to prove its point",
       "url": "danshapiro.com/blog/2026/12/search-smuggling"
     },
+    "rss:https://news.ycombinator.com/item?id=50869724": {
+      "at": "2026-12-13T23:47:56.847288+00:00",
+      "title": "ai agent cracks hdmi s hdcp 2 x encryption with keys from 303 monitors",
+      "url": "mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models"
+    },
+    "rss:https://news.ycombinator.com/item?id=50879862": {
+      "at": "2026-12-13T23:47:56.847275+00:00",
+      "title": "ai is writing the equivalent of the public internet every 15 days",
+      "url": "sid.ai/research/llm-output-vs-human-text"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -7066,6 +7076,11 @@
       "at": "2026-12-13T05:37:42.166374+00:00",
       "title": "sign in with bluesky for datasette plus an introduction to datasette permissions advent day 12",
       "url": "simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
+    },
+    "rss:https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+      "at": "2026-12-13T23:47:56.847231+00:00",
+      "title": "gpt 6 3 astra is a beast at video creation and 3d modeling",
+      "url": "simonwillison.net/2026/Dec/13/astra-is-a-beast"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -13511,6 +13526,11 @@
       "title": "sex drugs and security clearances the trouble with nationalizing ai",
       "url": "techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
     },
+    "rss:https://techcrunch.com/?p=3197984": {
+      "at": "2026-12-13T23:47:56.847338+00:00",
+      "title": "there s more to the ai viking slop that s circulating the internet",
+      "url": "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet"
+    },
     "rss:https://techcrunch.com/?p=3198032": {
       "at": "2026-12-12T12:19:50.711086+00:00",
       "title": "zoox co founder s newest project is a shape shifting delivery robot",
@@ -13535,6 +13555,21 @@
       "at": "2026-12-13T05:37:42.166383+00:00",
       "title": "google may have paused its work with data labeling startup mercor",
       "url": "techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
+    },
+    "rss:https://techcrunch.com/?p=3198282": {
+      "at": "2026-12-13T23:47:56.847317+00:00",
+      "title": "researchers found that video games like tetris can hinder ai cyberattacks",
+      "url": "techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+    },
+    "rss:https://techcrunch.com/?p=3198302": {
+      "at": "2026-12-13T23:47:56.847301+00:00",
+      "title": "claude users biggest request is ai safety",
+      "url": "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+    },
+    "rss:https://techcrunch.com/?p=3198310": {
+      "at": "2026-12-13T23:47:56.847326+00:00",
+      "title": "in 2027 apple could launch smart glasses and so many iphones",
+      "url": "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24081,6 +24116,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-13T05:37:42.166410+00:00",
+  "updated_at": "2026-12-13T23:47:56.847377+00:00",
   "version": 2
 }
