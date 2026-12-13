@@ -3118,6 +3118,11 @@
       "title": "import ai 483 google s self healing datacenter autonomous electrical engineering ai and the scientific method",
       "url": "importai.substack.com/p/import-ai-483-googles-self-healing"
     },
+    "rss:https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
+      "at": "2026-12-13T05:37:42.166340+00:00",
+      "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
+      "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+    },
     "rss:https://news.ycombinator.com/item?id=49299282": {
       "at": "2026-08-19T14:23:12.191457+00:00",
       "title": "when genius fails the intellectual arrogance of the ai labs",
@@ -7051,6 +7056,16 @@
       "at": "2026-12-11T21:58:57.313096+00:00",
       "title": "unpatched critical vulnerabilities in orjson",
       "url": "simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"
+    },
+    "rss:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
+      "at": "2026-12-13T05:37:42.166355+00:00",
+      "title": "datasette auth atproto 0 1",
+      "url": "simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+    },
+    "rss:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": {
+      "at": "2026-12-13T05:37:42.166374+00:00",
+      "title": "sign in with bluesky for datasette plus an introduction to datasette permissions advent day 12",
+      "url": "simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -13505,6 +13520,21 @@
       "at": "2026-12-11T21:58:57.313301+00:00",
       "title": "spacex is building a 64 foot wall around its data center will it stop complaints",
       "url": "techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+    },
+    "rss:https://techcrunch.com/?p=3198240": {
+      "at": "2026-12-13T05:37:42.166289+00:00",
+      "title": "ex openai and anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+    },
+    "rss:https://techcrunch.com/?p=3198263": {
+      "at": "2026-12-13T05:37:42.166367+00:00",
+      "title": "openai reportedly sees major revenue slowdown",
+      "url": "techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
+    },
+    "rss:https://techcrunch.com/?p=3198274": {
+      "at": "2026-12-13T05:37:42.166383+00:00",
+      "title": "google may have paused its work with data labeling startup mercor",
+      "url": "techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24051,6 +24081,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-12T12:19:50.711204+00:00",
+  "updated_at": "2026-12-13T05:37:42.166410+00:00",
   "version": 2
 }
