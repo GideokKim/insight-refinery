@@ -470,6 +470,11 @@
       "title": "robo soldier startup imploding after co founder firing missed payrolls",
       "url": "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls"
     },
+    "rss:https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": {
+      "at": "2026-12-14T17:25:24.871038+00:00",
+      "title": "the free gemini agent begins rolling out in gemini app today",
+      "url": "arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today"
+    },
     "rss:https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/": {
       "at": "2026-08-25T14:38:26.133930+00:00",
       "title": "apple s new desktop computers are designed specifically for local ai development",
@@ -1234,6 +1239,11 @@
       "at": "2026-11-16T21:04:15.374775+00:00",
       "title": "us moves to cut china s remote access to ai chips",
       "url": "arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": {
+      "at": "2026-12-14T17:25:24.871096+00:00",
+      "title": "ai vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
     },
     "rss:https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": {
       "at": "2026-12-04T03:12:55.040826+00:00",
@@ -2309,6 +2319,16 @@
       "at": "2026-12-09T19:01:11.513090+00:00",
       "title": "scale coding agents with amazon ergo on nvidia vera rubin and nvidia blackwell",
       "url": "developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126375": {
+      "at": "2026-12-14T17:25:24.871070+00:00",
+      "title": "nvidia tensorrt llm delivers fastest mlperf v6 1 rl training on nvidia vera rubin",
+      "url": "developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126460": {
+      "at": "2026-12-14T17:25:24.871084+00:00",
+      "title": "discover reusable mip algorithms with coding agents and nvidia cuopt",
+      "url": "developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
     },
     "rss:https://developer.nvidia.com/blog/?p=126519": {
       "at": "2026-12-12T12:19:50.711107+00:00",
@@ -5136,6 +5156,11 @@
       "title": "ask hn technical books for learning ai",
       "url": "news.ycombinator.com/item?id=50854831"
     },
+    "rss:https://news.ycombinator.com/item?id=50861666": {
+      "at": "2026-12-14T17:25:24.871223+00:00",
+      "title": "show hn ai era an open timeline of artificial intelligence since 1700",
+      "url": "eraofai.org/"
+    },
     "rss:https://news.ycombinator.com/item?id=50863065": {
       "at": "2026-12-12T12:19:50.711079+00:00",
       "title": "search smuggling ai rigs its research to prove its point",
@@ -5146,10 +5171,25 @@
       "title": "ai agent cracks hdmi s hdcp 2 x encryption with keys from 303 monitors",
       "url": "mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models"
     },
+    "rss:https://news.ycombinator.com/item?id=50879674": {
+      "at": "2026-12-14T17:25:24.871108+00:00",
+      "title": "ai hulud a live malicious campaign targeting ai agents is spreading",
+      "url": "air.security/blog-posts/ai-hulud"
+    },
     "rss:https://news.ycombinator.com/item?id=50879862": {
       "at": "2026-12-13T23:47:56.847275+00:00",
       "title": "ai is writing the equivalent of the public internet every 15 days",
       "url": "sid.ai/research/llm-output-vs-human-text"
+    },
+    "rss:https://news.ycombinator.com/item?id=50883914": {
+      "at": "2026-12-14T17:25:24.871158+00:00",
+      "title": "young viewers are losing interest in ai made content",
+      "url": "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
+    },
+    "rss:https://news.ycombinator.com/item?id=50890747": {
+      "at": "2026-12-14T17:25:24.871200+00:00",
+      "title": "ask hn how do you deal with ai anxiety",
+      "url": "news.ycombinator.com/item?id=50890747"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -6119,6 +6159,11 @@
       "title": "new policy ideas for the intelligence age",
       "url": "openai.com/index/new-policy-ideas-for-the-intelligence-age"
     },
+    "rss:https://openai.com/index/norad-tracks-santa-2026": {
+      "at": "2026-12-14T17:25:24.871184+00:00",
+      "title": "openai and norad bring more holiday magic to norad tracks santa",
+      "url": "openai.com/index/norad-tracks-santa-2026"
+    },
     "rss:https://openai.com/index/nvidia/chatgpt-work": {
       "at": "2026-08-19T12:28:12.501977+00:00",
       "title": "how nvidia scales expertise with chatgpt work",
@@ -7081,6 +7126,11 @@
       "at": "2026-12-13T23:47:56.847231+00:00",
       "title": "gpt 6 3 astra is a beast at video creation and 3d modeling",
       "url": "simonwillison.net/2026/Dec/13/astra-is-a-beast"
+    },
+    "rss:https://simonwillison.net/2026/Dec/13/shot-scraper-video/": {
+      "at": "2026-12-14T17:25:24.871171+00:00",
+      "title": "shot scraper video to help agents make videos of their work datasette advent day 13",
+      "url": "simonwillison.net/2026/Dec/13/shot-scraper-video"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -13571,6 +13621,11 @@
       "title": "in 2027 apple could launch smart glasses and so many iphones",
       "url": "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
     },
+    "rss:https://techcrunch.com/?p=3198333": {
+      "at": "2026-12-14T17:25:24.871052+00:00",
+      "title": "google s new gemini agent takes on muse and instinct",
+      "url": "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -14240,6 +14295,11 @@
       "at": "2026-11-17T23:51:57.314182+00:00",
       "title": "can ai help build a healthier future",
       "url": "microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future"
+    },
+    "rss:https://www.microsoft.com/en-us/research/?p=1194866": {
+      "at": "2026-12-14T17:25:24.870980+00:00",
+      "title": "small model edits can remove ai refusal behavior but a training based defense persists",
+      "url": "microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
     },
     "rss:https://www.microsoft.com/en-us/research/?p=1195778": {
       "at": "2026-12-01T04:42:30.092885+00:00",
@@ -23735,6 +23795,11 @@
       "title": "why dim software factories are the way forward",
       "url": "technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward"
     },
+    "rss:https://www.technologyreview.com/?p=1152751": {
+      "at": "2026-12-14T17:25:24.871142+00:00",
+      "title": "doctors are getting paid 500 an hour to create ai clones of themselves",
+      "url": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -24116,6 +24181,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-13T23:47:56.847377+00:00",
+  "updated_at": "2026-12-14T17:25:24.871282+00:00",
   "version": 2
 }

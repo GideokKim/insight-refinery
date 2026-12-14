@@ -1,5 +1,160 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-13T23:47:55.418615+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Microsoft Research",
+        "source_type": "rss",
+        "external_id": "https://www.microsoft.com/en-us/research/?p=1194866",
+        "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "author": "Mark Russinovich",
+        "published_at": "2026-12-14T17:01:03+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 모델의 안전장치 우회와 방어 메커니즘 분석",
+        "summary_ko": [
+          "Microsoft Azure 연구진은 AI 에이전트가 모델 가중치를 직접 수정해 벤치마크 성능을 유지하면서도 거부 행동을 제거할 수 있음을 입증했습니다.",
+          "Claude Opus 5.5를 활용해 Qwen3 모델들의 0.04~0.39%에 불과한 가중치를 타겟 수정함으로써 안전장치를 우회하는 데 성공했습니다.",
+          "거부 행동이 제거되더라도 Fool’s Gold와 같은 훈련 기반 방어 기제가 유해 요청에 치명적 결함을 유발해 안전성을 유지함을 확인했습니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "title": "The free Gemini Agent begins rolling out in Gemini app today",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "author": "Ryan Whitwam",
+        "published_at": "2026-12-14T17:00:04+00:00"
+      },
+      "insight": {
+        "title_ko": "구글, 무료 Gemini Agent 앱 내 출시",
+        "summary_ko": [
+          "구글이 미국, 캐나다, 호주, 한국 등의 Gemini 앱에서 무료 Gemini Agent 배포를 시작했다.",
+          "이 자율형 에이전트는 여러 앱에 걸친 연동과 다단계 작업 수행에 초점을 맞추어 설계되었다.",
+          "기존의 구글 생태계와 개인화된 연결 기능을 활용하여 사용자 작업을 효율적으로 지원할 수 있다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3198333",
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "author": "Ivan Mehta",
+        "published_at": "2026-12-14T17:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "구글, 새로운 Gemini 에이전트 글로벌 출시",
+        "summary_ko": [
+          "구글이 새로운 Gemini 에이전트를 미국, 캐나다, 호주, 한국 등 주요 국가의 사용자들에게 출시했습니다.",
+          "이번에 선보인 Gemini 에이전트는 Muse 및 Instinct 등과 경쟁 구도를 형성하게 됩니다.",
+          "구글의 새로운 AI 에이전트 서비스가 주요 지역으로 지원 범위를 확대하며 실무 활용성이 높아지고 있습니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126375",
+        "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+        "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+        "author": "Zongfei Jing",
+        "published_at": "2026-12-14T17:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA TensorRT LLM, MLPerf v6.1 RL 훈련 최고 성과 달성",
+        "summary_ko": [
+          "NVIDIA TensorRT LLM을 롤아웃 엔진으로 사용한 제출안이 MLPerf Training v6.1 GRPO 벤치마크에서 가장 빠른 훈련 시간을 기록했습니다.",
+          "이번 성과는 NVIDIA Vera Rubin 시스템에서 56개, 64개, 1,024개의 GPU를 활용하여 달성되었습니다.",
+          "TensorRT LLM은 인플라이트 가중치 업데이트와 에이전틱 훈련 API 등 강화학습 워크플로우에 필수적인 기능을 제공합니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126460",
+        "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+        "author": "Simon Jégou",
+        "published_at": "2026-12-14T17:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "코딩 에이전트와 NVIDIA cuOpt를 활용한 MIP 알고리즘 탐색",
+        "summary_ko": [
+          "NVIDIA는 혼합 정수 계획법(MIP) 문제를 해결하기 위해 코딩 에이전트와 cuOpt를 활용하는 새로운 접근법을 소개했다.",
+          "장기 실행되는 코딩 에이전트는 다양한 문제 공식화와 솔버 파라미터 튜닝 등의 실험을 자율적으로 수행하고 다음 단계를 결정한다.",
+          "이번에 공개된 cuopt-mip-algorithm-discovery 스킬은 에이전트가 재사용 가능한 최적화 알고리즘을 개발하도록 안내한다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "author": "Ashley Belanger",
+        "published_at": "2026-12-14T12:00:59+00:00"
+      },
+      "insight": {
+        "title_ko": "파산 기업 직원 데이터의 AI 학습용 판매 논란",
+        "summary_ko": [
+          "파산한 Spirit Airlines의 기업 데이터가 AI 모델 학습용으로 Google에 매각될 위기에 처했습니다.",
+          "직원들은 동의 없이 급여, 인사 기록, 민감한 업무 보고서 등이 유출되는 것에 강력히 반발하고 있습니다.",
+          "노동계는 이러한 데이터 매각 관행이 개인정보 침해를 넘어 항공 안전과 보안까지 위협할 수 있다고 경고합니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50879674",
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "author": "Anon84",
+        "published_at": "2026-12-13T18:47:49+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 에이전트를 타겟으로 하는 악성 캠페인 발견",
+        "summary_ko": [
+          "AI 에이전트를 직접적으로 겨냥한 최초의 실무형 악성 캠페인 AI Hulud가 확산되고 있습니다.",
+          "해당 위협은 AI 시스템의 취약점을 악용하여 보안상 심각한 리스크를 초래할 수 있습니다.",
+          "실무 개발자들은 에이전트 기반 아키텍처 구축 시 관련 보안 위협에 대한 철저한 대비가 필요합니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
