@@ -2798,6 +2798,11 @@
       "title": "palette teaching a small model to build decks in your design language",
       "url": "huggingface.co/blog/ibm-research/palette-deck-building"
     },
+    "rss:https://huggingface.co/blog/ibm-research/programmatic-inference": {
+      "at": "2026-12-15T15:02:18.871002+00:00",
+      "title": "programmatic inference compiling requests into self verifying programs",
+      "url": "huggingface.co/blog/ibm-research/programmatic-inference"
+    },
     "rss:https://huggingface.co/blog/ibm-research/real-time-intelligence": {
       "at": "2026-09-02T17:30:27.096516+00:00",
       "title": "real time intelligence with ibm time series models on confluent",
@@ -5186,10 +5191,25 @@
       "title": "young viewers are losing interest in ai made content",
       "url": "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content"
     },
+    "rss:https://news.ycombinator.com/item?id=50886353": {
+      "at": "2026-12-15T15:02:18.871055+00:00",
+      "title": "how ai is impacting math 55 at harvard",
+      "url": "wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa"
+    },
     "rss:https://news.ycombinator.com/item?id=50890747": {
       "at": "2026-12-14T17:25:24.871200+00:00",
       "title": "ask hn how do you deal with ai anxiety",
       "url": "news.ycombinator.com/item?id=50890747"
+    },
+    "rss:https://news.ycombinator.com/item?id=50894420": {
+      "at": "2026-12-15T15:02:18.871027+00:00",
+      "title": "wait till ai turns its attention to papers in the humanities and social sciences",
+      "url": "twitter.com/paulg/status/2132515722815316160"
+    },
+    "rss:https://news.ycombinator.com/item?id=50899739": {
+      "at": "2026-12-15T15:02:18.870959+00:00",
+      "title": "brazil s nubank will provide an mcp server for ai agents",
+      "url": "nu-mcp.nubank.com.br/?lang=en"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -5205,6 +5225,11 @@
       "at": "2026-11-25T03:33:16.398212+00:00",
       "title": "clay helps sales teams win with codex and chatgpt",
       "url": "openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    "rss:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "at": "2026-12-15T15:02:18.871062+00:00",
+      "title": "at coderabbit a designer turns ideas into software with codex",
+      "url": "openai.com/business/customer-stories/coderabbit-design-production-codex"
     },
     "rss:https://openai.com/business/customer-stories/godaddy": {
       "at": "2026-12-04T14:03:30.134780+00:00",
@@ -5250,6 +5275,11 @@
       "at": "2026-12-03T00:29:55.425463+00:00",
       "title": "how leave a nest s cio caught an outdated slide with his dot",
       "url": "openai.com/business/customer-stories/leave-a-nest"
+    },
+    "rss:https://openai.com/business/customer-stories/mixi-codex": {
+      "at": "2026-12-15T15:02:18.870928+00:00",
+      "title": "how teams across mixi build software with codex",
+      "url": "openai.com/business/customer-stories/mixi-codex"
     },
     "rss:https://openai.com/business/customer-stories/momentic": {
       "at": "2026-12-04T14:03:30.134795+00:00",
@@ -5684,6 +5714,11 @@
       "title": "democratic governance of frontier ai part ii empowering cyber defenders",
       "url": "openai.com/index/empowering-cyber-defenders"
     },
+    "rss:https://openai.com/index/enterprise-ai-in-2027": {
+      "at": "2026-12-15T15:02:18.870953+00:00",
+      "title": "ai use is accelerating so is the gap between companies",
+      "url": "openai.com/index/enterprise-ai-in-2027"
+    },
     "rss:https://openai.com/index/eu-text-provenance": {
       "at": "2026-10-05T19:49:23.695235+00:00",
       "title": "our approach to eu text provenance rules",
@@ -6014,6 +6049,11 @@
       "title": "how invideo improves color grading 3x with gpt 6 astra",
       "url": "openai.com/index/invideo-builds-with-gpt-6-astra"
     },
+    "rss:https://openai.com/index/is-insurance-the-answer": {
+      "at": "2026-12-15T15:02:18.871041+00:00",
+      "title": "is insurance the answer",
+      "url": "openai.com/index/is-insurance-the-answer"
+    },
     "rss:https://openai.com/index/itau-generative-ai": {
       "at": "2026-10-17T01:19:56.705850+00:00",
       "title": "how itaú is building generative ai for its entire customer base",
@@ -6123,6 +6163,11 @@
       "at": "2026-11-06T20:28:28.296506+00:00",
       "title": "measuring how ai agents handle everyday wet lab science",
       "url": "openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
+    },
+    "rss:https://openai.com/index/meet-skydive": {
+      "at": "2026-12-15T15:02:18.870846+00:00",
+      "title": "meet skydive",
+      "url": "openai.com/index/meet-skydive"
     },
     "rss:https://openai.com/index/merge-builds-with-openai": {
       "at": "2026-11-06T03:27:37.209487+00:00",
@@ -6313,6 +6358,11 @@
       "at": "2026-11-03T03:57:32.517978+00:00",
       "title": "preparing our next security sprint to harden openai",
       "url": "openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
+    },
+    "rss:https://openai.com/index/preserving-human-understanding": {
+      "at": "2026-12-15T15:02:18.870916+00:00",
+      "title": "preserving human understanding in the age of superintelligence",
+      "url": "openai.com/index/preserving-human-understanding"
     },
     "rss:https://openai.com/index/previewing-ultrafast": {
       "at": "2026-08-19T14:23:12.191112+00:00",
@@ -7131,6 +7181,21 @@
       "at": "2026-12-14T17:25:24.871171+00:00",
       "title": "shot scraper video to help agents make videos of their work datasette advent day 13",
       "url": "simonwillison.net/2026/Dec/13/shot-scraper-video"
+    },
+    "rss:https://simonwillison.net/2026/Dec/14/refactoring-tables/": {
+      "at": "2026-12-15T15:02:18.870988+00:00",
+      "title": "refactoring tables in datasette with extract columns datasette advent day 14",
+      "url": "simonwillison.net/2026/Dec/14/refactoring-tables"
+    },
+    "rss:https://simonwillison.net/2026/Dec/14/sarah-drasner/": {
+      "at": "2026-12-15T15:02:18.870894+00:00",
+      "title": "quoting sarah drasner",
+      "url": "simonwillison.net/2026/Dec/14/sarah-drasner"
+    },
+    "rss:https://simonwillison.net/2026/Dec/14/sqlite-utils/": {
+      "at": "2026-12-15T15:02:18.870996+00:00",
+      "title": "sqlite utils 4 4",
+      "url": "simonwillison.net/2026/Dec/14/sqlite-utils"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -13591,6 +13656,11 @@
       "title": "spacex is building a 64 foot wall around its data center will it stop complaints",
       "url": "techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
     },
+    "rss:https://techcrunch.com/?p=3198218": {
+      "at": "2026-12-15T15:02:18.871047+00:00",
+      "title": "kara raises 8 2m to cool ai chips with lab grown diamonds",
+      "url": "techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds"
+    },
     "rss:https://techcrunch.com/?p=3198240": {
       "at": "2026-12-13T05:37:42.166289+00:00",
       "title": "ex openai and anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -13625,6 +13695,46 @@
       "at": "2026-12-14T17:25:24.871052+00:00",
       "title": "google s new gemini agent takes on muse and instinct",
       "url": "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+    },
+    "rss:https://techcrunch.com/?p=3198430": {
+      "at": "2026-12-15T15:02:18.870904+00:00",
+      "title": "perplexity raises at 35b valuation with participation from nvidia",
+      "url": "techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"
+    },
+    "rss:https://techcrunch.com/?p=3198439": {
+      "at": "2026-12-15T15:02:18.871018+00:00",
+      "title": "apple says siri recap and live rewind won t ship with its latest software update",
+      "url": "techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update"
+    },
+    "rss:https://techcrunch.com/?p=3198446": {
+      "at": "2026-12-15T15:02:18.871009+00:00",
+      "title": "openai s skydive offers high speed voice controlled computer use",
+      "url": "techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+    },
+    "rss:https://techcrunch.com/?p=3198486": {
+      "at": "2026-12-15T15:02:18.870938+00:00",
+      "title": "freebuff raises 15m as it bets ads can pay for free ai tools",
+      "url": "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools"
+    },
+    "rss:https://techcrunch.com/?p=3198487": {
+      "at": "2026-12-15T15:02:18.870870+00:00",
+      "title": "neuralwatt says it can double inference capacity without new power plants here s how",
+      "url": "techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
+    },
+    "rss:https://techcrunch.com/?p=3198614": {
+      "at": "2026-12-15T15:02:18.870976+00:00",
+      "title": "oracle thumbs its nose at ai bears says it s fully funded through 2030 for its ai build out",
+      "url": "techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out"
+    },
+    "rss:https://techcrunch.com/?p=3198723": {
+      "at": "2026-12-15T15:02:18.870946+00:00",
+      "title": "claude now lets you create widgets on ios and android",
+      "url": "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android"
+    },
+    "rss:https://techcrunch.com/?p=3198726": {
+      "at": "2026-12-15T15:02:18.870858+00:00",
+      "title": "uk s cma orders whatsapp to allow other ai agents after it blocked instinct",
+      "url": "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23800,6 +23910,16 @@
       "title": "doctors are getting paid 500 an hour to create ai clones of themselves",
       "url": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
     },
+    "rss:https://www.technologyreview.com/?p=1152838": {
+      "at": "2026-12-15T15:02:18.871034+00:00",
+      "title": "we might be easier to clone than we think",
+      "url": "technologyreview.com/2026/12/14/1152838/the-ai-clone-economy"
+    },
+    "rss:https://www.technologyreview.com/?p=1152972": {
+      "at": "2026-12-15T15:02:18.870882+00:00",
+      "title": "ai taught robots to think now they need to learn to move",
+      "url": "technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -23884,6 +24004,11 @@
       "at": "2026-11-21T01:31:59.747559+00:00",
       "title": "the war against slop and an emerging weapon to fight it formal verification",
       "url": "latent.space/p/formal-verification"
+    },
+    "rss:urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875": {
+      "at": "2026-12-15T15:02:18.870783+00:00",
+      "title": "ainews openai s skydive makes for 10x 26x faster realtime computer use",
+      "url": "latent.space/p/ainews-template-substack-style-6ccd999f58f86e89"
     },
     "rss:urn:latent-space:post:post_16b7c005-6ab8-4b06-8b1e-8f29a24d706e": {
       "at": "2026-11-19T10:20:42.574266+00:00",
@@ -24181,6 +24306,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-14T17:25:24.871282+00:00",
+  "updated_at": "2026-12-15T15:02:18.871089+00:00",
   "version": 2
 }
