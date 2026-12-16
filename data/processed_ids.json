@@ -655,6 +655,11 @@
       "title": "tidal is getting rid of 29 million ai songs nobody asked for",
       "url": "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service"
     },
+    "rss:https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": {
+      "at": "2026-12-16T08:05:36.921538+00:00",
+      "title": "wikipedia s ai woes hardware demand triples costs while scraping strains servers",
+      "url": "arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices"
+    },
     "rss:https://arstechnica.com/gaming/2026/08/pockets-ai-made-my-game-ideas-real-now-meta-controls-the-results/": {
       "at": "2026-08-31T15:35:36.937264+00:00",
       "title": "pocket s ai made my game ideas real now meta controls the results",
@@ -754,6 +759,11 @@
       "at": "2026-11-13T01:06:54.458444+00:00",
       "title": "google rolls out gemini 4 hydrogen finally replacing 3 8 flash",
       "url": "arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash"
+    },
+    "rss:https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": {
+      "at": "2026-12-16T08:05:36.921457+00:00",
+      "title": "google announces lyria 4 music ai with more creative control",
+      "url": "arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control"
     },
     "rss:https://arstechnica.com/health/2026/08/ai-wont-replace-radiologists-but-it-will-dramatically-change-their-jobs/": {
       "at": "2026-08-25T17:21:53.012088+00:00",
@@ -1375,6 +1385,11 @@
       "title": "genie 4 is now available",
       "url": "deepmind.google/blog/genie-4-is-now-available"
     },
+    "rss:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+      "at": "2026-12-16T08:05:36.921568+00:00",
+      "title": "how gemini 4 is helping scientists accelerate their research",
+      "url": "deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+    },
     "rss:https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/": {
       "at": "2026-08-26T18:46:54.599647+00:00",
       "title": "intelligent transcription with gemini 3 5 transcribe",
@@ -1434,6 +1449,11 @@
       "at": "2026-09-03T17:25:47.816122+00:00",
       "title": "introducing weathernext 3 our most advanced and accurate global weather ai model",
       "url": "deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model"
+    },
+    "rss:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+      "at": "2026-12-16T08:05:36.921548+00:00",
+      "title": "lyria 4 evolving music generation into co production",
+      "url": "deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
     },
     "rss:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
       "at": "2026-12-09T19:01:11.513288+00:00",
@@ -2325,10 +2345,20 @@
       "title": "nvidia tensorrt llm delivers fastest mlperf v6 1 rl training on nvidia vera rubin",
       "url": "developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126405": {
+      "at": "2026-12-16T08:05:36.921474+00:00",
+      "title": "nvidia nemotron 3 5 decision brings fast accurate decisions to ai agents",
+      "url": "developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126460": {
       "at": "2026-12-14T17:25:24.871084+00:00",
       "title": "discover reusable mip algorithms with coding agents and nvidia cuopt",
       "url": "developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126498": {
+      "at": "2026-12-16T08:05:36.921560+00:00",
+      "title": "what s new for game developers directx shader model 6 10 and rtx mega geometry",
+      "url": "developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry"
     },
     "rss:https://developer.nvidia.com/blog/?p=126519": {
       "at": "2026-12-12T12:19:50.711107+00:00",
@@ -2947,6 +2977,11 @@
       "at": "2026-10-29T00:00:51.638865+00:00",
       "title": "nvidia nemotron 3 5 transcribe and granary v2 intelligent multilingual transcription you can prompt and adapt",
       "url": "huggingface.co/blog/nvidia/nemotron-transcribe-granary"
+    },
+    "rss:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+      "at": "2026-12-16T08:05:36.921444+00:00",
+      "title": "nvidia kumo labs tabular language prediction model brings tabular in context learning to llms",
+      "url": "huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
     },
     "rss:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
       "at": "2026-12-11T04:25:13.296129+00:00",
@@ -5211,6 +5246,16 @@
       "title": "brazil s nubank will provide an mcp server for ai agents",
       "url": "nu-mcp.nubank.com.br/?lang=en"
     },
+    "rss:https://news.ycombinator.com/item?id=50911359": {
+      "at": "2026-12-16T08:05:36.921517+00:00",
+      "title": "ai was cheap until we couldn t work without it",
+      "url": "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
+    },
+    "rss:https://news.ycombinator.com/item?id=50914441": {
+      "at": "2026-12-16T08:05:36.921394+00:00",
+      "title": "ai attack tools are making margin calls on tech debt",
+      "url": "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5708,6 +5753,11 @@
       "at": "2026-08-25T11:15:55.505381+00:00",
       "title": "disrupting a new covert influence campaign from russia",
       "url": "openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia"
+    },
+    "rss:https://openai.com/index/dynamic-weird-machine-programming": {
+      "at": "2026-12-16T08:05:36.921467+00:00",
+      "title": "dynamic weird machine programming",
+      "url": "openai.com/index/dynamic-weird-machine-programming"
     },
     "rss:https://openai.com/index/empowering-cyber-defenders": {
       "at": "2026-10-21T23:19:26.489636+00:00",
@@ -6617,6 +6667,11 @@
       "title": "the future of the firm",
       "url": "openai.com/index/the-future-of-the-firm"
     },
+    "rss:https://openai.com/index/the-judgement-bubble": {
+      "at": "2026-12-16T08:05:36.921555+00:00",
+      "title": "the judgement bubble",
+      "url": "openai.com/index/the-judgement-bubble"
+    },
     "rss:https://openai.com/index/the-kings-trust-and-openai": {
       "at": "2026-11-17T05:06:26.239027+00:00",
       "title": "the king s trust and openai launch 1m partnership",
@@ -6741,6 +6796,11 @@
       "at": "2026-10-14T18:40:13.644932+00:00",
       "title": "analyzing technical documents with deep review",
       "url": "research.google/blog/analyzing-technical-documents-with-deep-review"
+    },
+    "rss:https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/": {
+      "at": "2026-12-16T08:05:36.921525+00:00",
+      "title": "google research 2026 asking bold questions accelerating breakthroughs",
+      "url": "research.google/blog/asking-bold-questions-accelerating-breakthroughs"
     },
     "rss:https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/": {
       "at": "2026-12-01T04:42:30.093056+00:00",
@@ -7196,6 +7256,26 @@
       "at": "2026-12-15T15:02:18.870996+00:00",
       "title": "sqlite utils 4 4",
       "url": "simonwillison.net/2026/Dec/14/sqlite-utils"
+    },
+    "rss:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": {
+      "at": "2026-12-16T08:05:36.921509+00:00",
+      "title": "datasette agent sandbox sprites 0 1a0",
+      "url": "simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
+    },
+    "rss:https://simonwillison.net/2026/Dec/15/datasette-secrets/": {
+      "at": "2026-12-16T08:05:36.921597+00:00",
+      "title": "datasette secrets 0 3a1",
+      "url": "simonwillison.net/2026/Dec/15/datasette-secrets"
+    },
+    "rss:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
+      "at": "2026-12-16T08:05:36.921490+00:00",
+      "title": "using fly sprites as a sandboxed code execution environment for datasette agent advent day 15",
+      "url": "simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+    },
+    "rss:https://simonwillison.net/2026/Dec/16/datasette/": {
+      "at": "2026-12-16T08:05:36.921483+00:00",
+      "title": "datasette 1 0a49",
+      "url": "simonwillison.net/2026/Dec/16/datasette"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -13646,6 +13726,11 @@
       "title": "there s more to the ai viking slop that s circulating the internet",
       "url": "techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet"
     },
+    "rss:https://techcrunch.com/?p=3197985": {
+      "at": "2026-12-16T08:05:36.921607+00:00",
+      "title": "will a cuter robot get physical ai into homes faster",
+      "url": "techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster"
+    },
     "rss:https://techcrunch.com/?p=3198032": {
       "at": "2026-12-12T12:19:50.711086+00:00",
       "title": "zoox co founder s newest project is a shape shifting delivery robot",
@@ -13691,6 +13776,11 @@
       "title": "in 2027 apple could launch smart glasses and so many iphones",
       "url": "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
     },
+    "rss:https://techcrunch.com/?p=3198325": {
+      "at": "2026-12-16T08:05:36.921575+00:00",
+      "title": "meta brings muse to india after forcing instinct off whatsapp",
+      "url": "techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+    },
     "rss:https://techcrunch.com/?p=3198333": {
       "at": "2026-12-14T17:25:24.871052+00:00",
       "title": "google s new gemini agent takes on muse and instinct",
@@ -13735,6 +13825,31 @@
       "at": "2026-12-15T15:02:18.870858+00:00",
       "title": "uk s cma orders whatsapp to allow other ai agents after it blocked instinct",
       "url": "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+    },
+    "rss:https://techcrunch.com/?p=3199070": {
+      "at": "2026-12-16T08:05:36.921429+00:00",
+      "title": "nvidia is latest to challenge jev with its first open weight decision model",
+      "url": "techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+    },
+    "rss:https://techcrunch.com/?p=3199101": {
+      "at": "2026-12-16T08:05:36.921532+00:00",
+      "title": "ai agents are running into a busywork problem",
+      "url": "techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem"
+    },
+    "rss:https://techcrunch.com/?p=3199191": {
+      "at": "2026-12-16T08:05:36.921437+00:00",
+      "title": "a new kind of cyberattack is targeting coding agents",
+      "url": "techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
+    },
+    "rss:https://techcrunch.com/?p=3199281": {
+      "at": "2026-12-16T08:05:36.921499+00:00",
+      "title": "goodfire one of openai s safety auditors raises 200m at 2 1b valuation",
+      "url": "techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+    },
+    "rss:https://techcrunch.com/?p=3199338": {
+      "at": "2026-12-16T08:05:36.921404+00:00",
+      "title": "allstate finally admits massive tech outage was caused by ai driven cyberattacks",
+      "url": "techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23995,6 +24110,11 @@
       "title": "inside lovable engineering the 13b vibe coding machine a latent space syntax fm special",
       "url": "latent.space/p/lovable"
     },
+    "rss:urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7": {
+      "at": "2026-12-16T08:05:36.921416+00:00",
+      "title": "how harbor became the standard for ai agent evals alex shaw manifest",
+      "url": "latent.space/p/harbor"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -24285,6 +24405,11 @@
       "title": "designing for agents zeno rocha resend",
       "url": "latent.space/p/resend"
     },
+    "rss:urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af": {
+      "at": "2026-12-16T08:05:36.921353+00:00",
+      "title": "ainews gpt 6 3 unshreds paper and shreds minds",
+      "url": "latent.space/p/ainews-template-substack-style-bd107cc9b44bc123"
+    },
     "rss:urn:latent-space:post:post_f6bfef19-e48a-4a0a-a73a-8361a44fe6a9": {
       "at": "2026-11-06T12:57:58.896720+00:00",
       "title": "ainews inkling 2 small 17a 594b trained in 68 hours on 12t tokens beating muse spark",
@@ -24306,6 +24431,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-15T15:02:18.871089+00:00",
+  "updated_at": "2026-12-16T08:05:36.921637+00:00",
   "version": 2
 }
