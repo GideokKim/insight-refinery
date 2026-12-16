@@ -470,6 +470,11 @@
       "title": "robo soldier startup imploding after co founder firing missed payrolls",
       "url": "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls"
     },
+    "rss:https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
+      "at": "2026-12-16T18:59:24.098235+00:00",
+      "title": "russia used anthropic openai and meta tools to recruit foreigners for putin s war",
+      "url": "arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war"
+    },
     "rss:https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": {
       "at": "2026-12-14T17:25:24.871038+00:00",
       "title": "the free gemini agent begins rolling out in gemini app today",
@@ -1255,6 +1260,16 @@
       "title": "ai vultures devour remains of bankrupt companies and feast on employee data",
       "url": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
     },
+    "rss:https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
+      "at": "2026-12-16T18:59:24.098271+00:00",
+      "title": "google s hard stance on ai search in schools just cost it 1 billion",
+      "url": "arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": {
+      "at": "2026-12-16T18:59:24.098436+00:00",
+      "title": "chatgpt helped a man fight airbnb but his use of ai could cost him",
+      "url": "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": {
       "at": "2026-12-04T03:12:55.040826+00:00",
       "title": "microsoft sued by families sick of data center s 24 7 noise high pitched squealing",
@@ -1279,6 +1294,11 @@
       "at": "2026-12-11T04:25:13.296269+00:00",
       "title": "accurate robust transcription for real world audio",
       "url": "deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+    },
+    "rss:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+      "at": "2026-12-16T18:59:24.098387+00:00",
+      "title": "advancing frontier cyber defense with gemini titanium",
+      "url": "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
     },
     "rss:https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/": {
       "at": "2026-09-23T18:26:13.104900+00:00",
@@ -2355,6 +2375,11 @@
       "title": "discover reusable mip algorithms with coding agents and nvidia cuopt",
       "url": "developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126466": {
+      "at": "2026-12-16T18:59:24.098395+00:00",
+      "title": "build your next ai project using open models on nvidia jetson",
+      "url": "developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126498": {
       "at": "2026-12-16T08:05:36.921560+00:00",
       "title": "what s new for game developers directx shader model 6 10 and rtx mega geometry",
@@ -2364,6 +2389,16 @@
       "at": "2026-12-12T12:19:50.711107+00:00",
       "title": "serve more shoppers at once scale your retail ai assistant with nvidia nemotron",
       "url": "developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126543": {
+      "at": "2026-12-16T18:59:24.098363+00:00",
+      "title": "streaming market data at scale with nvidia holoscan finance",
+      "url": "developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126603": {
+      "at": "2026-12-16T18:59:24.098287+00:00",
+      "title": "making agentic artifact distribution more secure with verifiable oci packaged skills",
+      "url": "developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2745,6 +2780,11 @@
       "title": "pay for hugging face hub with your google cloud account",
       "url": "huggingface.co/blog/hub-gcp-marketplace"
     },
+    "rss:https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
+      "at": "2026-12-16T18:59:24.098465+00:00",
+      "title": "hugging face memo series",
+      "url": "huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
     "rss:https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
       "at": "2026-12-01T04:42:30.093043+00:00",
       "title": "state of open source on hugging face fall 2026",
@@ -3107,6 +3147,11 @@
       "at": "2026-09-21T15:15:12.148143+00:00",
       "title": "tokenizers v1 encode decode and scaling measured",
       "url": "huggingface.co/blog/tokenizers-v1"
+    },
+    "rss:https://huggingface.co/blog/tokenizers-v1-release": {
+      "at": "2026-12-16T18:59:24.098336+00:00",
+      "title": "tokenizers v1 0 0 faster correct everywhere",
+      "url": "huggingface.co/blog/tokenizers-v1-release"
     },
     "rss:https://huggingface.co/blog/torch-neuronx-model-support": {
       "at": "2026-10-23T13:28:29.013018+00:00",
@@ -5256,6 +5301,26 @@
       "title": "ai attack tools are making margin calls on tech debt",
       "url": "krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
     },
+    "rss:https://news.ycombinator.com/item?id=50917761": {
+      "at": "2026-12-16T18:59:24.098323+00:00",
+      "title": "10 years after stop training radiologists ai fails 81 93 of full ct reports",
+      "url": "radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports"
+    },
+    "rss:https://news.ycombinator.com/item?id=50921426": {
+      "at": "2026-12-16T18:59:24.098297+00:00",
+      "title": "google to pay 1b let schools opt out of ai mode in ftc settlement",
+      "url": "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16"
+    },
+    "rss:https://news.ycombinator.com/item?id=50921788": {
+      "at": "2026-12-16T18:59:24.098380+00:00",
+      "title": "allstate has been attacked almost continuously by ai tools",
+      "url": "allstate.com/serviceupdate"
+    },
+    "rss:https://news.ycombinator.com/item?id=50921804": {
+      "at": "2026-12-16T18:59:24.098372+00:00",
+      "title": "ai undermines decades of research on effective problem solving",
+      "url": "fast.ai/posts/2026-12-09-problem-finding"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5266,6 +5331,11 @@
       "title": "how amplitude ships product improvements in 1 2 days with openai",
       "url": "openai.com/business/customer-stories/amplitude"
     },
+    "rss:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+      "at": "2026-12-16T18:59:24.098448+00:00",
+      "title": "how brex is testing daybreak to speed up security reviews",
+      "url": "openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
     "rss:https://openai.com/business/customer-stories/clay-plugins-openai": {
       "at": "2026-11-25T03:33:16.398212+00:00",
       "title": "clay helps sales teams win with codex and chatgpt",
@@ -5275,6 +5345,11 @@
       "at": "2026-12-15T15:02:18.871062+00:00",
       "title": "at coderabbit a designer turns ideas into software with codex",
       "url": "openai.com/business/customer-stories/coderabbit-design-production-codex"
+    },
+    "rss:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "at": "2026-12-16T18:59:24.098443+00:00",
+      "title": "how deutsche telekom turns conversation into connection",
+      "url": "openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     "rss:https://openai.com/business/customer-stories/godaddy": {
       "at": "2026-12-04T14:03:30.134780+00:00",
@@ -7262,6 +7337,11 @@
       "title": "datasette agent sandbox sprites 0 1a0",
       "url": "simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
     },
+    "rss:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/": {
+      "at": "2026-12-16T18:59:24.098460+00:00",
+      "title": "datasette agent sandbox 0 1a0",
+      "url": "simonwillison.net/2026/Dec/15/datasette-agent-sandbox"
+    },
     "rss:https://simonwillison.net/2026/Dec/15/datasette-secrets/": {
       "at": "2026-12-16T08:05:36.921597+00:00",
       "title": "datasette secrets 0 3a1",
@@ -7271,6 +7351,11 @@
       "at": "2026-12-16T08:05:36.921490+00:00",
       "title": "using fly sprites as a sandboxed code execution environment for datasette agent advent day 15",
       "url": "simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+    },
+    "rss:https://simonwillison.net/2026/Dec/15/hn-50906511/": {
+      "at": "2026-12-16T18:59:24.098453+00:00",
+      "title": "ask hn how do i stop getting dumber",
+      "url": "simonwillison.net/2026/Dec/15/hn-50906511"
     },
     "rss:https://simonwillison.net/2026/Dec/16/datasette/": {
       "at": "2026-12-16T08:05:36.921483+00:00",
@@ -13850,6 +13935,31 @@
       "at": "2026-12-16T08:05:36.921404+00:00",
       "title": "allstate finally admits massive tech outage was caused by ai driven cyberattacks",
       "url": "techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    },
+    "rss:https://techcrunch.com/?p=3199471": {
+      "at": "2026-12-16T18:59:24.098423+00:00",
+      "title": "adobe will let photoshop and lightroom users turn off generative ai",
+      "url": "techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai"
+    },
+    "rss:https://techcrunch.com/?p=3199490": {
+      "at": "2026-12-16T18:59:24.098413+00:00",
+      "title": "meta adds teen safety features including 15 minute break reminders after 18b settlement",
+      "url": "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement"
+    },
+    "rss:https://techcrunch.com/?p=3199606": {
+      "at": "2026-12-16T18:59:24.098402+00:00",
+      "title": "ramp s valuation nearly doubles in 6 months with 3b raise",
+      "url": "techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise"
+    },
+    "rss:https://techcrunch.com/?p=3199710": {
+      "at": "2026-12-16T18:59:24.098345+00:00",
+      "title": "cognition acquires zellic its second cyber acquisition in as many months",
+      "url": "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+    },
+    "rss:https://techcrunch.com/?p=3199719": {
+      "at": "2026-12-16T18:59:24.098354+00:00",
+      "title": "google will let schools switch off ai in search after 1b ftc settlement",
+      "url": "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23890,6 +24000,11 @@
       "title": "raising the stakes for enterprise networks with ai modernization",
       "url": "technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization"
     },
+    "rss:https://www.technologyreview.com/?p=1148156": {
+      "at": "2026-12-16T18:59:24.098316+00:00",
+      "title": "making data security an advantage in the ai era",
+      "url": "technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era"
+    },
     "rss:https://www.technologyreview.com/?p=1148182": {
       "at": "2026-11-09T23:27:26.712532+00:00",
       "title": "nancy pelosi s replacement is ready to regulate ai",
@@ -23929,6 +24044,11 @@
       "at": "2026-11-18T19:25:53.313179+00:00",
       "title": "the ai hype index ai is everywhere",
       "url": "technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere"
+    },
+    "rss:https://www.technologyreview.com/?p=1148691": {
+      "at": "2026-12-16T18:59:24.098431+00:00",
+      "title": "modernizing enterprise infrastructure for ai",
+      "url": "technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai"
     },
     "rss:https://www.technologyreview.com/?p=1148816": {
       "at": "2026-11-18T19:25:53.313153+00:00",
@@ -24034,6 +24154,11 @@
       "at": "2026-12-15T15:02:18.870882+00:00",
       "title": "ai taught robots to think now they need to learn to move",
       "url": "technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
+    },
+    "rss:https://www.technologyreview.com/?p=1153039": {
+      "at": "2026-12-16T18:59:24.098307+00:00",
+      "title": "bots have taken over the internet the data confirms it",
+      "url": "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it"
     },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
@@ -24431,6 +24556,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-16T08:05:36.921637+00:00",
+  "updated_at": "2026-12-16T18:59:24.098509+00:00",
   "version": 2
 }

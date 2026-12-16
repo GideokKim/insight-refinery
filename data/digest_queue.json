@@ -1,5 +1,182 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-16T08:05:32.764147+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "author": "Jeremy Hsu",
+        "published_at": "2026-12-16T18:47:34+00:00"
+      },
+      "insight": {
+        "title_ko": "러시아, AI와 소셜미디어를 외국인 군사 징집에 악용",
+        "summary_ko": [
+          "러시아가 우크라이나 전쟁 병력 보충을 위해 Anthropic, OpenAI, Meta의 AI 도구와 소셜미디어를 외국인 용병 모집에 악용했습니다.",
+          "모스크바의 위장 소프트웨어 업체는 짐바브웨, 콩고민주공화국 등 저소득 국가의 경제적으로 취약한 구직자들을 타겟으로 삼았습니다.",
+          "미국 빅테크 기업들은 관련 사실을 공개하고 러시아 징집 세력의 AI 및 플랫폼 사용을 차단했다고 밝혔습니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "author": "Ashley Belanger",
+        "published_at": "2026-12-16T17:49:10+00:00"
+      },
+      "insight": {
+        "title_ko": "구글, 아동 데이터 무단 수집 및 AI 검색 강제로 10억 달러 벌금 합의",
+        "summary_ko": [
+          "구글은 13세 미만 아동에게 Gemini를 무단 도입하고 데이터를 수집했다는 FTC의 제소를 해결하기 위해 10억 달러를 지불하기로 합의했다.",
+          "이번 합의는 학교 검색 도구에서 AI 기능을 비활성화할 수 없도록 강제했던 구글의 방침에 반대해온 학부모들의 승리로 평가된다.",
+          "구글은 이번 FTC 합의에 따라 학부모와 학교가 AI 모드 없이 온라인 검색 엔진을 사용할 수 있도록 허용하기로 정책을 수정했다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126603",
+        "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+        "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+        "author": "Shokoufeh Monejzi Kouchak",
+        "published_at": "2026-12-16T17:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA, OCI 패키지 기반 에이전트 스킬 보안 강화",
+        "summary_ko": [
+          "코딩 에이전트에 설치되는 스킬과 플러그인은 실행 가능한 스크립트를 포함하여 보안 검증이 필수적입니다.",
+          "개발 팀은 게시자의 신원과 파일 무결성을 확인하여 승인된 정확한 버전만 설치해야 합니다.",
+          "NVIDIA는 이를 해결하기 위해 서명되고 OCI로 패키지화된 스킬을 배포하여 배포 보안을 강화합니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50921426",
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "author": "malshe",
+        "published_at": "2026-12-16T15:54:59+00:00"
+      },
+      "insight": {
+        "title_ko": "구글, FTC 합의로 10억 달러 지급 및 AI 모드 거부권 허용",
+        "summary_ko": [
+          "구글은 FTC와의 합의를 통해 10억 달러를 지불하기로 결정했습니다.",
+          "이번 합의에 따라 학교들은 AI 모드 사용을 거부할 수 있는 권한을 갖게 됩니다.",
+          "해당 조치는 AI 기술 도입과 관련하여 교육계의 우려를 반영한 규제적 합의입니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "MIT Tech Review AI",
+        "source_type": "rss",
+        "external_id": "https://www.technologyreview.com/?p=1153039",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "author": "Amit Katwala",
+        "published_at": "2026-12-16T14:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "인터넷 트래픽에서 봇이 인간을 추월",
+        "summary_ko": [
+          "Cloudflare의 연례 보고서에 따르면 인터넷 트래픽에서 봇이 인간을 처음으로 추월했습니다.",
+          "AI 모델 학습용 크롤러와 AI 에이전트의 급증이 봇 트래픽 증가를 주도하고 있습니다.",
+          "검색 크롤러 외에도 Anthropic의 Claude 등 AI 에이전트가 트래픽의 상당 부분을 차지하고 있습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "MIT Tech Review AI",
+        "source_type": "rss",
+        "external_id": "https://www.technologyreview.com/?p=1148156",
+        "title": "Making data security an advantage in the AI era",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+        "author": "MIT Technology Review Insights",
+        "published_at": "2026-12-16T13:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 시대의 데이터 보안과 혁신 전략",
+        "summary_ko": [
+          "기업들은 AI 활용 확대를 원하지만 보안 우려로 인해 방대한 데이터가 사용되지 못하고 있습니다.",
+          "데이터 토큰화 기술을 활용하면 민감한 정보를 보호하면서도 분석과 AI 학습에 안전하게 활용할 수 있습니다.",
+          "보안을 규제 준수 수단이 아닌 경쟁력으로 삼는 것이 AI 시대의 핵심 성공 요소입니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50917761",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "author": "mbekhit",
+        "published_at": "2026-12-16T11:02:32+00:00"
+      },
+      "insight": {
+        "title_ko": "방사선과 AI의 실제 CT 판독 한계 분석",
+        "summary_ko": [
+          "방사선과 AI 트레이닝 중단 경고 이후 10년이 지난 현재, 최신 AI 모델들이 실제 전체 CT 판독문의 81%에서 93%를 충족하지 못하고 실패하는 것으로 나타났습니다.",
+          "인상적인 성능 수치를 보여주던 방사선과 AI가 복잡하고 실제적인 임상 CT 보고서 환경에서는 성능이 크게 저하되는 원인을 분석했습니다.",
+          "이번 연구 결과는 의료 AI 모델의 실무 도입 전 실제 임상 데이터 기반 검증의 중요성을 재확인시켜 줍니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hugging Face Blog",
+        "source_type": "rss",
+        "external_id": "https://huggingface.co/blog/tokenizers-v1-release",
+        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "author": null,
+        "published_at": "2026-12-16T00:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "Hugging Face tokenizers v1.0.0 출시",
+        "summary_ko": [
+          "Hugging Face가 고성능 텍스트 토크나이저 라이브러리의 정식 버전인 v1.0.0을 발표했다.",
+          "이번 버전은 처리 속도가 더욱 빨라지고 정확성이 향상되어 다양한 환경에서 안정적으로 동작한다.",
+          "LLM 실무 파이프라인에서 핵심적으로 사용되는 전처리 도구의 성능이 한층 강화되었다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
