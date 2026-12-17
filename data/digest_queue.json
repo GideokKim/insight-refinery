@@ -177,6 +177,160 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3200578",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "author": "Julie Bort",
+        "published_at": "2026-12-17T19:55:41+00:00"
+      },
+      "insight": {
+        "title_ko": "수출 통제 반도체 원격 비활성화 추진",
+        "summary_ko": [
+          "미국 정부는 수출 통제 대상인 칩과 GPU가 금지된 지역으로 밀반출될 경우 원격으로 무력화하는 기술 도입을 요구할 계획이다.",
+          "Lutnick은 칩 제조사들이 수출 제한 칩에 소프트웨어를 추가하여 승인되지 않은 위치에서 사용할 수 없게 만들도록 할 방침이다.",
+          "이러한 조치는 대중국 반도체 수출 통제의 실효성을 높이고 불법적인 기술 유출을 원천 차단하기 위한 목적을 가진다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3200622",
+        "title": "Mistral takes aim at China’s open AI dominance with two new models",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "author": "Rebecca Bellan",
+        "published_at": "2026-12-17T18:29:37+00:00"
+      },
+      "insight": {
+        "title_ko": "Mistral, 중국 오픈 AI에 맞설 신규 모델 2종 공개",
+        "summary_ko": [
+          "프랑스의 AI 스타트업 Mistral이 성능과 효율성을 겸비한 2개의 새로운 오픈 웨이트 모델을 출시했습니다.",
+          "이번 모델들은 중국의 오픈 AI 경쟁작들과 대등한 성능을 발휘하도록 설계되었습니다.",
+          "Mistral은 이번 신제품을 통해 글로벌 AI 프론티어 시장에서의 주도권을 잡고자 합니다."
+        ],
+        "category": "LLM",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3200528",
+        "title": "Lovable now lets you vibe-code native iOS and Android apps",
+        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+        "author": "Sarah Perez",
+        "published_at": "2026-12-17T18:09:35+00:00"
+      },
+      "insight": {
+        "title_ko": "Lovable, 네이티브 모바일 앱 개발 기능 출시",
+        "summary_ko": [
+          "AI 앱 빌더인 Lovable이 기존 웹 앱을 넘어 네이티브 iOS 및 Android 앱 개발 기능을 확장했습니다.",
+          "사용자는 자연어를 활용한 바이브 코딩을 통해 모바일 앱을 손쉽게 만들고 테스트할 수 있습니다.",
+          "제작된 앱은 Apple과 Google의 앱 스토어에 직접 제출까지 가능하여 실무 편의성을 높였습니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3200560",
+        "title": "Claude will now let you trigger tasks and write emails by voice",
+        "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+        "author": "Ivan Mehta",
+        "published_at": "2026-12-17T18:00:08+00:00"
+      },
+      "insight": {
+        "title_ko": "Claude 음성 기능 및 실시간 통역 도입",
+        "summary_ko": [
+          "Anthropic의 Claude가 음성을 통해 태스크를 실행하고 이메일을 작성할 수 있는 기능을 제공하기 시작했습니다.",
+          "이 업데이트를 통해 사용자는 키보드 입력 없이 음성만으로 다양한 업무를 효율적으로 처리할 수 있게 됩니다.",
+          "또한, Claude는 다른 사람과의 대화를 실시간으로 번역하는 기능도 새롭게 지원합니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126718",
+        "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+        "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+        "author": "Lavinia Ghita",
+        "published_at": "2026-12-17T18:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "PyTorch를 활용한 NVIDIA Nemotron 3.5 파인튜닝",
+        "summary_ko": [
+          "NVIDIA Nemotron 3.5 Decision은 도메인 특화 워크플로우를 위해 설계된 80억 파라미터 규모의 오픈 소스 모델입니다.",
+          "이 모델은 금융 뉴스 분류 등 특정 분류 체계와 기준에 맞는 의사결정을 수행할 수 있도록 파인튜닝이 가능합니다.",
+          "개발자들은 PyTorch를 활용하여 자신만의 카테고리와 기준에 맞게 해당 모델을 쉽게 학습시킬 수 있습니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3200536",
+        "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+        "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+        "author": "Tim Fernholz",
+        "published_at": "2026-12-17T17:42:57+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA 이사회, 내년 AI 칩 밀반출 관련 공개 청문회 출석 요구",
+        "summary_ko": [
+          "미국 의회 의원들이 NVIDIA의 대중국 AI 칩 밀반출 연루 의혹과 관련해 답변을 요구하고 있습니다.",
+          "이에 따라 NVIDIA 이사회는 내년에 열리는 공개 청문회에 출석하여 증언할 것을 요구받았습니다.",
+          "이번 조사는 AI 반도체 수출 통제 및 공급망 관리에 대한 규제를 더욱 강화하는 계기가 될 수 있습니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126647",
+        "title": "Flexible Floating Point Precision and Analysis in CCCL",
+        "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+        "author": "Daniel Rodriguez",
+        "published_at": "2026-12-17T17:39:15+00:00"
+      },
+      "insight": {
+        "title_ko": "CCCL의 유연한 부동소수점 정밀도 및 분석 기능",
+        "summary_ko": [
+          "NVIDIA CUDA Core Compute Libraries(CCCL)는 수치 정확도와 성능의 균형을 맞추기 위한 새로운 부동소수점 정밀도 옵션을 제공합니다.",
+          "float-float, double-double 및 정수 기반의 FP64 에뮬레이션 기능을 새롭게 지원합니다.",
+          "개발자는 제공되는 분석 도구를 통해 코드에 필요한 정밀도를 평가하고 최적화할 수 있습니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }

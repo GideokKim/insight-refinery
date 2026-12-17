@@ -660,6 +660,11 @@
       "title": "iran claims it captured us drone boat that rescued f 16 pilot near strait of hormuz",
       "url": "arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz"
     },
+    "rss:https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
+      "at": "2026-12-17T21:19:42.875684+00:00",
+      "title": "lg announces ai sidekick software for its 2027 monitors",
+      "url": "arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors"
+    },
     "rss:https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/": {
       "at": "2026-12-08T03:32:36.433042+00:00",
       "title": "tidal is getting rid of 29 million ai songs nobody asked for",
@@ -2425,10 +2430,20 @@
       "title": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
       "url": "developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126647": {
+      "at": "2026-12-17T21:19:42.875608+00:00",
+      "title": "flexible floating point precision and analysis in cccl",
+      "url": "developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126691": {
       "at": "2026-12-17T17:14:10.347688+00:00",
       "title": "cut diffusion model latency on rtx gpus with torch tensorrt rtx",
       "url": "developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126718": {
+      "at": "2026-12-17T21:19:42.875590+00:00",
+      "title": "fine tune nvidia nemotron 3 5 decision with pytorch",
+      "url": "developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2614,6 +2629,11 @@
       "at": "2026-12-04T03:12:55.040721+00:00",
       "title": "molmo 3 bringing 3d understanding and grounding to an open vision language model",
       "url": "huggingface.co/blog/allenai/molmo3"
+    },
+    "rss:https://huggingface.co/blog/allenai/molmo3-vllm": {
+      "at": "2026-12-17T21:19:42.875648+00:00",
+      "title": "adding segmentation and text free pointing to vllm for molmo 3",
+      "url": "huggingface.co/blog/allenai/molmo3-vllm"
     },
     "rss:https://huggingface.co/blog/allenai/molmoweb2": {
       "at": "2026-12-03T00:29:55.425264+00:00",
@@ -2854,6 +2874,11 @@
       "at": "2026-10-29T17:31:19.131624+00:00",
       "title": "granite switch 4 1 1 update models like you update software",
       "url": "huggingface.co/blog/ibm-granite/granite-switch-4-1-1"
+    },
+    "rss:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+      "at": "2026-12-17T21:19:42.875667+00:00",
+      "title": "granite switch 4 1 2 augmenting frontier models with granite switch",
+      "url": "huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     },
     "rss:https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
       "at": "2026-11-13T01:06:54.458452+00:00",
@@ -6009,6 +6034,11 @@
       "title": "gilbert tobin rethinks the business of law with ai",
       "url": "openai.com/index/gilbert-tobin-sam-nickless"
     },
+    "rss:https://openai.com/index/global-post-election-report": {
+      "at": "2026-12-17T21:19:42.875693+00:00",
+      "title": "global post election report",
+      "url": "openai.com/index/global-post-election-report"
+    },
     "rss:https://openai.com/index/gpt-5-6-in-kiro": {
       "at": "2026-08-24T20:16:52.945057+00:00",
       "title": "advancing price performance for developers with gpt 5 6 in kiro",
@@ -7471,6 +7501,11 @@
       "at": "2026-12-17T01:26:06.809852+00:00",
       "title": "xkcd 3338 internet friends",
       "url": "simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends"
+    },
+    "rss:https://simonwillison.net/2026/Dec/17/datasette-paper/": {
+      "at": "2026-12-17T21:19:42.875620+00:00",
+      "title": "datasette paper collaborative markdown documents inside of datasette datasette advent day 17",
+      "url": "simonwillison.net/2026/Dec/17/datasette-paper"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -14071,6 +14106,11 @@
       "title": "google will let schools switch off ai in search after 1b ftc settlement",
       "url": "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
     },
+    "rss:https://techcrunch.com/?p=3199724": {
+      "at": "2026-12-17T21:19:42.875674+00:00",
+      "title": "small pipes could be a big business if autofac can automate it",
+      "url": "techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it"
+    },
     "rss:https://techcrunch.com/?p=3199744": {
       "at": "2026-12-17T01:26:06.809791+00:00",
       "title": "cyera a cybersecurity startup focused on agent safety raises 1b",
@@ -14120,6 +14160,46 @@
       "at": "2026-12-17T17:14:10.347786+00:00",
       "title": "lutnick testifies on megaspeed delay as senators ask who knew what and when",
       "url": "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when"
+    },
+    "rss:https://techcrunch.com/?p=3200528": {
+      "at": "2026-12-17T21:19:42.875571+00:00",
+      "title": "lovable now lets you vibe code native ios and android apps",
+      "url": "techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps"
+    },
+    "rss:https://techcrunch.com/?p=3200536": {
+      "at": "2026-12-17T21:19:42.875599+00:00",
+      "title": "nvidia s board told to testify publicly about chip smuggling next year",
+      "url": "techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year"
+    },
+    "rss:https://techcrunch.com/?p=3200560": {
+      "at": "2026-12-17T21:19:42.875581+00:00",
+      "title": "claude will now let you trigger tasks and write emails by voice",
+      "url": "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice"
+    },
+    "rss:https://techcrunch.com/?p=3200570": {
+      "at": "2026-12-17T21:19:42.875657+00:00",
+      "title": "meta s muse wants to be the voice of your app",
+      "url": "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app"
+    },
+    "rss:https://techcrunch.com/?p=3200578": {
+      "at": "2026-12-17T21:19:42.875514+00:00",
+      "title": "lutnick says he will require tech to brick chips and gpus smuggled into china",
+      "url": "techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china"
+    },
+    "rss:https://techcrunch.com/?p=3200603": {
+      "at": "2026-12-17T21:19:42.875640+00:00",
+      "title": "lutnick stands by embattled nvidia ceo jensen huang",
+      "url": "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang"
+    },
+    "rss:https://techcrunch.com/?p=3200622": {
+      "at": "2026-12-17T21:19:42.875556+00:00",
+      "title": "mistral takes aim at china s open ai dominance with two new models",
+      "url": "techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+    },
+    "rss:https://techcrunch.com/?p=3200773": {
+      "at": "2026-12-17T21:19:42.875631+00:00",
+      "title": "mercor acknowledges customers paused projects after security incident",
+      "url": "techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24741,6 +24821,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-17T17:14:10.347877+00:00",
+  "updated_at": "2026-12-17T21:19:42.875726+00:00",
   "version": 2
 }
