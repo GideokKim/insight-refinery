@@ -465,6 +465,11 @@
       "title": "google unveils nano banana 3 image model supporting transparency and layers",
       "url": "arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
     },
+    "rss:https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": {
+      "at": "2026-12-17T17:14:10.347727+00:00",
+      "title": "open models had a moment this year here s what you need to know about them",
+      "url": "arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them"
+    },
     "rss:https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": {
       "at": "2026-12-04T22:03:16.339083+00:00",
       "title": "robo soldier startup imploding after co founder firing missed payrolls",
@@ -2395,6 +2400,11 @@
       "title": "what s new for game developers directx shader model 6 10 and rtx mega geometry",
       "url": "developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126512": {
+      "at": "2026-12-17T17:14:10.347662+00:00",
+      "title": "ground agents in business context with nvidia auto ontology",
+      "url": "developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126519": {
       "at": "2026-12-12T12:19:50.711107+00:00",
       "title": "serve more shoppers at once scale your retail ai assistant with nvidia nemotron",
@@ -2409,6 +2419,16 @@
       "at": "2026-12-16T18:59:24.098287+00:00",
       "title": "making agentic artifact distribution more secure with verifiable oci packaged skills",
       "url": "developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126622": {
+      "at": "2026-12-17T17:14:10.347677+00:00",
+      "title": "controlling and tracing durable simulation agents with openshell and nvidia nemo relay",
+      "url": "developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay"
+    },
+    "rss:https://developer.nvidia.com/blog/?p=126691": {
+      "at": "2026-12-17T17:14:10.347688+00:00",
+      "title": "cut diffusion model latency on rtx gpus with torch tensorrt rtx",
+      "url": "developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
     },
     "rss:https://huggingface.co/blog/3d-lora-finetuning": {
       "at": "2026-11-12T19:00:51.003657+00:00",
@@ -2923,6 +2943,11 @@
       "title": "welcome inkling 2 mini cutting edge performance for your local setup",
       "url": "huggingface.co/blog/inkling2mini"
     },
+    "rss:https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+      "at": "2026-12-17T17:14:10.347801+00:00",
+      "title": "mapping the ai evaluation ecosystem expertise access and openness",
+      "url": "huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
     "rss:https://huggingface.co/blog/meta-muse-spark-open": {
       "at": "2026-10-15T18:20:26.786738+00:00",
       "title": "welcome muse spark open open weight frontier multimodal mixture of experts model from meta",
@@ -3142,6 +3167,11 @@
       "at": "2026-11-19T01:54:11.351252+00:00",
       "title": "rumble 2 flash an open 0 5b speech model for 40 languages",
       "url": "huggingface.co/blog/rumble-2-flash"
+    },
+    "rss:https://huggingface.co/blog/smolswarm": {
+      "at": "2026-12-17T17:14:10.347816+00:00",
+      "title": "smolswarm learning to collaborate through self distillation",
+      "url": "huggingface.co/blog/smolswarm"
     },
     "rss:https://huggingface.co/blog/ssh-post-quantum": {
       "at": "2026-12-08T16:45:07.889524+00:00",
@@ -5470,6 +5500,11 @@
       "at": "2026-12-17T01:26:06.809821+00:00",
       "title": "ollive ai keeps agents in check with the decisions api and codex",
       "url": "openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
+    "rss:https://openai.com/business/customer-stories/perfectted": {
+      "at": "2026-12-17T17:14:10.347828+00:00",
+      "title": "perfectted is making ai everyone s advantage",
+      "url": "openai.com/business/customer-stories/perfectted"
     },
     "rss:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
       "at": "2026-12-09T19:01:11.513230+00:00",
@@ -14070,6 +14105,21 @@
       "at": "2026-12-17T01:26:06.809672+00:00",
       "title": "former ai researchers allege openai and anthropic bent safety standards to stay competitive",
       "url": "techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+    },
+    "rss:https://techcrunch.com/?p=3200252": {
+      "at": "2026-12-17T17:14:10.347755+00:00",
+      "title": "pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation"
+    },
+    "rss:https://techcrunch.com/?p=3200332": {
+      "at": "2026-12-17T17:14:10.347770+00:00",
+      "title": "frontier labs aren t opening up ai chatbots for user safety testing",
+      "url": "techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
+    },
+    "rss:https://techcrunch.com/?p=3200349": {
+      "at": "2026-12-17T17:14:10.347786+00:00",
+      "title": "lutnick testifies on megaspeed delay as senators ask who knew what and when",
+      "url": "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24270,6 +24320,11 @@
       "title": "bots have taken over the internet the data confirms it",
       "url": "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it"
     },
+    "rss:https://www.technologyreview.com/?p=1153367": {
+      "at": "2026-12-17T17:14:10.347744+00:00",
+      "title": "these 10 charts show what changed in ai in 2026",
+      "url": "technologyreview.com/2026/12/17/1153367/charts-ai-2026"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -24354,6 +24409,11 @@
       "at": "2026-12-17T08:27:02.729507+00:00",
       "title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
       "url": "latent.space/p/dyno"
+    },
+    "rss:urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626": {
+      "at": "2026-12-17T17:14:10.347708+00:00",
+      "title": "the state of agent engineering harrison chase julia schottenstein langchain",
+      "url": "latent.space/p/langchain-agents"
     },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
@@ -24500,6 +24560,11 @@
       "title": "what frontier labs buy a data deep dive with handshake ai garrett lord team",
       "url": "latent.space/p/handshake"
     },
+    "rss:urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3": {
+      "at": "2026-12-17T17:14:10.347699+00:00",
+      "title": "top 5 ai software development trends of 2026",
+      "url": "latent.space/p/top-5-ai-dev-trends-2026"
+    },
     "rss:urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5": {
       "at": "2026-12-01T04:42:30.092834+00:00",
       "title": "ainews situational awareness 2 years in to the decade ahead",
@@ -24509,6 +24574,11 @@
       "at": "2026-11-18T19:25:53.312944+00:00",
       "title": "ainews gpt 6 2 astra the 2 frontier model is better and 20 600 cheaper but has mixed reviews 6 2 sol likely main workhorse",
       "url": "latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol"
+    },
+    "rss:urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91": {
+      "at": "2026-12-17T17:14:10.347611+00:00",
+      "title": "ainews gemini titanium frontier blue red team cybersecurity",
+      "url": "latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity"
     },
     "rss:urn:latent-space:post:post_a2419605-9a45-4fa3-a4b3-362a0d8f0efe": {
       "at": "2026-11-11T18:43:32.733931+00:00",
@@ -24671,6 +24741,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-17T08:27:02.729679+00:00",
+  "updated_at": "2026-12-17T17:14:10.347877+00:00",
   "version": 2
 }
