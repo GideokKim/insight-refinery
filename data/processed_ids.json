@@ -5361,6 +5361,11 @@
       "title": "ask hn why is there such glee for ai subsuming humanity",
       "url": "news.ycombinator.com/item?id=50922488"
     },
+    "rss:https://news.ycombinator.com/item?id=50927560": {
+      "at": "2026-12-17T08:27:02.729593+00:00",
+      "title": "show hn i m 80 and built a wisdom playground with ai",
+      "url": "wisdomtable.ai/"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -14035,6 +14040,11 @@
       "at": "2026-12-17T01:26:06.809791+00:00",
       "title": "cyera a cybersecurity startup focused on agent safety raises 1b",
       "url": "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b"
+    },
+    "rss:https://techcrunch.com/?p=3199837": {
+      "at": "2026-12-17T08:27:02.729568+00:00",
+      "title": "how higgsfield built a fast growing business around ai video",
+      "url": "techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video"
     },
     "rss:https://techcrunch.com/?p=3199841": {
       "at": "2026-12-17T01:26:06.809715+00:00",
@@ -24340,6 +24350,11 @@
       "title": "how harbor became the standard for ai agent evals alex shaw manifest",
       "url": "latent.space/p/harbor"
     },
+    "rss:urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf": {
+      "at": "2026-12-17T08:27:02.729507+00:00",
+      "title": "a gpu for biology adrian veres sam sinai dyno therapeutics",
+      "url": "latent.space/p/dyno"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -24656,6 +24671,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-17T01:26:06.809880+00:00",
+  "updated_at": "2026-12-17T08:27:02.729679+00:00",
   "version": 2
 }
