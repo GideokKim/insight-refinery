@@ -450,10 +450,20 @@
       "title": "paradox admits to ai assisted writing after crusader kings 3 fans get suspicious",
       "url": "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
     },
+    "rss:https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": {
+      "at": "2026-12-18T18:56:30.331216+00:00",
+      "title": "drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs"
+    },
     "rss:https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/": {
       "at": "2026-12-11T04:25:13.296151+00:00",
       "title": "gemini notebook upgrade promises 93 fewer hallucinations",
       "url": "arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations"
+    },
+    "rss:https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": {
+      "at": "2026-12-18T18:56:30.331173+00:00",
+      "title": "gemini helium is available today replacing the month old gemini 4 hydrogen",
+      "url": "arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"
     },
     "rss:https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
       "at": "2026-12-03T00:29:55.425202+00:00",
@@ -854,6 +864,11 @@
       "at": "2026-11-11T00:42:10.804424+00:00",
       "title": "what happens to mathematics when ai becomes an oracle",
       "url": "arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle"
+    },
+    "rss:https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": {
+      "at": "2026-12-18T18:56:30.331153+00:00",
+      "title": "anthropic wants to solve biology it needs scientists help",
+      "url": "arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"
     },
     "rss:https://arstechnica.com/security/2026/08/claude-codex-and-hermes-installed-unowned-code-inside-corporate-networks/": {
       "at": "2026-08-27T15:57:38.015918+00:00",
@@ -2440,6 +2455,11 @@
       "title": "flexible floating point precision and analysis in cccl",
       "url": "developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl"
     },
+    "rss:https://developer.nvidia.com/blog/?p=126653": {
+      "at": "2026-12-18T18:56:30.331165+00:00",
+      "title": "run any inference engine in its own container with a more modular dynamo",
+      "url": "developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
+    },
     "rss:https://developer.nvidia.com/blog/?p=126691": {
       "at": "2026-12-17T17:14:10.347688+00:00",
       "title": "cut diffusion model latency on rtx gpus with torch tensorrt rtx",
@@ -2900,9 +2920,6 @@
       "title": "your agent aced the task will it do it again",
       "url": "huggingface.co/blog/ibm-research/altk-evolve-consistency"
     },
-    "rss:https://huggingface.co/blog/ibm-research/altk-evolve-hmm": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://huggingface.co/blog/ibm-research/altk-evolve-sldd": {
       "at": "2026-08-20T11:16:15.525995+00:00",
       "title": "thinking of ace we can do it with fewer tokens",
@@ -3193,6 +3210,11 @@
       "title": "welcome qwen 4 cutting edge intelligence on device",
       "url": "huggingface.co/blog/qwen4"
     },
+    "rss:https://huggingface.co/blog/qwen4-harness-adapters": {
+      "at": "2026-12-18T18:56:30.331208+00:00",
+      "title": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level",
+      "url": "huggingface.co/blog/qwen4-harness-adapters"
+    },
     "rss:https://huggingface.co/blog/recall-eval": {
       "at": "2026-12-09T19:01:11.513080+00:00",
       "title": "can your agent s memory find the answer introducing recall eval",
@@ -3422,9 +3444,6 @@
       "at": "2026-08-19T12:28:12.501898+00:00",
       "title": "israel creates fake think tank in likely attempt to dupe ai chatbots",
       "url": "responsiblestatecraft.org/israel-influence-chatgpt"
-    },
-    "rss:https://news.ycombinator.com/item?id=49353432": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
     },
     "rss:https://news.ycombinator.com/item?id=49362728": {
       "at": "2026-08-19T23:12:49.502413+00:00",
@@ -5446,6 +5465,11 @@
       "title": "ai companies said the quiet part out loud",
       "url": "coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"
     },
+    "rss:https://news.ycombinator.com/item?id=50948647": {
+      "at": "2026-12-18T18:56:30.331189+00:00",
+      "title": "lies damned lies and ai benchmarks",
+      "url": "hamel.dev/blog/posts/benchmarks"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6174,6 +6198,11 @@
       "title": "how to connect ai usage to business value",
       "url": "openai.com/index/how-to-connect-ai-usage-to-business-value"
     },
+    "rss:https://openai.com/index/how-we-built-intelligent-ui": {
+      "at": "2026-12-18T18:56:30.331199+00:00",
+      "title": "how we built intelligent ui in chatgpt",
+      "url": "openai.com/index/how-we-built-intelligent-ui"
+    },
     "rss:https://openai.com/index/how-we-detect-frontier-model-misalignment": {
       "at": "2026-10-29T17:31:19.131556+00:00",
       "title": "how we detect frontier model misalignment",
@@ -6268,6 +6297,11 @@
       "at": "2026-09-22T22:59:04.939892+00:00",
       "title": "introducing gpt 6 sol and luna",
       "url": "openai.com/index/introducing-gpt-6-sol-and-luna"
+    },
+    "rss:https://openai.com/index/introducing-gpt-live-1-2": {
+      "at": "2026-12-18T18:56:30.331099+00:00",
+      "title": "introducing gpt live 1 2 with full duplex video",
+      "url": "openai.com/index/introducing-gpt-live-1-2"
     },
     "rss:https://openai.com/index/introducing-gpt-live-1-in-the-api": {
       "at": "2026-09-10T17:44:00.126795+00:00",
@@ -6423,6 +6457,11 @@
       "at": "2026-11-19T01:54:11.351136+00:00",
       "title": "managing frontier ai risk from training to deployment",
       "url": "openai.com/index/managing-frontier-ai-risk"
+    },
+    "rss:https://openai.com/index/market-beyond-your-means": {
+      "at": "2026-12-18T18:56:30.331239+00:00",
+      "title": "market beyond your means",
+      "url": "openai.com/index/market-beyond-your-means"
     },
     "rss:https://openai.com/index/mazda-openai-automotive-design-astra": {
       "at": "2026-12-09T19:01:11.513055+00:00",
@@ -7021,6 +7060,11 @@
       "at": "2026-12-16T08:05:36.921525+00:00",
       "title": "google research 2026 asking bold questions accelerating breakthroughs",
       "url": "research.google/blog/asking-bold-questions-accelerating-breakthroughs"
+    },
+    "rss:https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/": {
+      "at": "2026-12-18T18:56:30.331223+00:00",
+      "title": "beyond the bottleneck rapid ai prototyping with model specializer",
+      "url": "research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
     },
     "rss:https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/": {
       "at": "2026-12-01T04:42:30.093056+00:00",
@@ -14270,6 +14314,11 @@
       "at": "2026-12-18T02:20:00.202220+00:00",
       "title": "thinking machines launches its real time ai model in limited preview about seven months after first showing it",
       "url": "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+    },
+    "rss:https://techcrunch.com/?p=3201021": {
+      "at": "2026-12-18T18:56:30.331182+00:00",
+      "title": "openai adds live video chat to chatgpt",
+      "url": "techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24565,6 +24614,11 @@
       "title": "the state of agent engineering harrison chase julia schottenstein langchain",
       "url": "latent.space/p/langchain-agents"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c": {
+      "at": "2026-12-18T18:56:30.331230+00:00",
+      "title": "dark factories are total bullshit atlassian ceo mike cannon brookes",
+      "url": "latent.space/p/atlassian"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -24689,6 +24743,11 @@
       "at": "2026-12-11T21:58:57.313201+00:00",
       "title": "decision models for security gemini leads jev is leaky and clef costs double",
       "url": "latent.space/p/decision-models-security"
+    },
+    "rss:urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9": {
+      "at": "2026-12-18T18:56:30.331141+00:00",
+      "title": "the battle for the context layer why databricks open sourced unity ontology",
+      "url": "latent.space/p/databricks-unity-ontology"
     },
     "rss:urn:latent-space:post:post_7482e5b8-089f-4955-b288-dfe47c243039": {
       "at": "2026-11-24T06:58:37.268909+00:00",
@@ -24896,6 +24955,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-18T11:18:40.301485+00:00",
+  "updated_at": "2026-12-18T18:56:30.334065+00:00",
   "version": 2
 }

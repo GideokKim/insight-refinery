@@ -23,6 +23,204 @@
         "importance": 5
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "OpenAI News",
+        "source_type": "rss",
+        "external_id": "https://openai.com/index/introducing-gpt-live-1-2",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "author": null,
+        "published_at": "2026-12-18T08:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "풀듀플렉스 비디오 지원 GPT-Live-1.2 공개",
+        "summary_ko": [
+          "OpenAI는 ChatGPT와 API에서 풀듀플렉스 비디오를 지원하는 GPT-Live-1.2를 발표했습니다.",
+          "이 모델은 사용자가 공유하는 영상을 실시간으로 인식하며 동시에 음성으로 듣고 응답할 수 있습니다.",
+          "실시간 멀티모달 상호작용 능력을 강화하여 더욱 자연스러운 AI 대화 경험을 제공합니다."
+        ],
+        "category": "Product",
+        "importance": 5
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "author": "Richard MacManus",
+        "published_at": "2026-12-18T17:59:00+00:00"
+      },
+      "insight": {
+        "title_ko": "Databricks의 Unity Ontology 오픈소스화와 컨텍스트 레이어",
+        "summary_ko": [
+          "Databricks는 기업용 에이전트 강화를 위해 기존 Genie Ontology를 Unity Ontology로 개명하고 오픈소스로 공개했습니다.",
+          "Unity Ontology는 데이터와 AI, 기업 컨텍스트를 하나의 개방형 거버넌스 모델로 통합하는 역할을 수행합니다.",
+          "프론티어 AI 모델이 상호 교체 가능해짐에 따라, 기업용 AI 시장에서 컨텍스트 레이어를 둘러싼 경쟁이 본격화되고 있습니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+        "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "author": "Emily Mullin, Wired.com",
+        "published_at": "2026-12-18T17:00:22+00:00"
+      },
+      "insight": {
+        "title_ko": "Anthropic의 생물학 연구 지원 프로그램",
+        "summary_ko": [
+          "Anthropic은 Claude와 자체 생물학자들이 도출한 생물학적 가설 카탈로그를 공개했습니다.",
+          "외부 과학자들이 이 가설들을 검증하고 연구할 수 있도록 최대 1억 달러의 지원금을 제공합니다.",
+          "실제 실험 검증이 필요한 생물학 분야에서 AI 람과 외부 연구자의 협력을 도모하고 있습니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "NVIDIA Developer",
+        "source_type": "rss",
+        "external_id": "https://developer.nvidia.com/blog/?p=126653",
+        "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+        "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+        "author": "Alec Flowers",
+        "published_at": "2026-12-18T17:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA Dynamo의 모듈화와 추론 엔진 컨테이너 실행",
+        "summary_ko": [
+          "vLLM, SGLang, NVIDIA TensorRT-LLM 등의 최적화는 GPU의 초당 토큰 생성 성능을 크게 향상시킬 수 있습니다.",
+          "성능 향상분이 실제 사용자에게 전달되는 정도는 엔진이 요청 라우팅 및 응답 전달 소프트웨어와 어떻게 통합되느냐에 달려 있습니다.",
+          "새로운 엔진 이미지를 테스트하거나 AI를 활용해 새로운 순방향 패스를 구축할 때 실무적인 연동 문제가 제기됩니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+        "author": "Ryan Whitwam",
+        "published_at": "2026-12-18T16:33:45+00:00"
+      },
+      "insight": {
+        "title_ko": "구글, 경량형 AI 모델 Gemini Helium 출시",
+        "summary_ko": [
+          "구글이 한 달 만에 Gemini 4 Hydrogen을 대체하는 새로운 경량형 모델 Gemini Helium을 공개했다.",
+          "Helium은 전작 대비 토큰 사용량을 줄이면서도 코딩 속도와 벤치마크 성능을 향상시킨 것이 특징이다.",
+          "특히 다단계 작업과 툴 호출 능력이 최적화되어 실무 API 사용 비용을 절감할 수 있다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "TechCrunch AI",
+        "source_type": "rss",
+        "external_id": "https://techcrunch.com/?p=3201021",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "author": "Ivan Mehta",
+        "published_at": "2026-12-18T16:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "ChatGPT 실시간 비디오 채팅 기능 추가",
+        "summary_ko": [
+          "OpenAI가 ChatGPT에 휴대폰 카메라를 활용한 실시간 비디오 채팅 기능을 새롭게 도입했다.",
+          "사용자는 카메라를 통해 주변 환경을 실시간으로 보여주고 시각적 맥락에 기반한 답변을 얻을 수 있다.",
+          "이번 업데이트를 통해 멀티모달 AI의 실시간 상호작용 기능이 한층 더 강화되었다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=50948647",
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "author": "matt_d",
+        "published_at": "2026-12-18T08:44:07+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 벤치마크의 한계와 실무적 신뢰성",
+        "summary_ko": [
+          "본문은 AI 벤치마크 결과의 신뢰성과 허점에 대해 다루고 있습니다.",
+          "다양한 AI 모델 성능 평가 지표가 실제 실무 환경을 온전히 반영하지 못하는 문제를 지적합니다.",
+          "실무자들이 AI 모델을 선택할 때 벤치마크 점수 외에 다른 요소를 고려해야 함을 시사합니다."
+        ],
+        "category": "Research",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "OpenAI News",
+        "source_type": "rss",
+        "external_id": "https://openai.com/index/how-we-built-intelligent-ui",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "author": null,
+        "published_at": "2026-12-18T08:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "ChatGPT 지능형 UI 구축 아키텍처",
+        "summary_ko": [
+          "OpenAI는 새로운 응답 형식과 서버 측 컴파일러를 활용해 ChatGPT의 지능형 UI를 구축했습니다.",
+          "클라이언트 런타임과 플랫폼 네이티브 렌더러를 결합하여 더욱 유연한 사용자 경험을 제공합니다.",
+          "이번 아키텍처 개선은 AI 응답을 동적이고 고도화된 인터페이스로 구현하는 방법을 보여줍니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hugging Face Blog",
+        "source_type": "rss",
+        "external_id": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "author": null,
+        "published_at": "2026-12-18T00:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "Qwen4 기반 에이전트 코딩 LoRA 어댑터 공개",
+        "summary_ko": [
+          "Hugging Face에서 모든 추론 수준에서 효율적인 에이전트 코딩을 지원하는 Qwen4용 LoRA 어댑터를 공개했습니다.",
+          "이 단일 LoRA 어댑터는 복잡한 코딩 작업과 에이전트 워크플로우에서 성능을 최적화하도록 설계되었습니다.",
+          "실무자들은 해당 어댑터를 활용해 리소스 효율적인 고성능 코딩 에이전트를 쉽게 구축할 수 있습니다."
+        ],
+        "category": "LLM",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
