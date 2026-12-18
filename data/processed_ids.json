@@ -1305,6 +1305,11 @@
       "title": "microsoft sued by families sick of data center s 24 7 noise high pitched squealing",
       "url": "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing"
     },
+    "rss:https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
+      "at": "2026-12-18T23:42:57.932239+00:00",
+      "title": "mom sues google says gemini urged teen daughter to run away",
+      "url": "arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/": {
       "at": "2026-12-09T02:38:51.181833+00:00",
       "title": "new york times sues spacex to stop grok from stealing news in real time",
@@ -5415,6 +5420,11 @@
       "title": "ai was cheap until we couldn t work without it",
       "url": "thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
     },
+    "rss:https://news.ycombinator.com/item?id=50913292": {
+      "at": "2026-12-18T23:42:57.932435+00:00",
+      "title": "can ai models think creatively scientists fed them fake universes to find out",
+      "url": "simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out"
+    },
     "rss:https://news.ycombinator.com/item?id=50914441": {
       "at": "2026-12-16T08:05:36.921394+00:00",
       "title": "ai attack tools are making margin calls on tech debt",
@@ -5469,6 +5479,16 @@
       "at": "2026-12-18T18:56:30.331189+00:00",
       "title": "lies damned lies and ai benchmarks",
       "url": "hamel.dev/blog/posts/benchmarks"
+    },
+    "rss:https://news.ycombinator.com/item?id=50954030": {
+      "at": "2026-12-18T23:42:57.932408+00:00",
+      "title": "ask hn what is the point of licence in the ai age",
+      "url": "news.ycombinator.com/item?id=50954030"
+    },
+    "rss:https://news.ycombinator.com/item?id=50956920": {
+      "at": "2026-12-18T23:42:57.932466+00:00",
+      "title": "i resigned from google today i ran the ai interpretability team for 3 years",
+      "url": "twitter.com/NeelNanda5/status/2134011578966216936"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -5825,9 +5845,6 @@
       "title": "chatgpt ads expands to 26 new countries as over 100 000 advertisers have used the platform",
       "url": "openai.com/index/chatgpt-ads-expands-26-new-countries"
     },
-    "rss:https://openai.com/index/chatgpt-ads-expands-across-europe": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan": {
       "at": "2026-09-24T07:36:59.875057+00:00",
       "title": "chatgpt ads expands to southeast asia and taiwan",
@@ -6058,6 +6075,11 @@
       "title": "how fanatics and openai streamline the fan experience",
       "url": "openai.com/index/fanatics-streamline-fan-experience"
     },
+    "rss:https://openai.com/index/faster-inference-with-etched": {
+      "at": "2026-12-18T23:42:57.932313+00:00",
+      "title": "from better models to faster inference with etched",
+      "url": "openai.com/index/faster-inference-with-etched"
+    },
     "rss:https://openai.com/index/forward-deployed-engineering-means": {
       "at": "2026-10-22T13:52:08.595970+00:00",
       "title": "what fde means at openai",
@@ -6222,6 +6244,11 @@
       "at": "2026-08-26T22:35:55.496761+00:00",
       "title": "the hugging face incident and the road ahead",
       "url": "openai.com/index/hugging-face-incident-and-the-road-ahead"
+    },
+    "rss:https://openai.com/index/human-oversight-of-ai-research": {
+      "at": "2026-12-18T23:42:57.932295+00:00",
+      "title": "staying in the loop measuring human oversight of agent mediated ai research",
+      "url": "openai.com/index/human-oversight-of-ai-research"
     },
     "rss:https://openai.com/index/inside-the-codex-sandbox": {
       "at": "2026-11-18T19:25:53.313161+00:00",
@@ -6828,9 +6855,6 @@
       "title": "a step toward defining the standard model on a lattice",
       "url": "openai.com/index/step-toward-defining-the-standard-model"
     },
-    "rss:https://openai.com/index/strengthening-democratic-oversight-in-national-security": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://openai.com/index/strengthening-nato-allied-cyber-defences-ai": {
       "at": "2026-11-17T14:27:01.811080+00:00",
       "title": "strengthening nato and allied cyber defenses with ai",
@@ -7181,6 +7205,11 @@
       "title": "mapping global methane emissions from space with deep learning",
       "url": "research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning"
     },
+    "rss:https://research.google/blog/mathematical-proof-discovery-with-gemini/": {
+      "at": "2026-12-18T23:42:57.932391+00:00",
+      "title": "mathematical proof discovery with gemini",
+      "url": "research.google/blog/mathematical-proof-discovery-with-gemini"
+    },
     "rss:https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/": {
       "at": "2026-09-18T22:36:03.238613+00:00",
       "title": "millemiglia a realistic instance generator for middle mile logistics",
@@ -7295,6 +7324,11 @@
       "at": "2026-11-26T01:00:10.173616+00:00",
       "title": "verifiable social reasoning for llm assistants",
       "url": "research.google/blog/verifiable-social-reasoning-for-llm-assistants"
+    },
+    "rss:https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/": {
+      "at": "2026-12-18T23:42:57.932343+00:00",
+      "title": "why europe s search data sharing mandate puts users privacy at risk",
+      "url": "research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk"
     },
     "rss:https://simonwillison.net/2026/Aug/18/mojo-is-now-open-source/": {
       "at": "2026-08-24T11:19:10.800872+00:00",
@@ -7591,6 +7625,21 @@
       "title": "re2 pyodide v1 1 20261208",
       "url": "simonwillison.net/2026/Dec/17/re2-pyodide"
     },
+    "rss:https://simonwillison.net/2026/Dec/18/datasette-import-from-url/": {
+      "at": "2026-12-18T23:42:57.932480+00:00",
+      "title": "datasette import from url 0 1a1",
+      "url": "simonwillison.net/2026/Dec/18/datasette-import-from-url"
+    },
+    "rss:https://simonwillison.net/2026/Dec/18/datasette-open-data-search/": {
+      "at": "2026-12-18T23:42:57.932492+00:00",
+      "title": "datasette open data search 0 1a0",
+      "url": "simonwillison.net/2026/Dec/18/datasette-open-data-search"
+    },
+    "rss:https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/": {
+      "at": "2026-12-18T23:42:57.932515+00:00",
+      "title": "datasette unsafe root for all 0 1a0",
+      "url": "simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all"
+    },
     "rss:https://simonwillison.net/2026/Dec/18/gilad-edelman/": {
       "at": "2026-12-18T02:20:00.202237+00:00",
       "title": "quoting gilad edelman",
@@ -7601,10 +7650,20 @@
       "title": "quoting hang xu",
       "url": "simonwillison.net/2026/Dec/18/hang-xu"
     },
+    "rss:https://simonwillison.net/2026/Dec/18/ijson-pyodide/": {
+      "at": "2026-12-18T23:42:57.932504+00:00",
+      "title": "ijson pyodide 3 6 0 post1",
+      "url": "simonwillison.net/2026/Dec/18/ijson-pyodide"
+    },
     "rss:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
       "at": "2026-12-18T11:18:40.301421+00:00",
       "title": "llm openai via codex 0 1a1",
       "url": "simonwillison.net/2026/Dec/18/llm-openai-via-codex"
+    },
+    "rss:https://simonwillison.net/2026/Dec/18/search-open-data-portals/": {
+      "at": "2026-12-18T23:42:57.932364+00:00",
+      "title": "search open data portals and import data into datasette datasette advent day 18",
+      "url": "simonwillison.net/2026/Dec/18/search-open-data-portals"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -9051,34 +9110,10 @@
       "title": "anthropic s annualized revenue surges to 65b",
       "url": "techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b"
     },
-    "rss:https://techcrunch.com/?p=3153830": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3153831": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3153863": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3153909": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://techcrunch.com/?p=3153940": {
       "at": "2026-08-19T14:23:12.191414+00:00",
       "title": "ai isn t close to curing cancer this startup says it knows what it will take",
       "url": "techcrunch.com/2026/08/19/ai-isnt-close-to-curing-cancer-this-startup-says-it-knows-what-it-will-take"
-    },
-    "rss:https://techcrunch.com/?p=3153956": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3154044": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3154081": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://techcrunch.com/?p=3154147": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
     },
     "rss:https://techcrunch.com/?p=3154226": {
       "at": "2026-08-19T14:23:12.191262+00:00",
@@ -14320,6 +14355,16 @@
       "title": "openai adds live video chat to chatgpt",
       "url": "techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
     },
+    "rss:https://techcrunch.com/?p=3201173": {
+      "at": "2026-12-18T23:42:57.932450+00:00",
+      "title": "eff calls on google to let everyone turn off ai in search launches an ai removing extension",
+      "url": "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
+    },
+    "rss:https://techcrunch.com/?p=3201329": {
+      "at": "2026-12-18T23:42:57.932377+00:00",
+      "title": "anthropic wants to pace ai development wall street is betting on acceleration",
+      "url": "techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15015,25 +15060,10 @@
       "title": "linux improves vram management in 7 3 kernel",
       "url": "reddit.com/r/LocalLLaMA/comments/1vro3vf/linux_improves_vram_management_in_73_kernel"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrqf4f": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vru16d": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrw4sz": {
       "at": "2026-08-19T12:28:12.501749+00:00",
       "title": "i pushed qwen3 8 27b to 124 tps on a single request on a rtx 3090",
       "url": "reddit.com/r/LocalLLaMA/comments/1vrw4sz/i_pushed_qwen3827b_to_124_tps_on_a_single_request"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrwn1f": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrwsfl": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrxgiu": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vry2ns": {
       "at": "2026-08-19T12:14:50.156795+00:00"
@@ -24955,6 +24985,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-18T18:56:30.334065+00:00",
+  "updated_at": "2026-12-18T23:42:57.935130+00:00",
   "version": 2
 }
