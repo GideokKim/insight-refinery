@@ -3098,6 +3098,11 @@
       "title": "nemotron personas finance japan a synthetic dataset capturing japan s demographics and financial context",
       "url": "huggingface.co/blog/nvidia/nemotron-personas-finance-japan"
     },
+    "rss:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+      "at": "2026-12-18T11:18:40.301437+00:00",
+      "title": "arabic asr with nvidia nemotron 3 5 transcribe why the prompt language matters",
+      "url": "huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
     "rss:https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
       "at": "2026-10-29T00:00:51.638865+00:00",
       "title": "nvidia nemotron 3 5 transcribe and granary v2 intelligent multilingual transcription you can prompt and adapt",
@@ -7546,6 +7551,16 @@
       "at": "2026-12-18T02:20:00.202237+00:00",
       "title": "quoting gilad edelman",
       "url": "simonwillison.net/2026/Dec/18/gilad-edelman"
+    },
+    "rss:https://simonwillison.net/2026/Dec/18/hang-xu/": {
+      "at": "2026-12-18T11:18:40.301401+00:00",
+      "title": "quoting hang xu",
+      "url": "simonwillison.net/2026/Dec/18/hang-xu"
+    },
+    "rss:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+      "at": "2026-12-18T11:18:40.301421+00:00",
+      "title": "llm openai via codex 0 1a1",
+      "url": "simonwillison.net/2026/Dec/18/llm-openai-via-codex"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -24590,6 +24605,11 @@
       "title": "ainews gemini 4 carbon tops leaderboards launches for cyber defenders",
       "url": "latent.space/p/ainews-gemini-4-carbon"
     },
+    "rss:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76": {
+      "at": "2026-12-18T11:18:40.301351+00:00",
+      "title": "ainews claude conjectures up to 100m to test hypotheses from 2 3 million ai generated leads",
+      "url": "latent.space/p/ainews-claude-conjectures"
+    },
     "rss:urn:latent-space:post:post_3049d28e-7e21-4f4e-9f4b-ff63b89ebd0d": {
       "at": "2026-10-23T13:28:29.012950+00:00",
       "title": "ainews black october",
@@ -24876,6 +24896,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-18T02:20:00.202346+00:00",
+  "updated_at": "2026-12-18T11:18:40.301485+00:00",
   "version": 2
 }
