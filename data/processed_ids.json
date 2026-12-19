@@ -3420,11 +3420,6 @@
       "title": "how to disable or avoid intrusive ai",
       "url": "librarian.net/notoai"
     },
-    "rss:https://news.ycombinator.com/item?id=49331423": {
-      "at": "2026-08-19T12:28:12.501693+00:00",
-      "title": "ai generated github copilot autofix allowed compromise of snowflake s jira",
-      "url": "wiz.io/blog/red-agent-snowflake-copilot-cicd-bug"
-    },
     "rss:https://news.ycombinator.com/item?id=49332564": {
       "at": "2026-08-19T12:28:12.501921+00:00",
       "title": "anthropic s war on open source ai",
@@ -5499,6 +5494,11 @@
       "at": "2026-12-19T07:54:38.730657+00:00",
       "title": "expanding our safeguards on ai research",
       "url": "anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "rss:https://news.ycombinator.com/item?id=50970379": {
+      "at": "2026-12-19T23:01:40.756758+00:00",
+      "title": "cancel claude and keep ai research open",
+      "url": "dumpclaude.com/"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -7684,6 +7684,11 @@
       "at": "2026-12-18T23:42:57.932364+00:00",
       "title": "search open data portals and import data into datasette datasette advent day 18",
       "url": "simonwillison.net/2026/Dec/18/search-open-data-portals"
+    },
+    "rss:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+      "at": "2026-12-19T23:01:40.756666+00:00",
+      "title": "quoting maciej cegłowski",
+      "url": "simonwillison.net/2026/Dec/19/maciej-ceglowski"
     },
     "rss:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
       "at": "2026-12-03T00:29:55.425357+00:00",
@@ -14390,6 +14395,16 @@
       "title": "anthropic wants to pace ai development wall street is betting on acceleration",
       "url": "techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
     },
+    "rss:https://techcrunch.com/?p=3201736": {
+      "at": "2026-12-19T23:01:40.756739+00:00",
+      "title": "is anthropic restricting ai research for safety or to kneecap its competitors",
+      "url": "techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    },
+    "rss:https://techcrunch.com/?p=3201744": {
+      "at": "2026-12-19T23:01:40.756716+00:00",
+      "title": "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated",
+      "url": "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15085,21 +15100,10 @@
       "title": "linux improves vram management in 7 3 kernel",
       "url": "reddit.com/r/LocalLLaMA/comments/1vro3vf/linux_improves_vram_management_in_73_kernel"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vrw4sz": {
-      "at": "2026-08-19T12:28:12.501749+00:00",
-      "title": "i pushed qwen3 8 27b to 124 tps on a single request on a rtx 3090",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vrw4sz/i_pushed_qwen3827b_to_124_tps_on_a_single_request"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs2tz1": {
       "at": "2026-08-19T14:23:12.191465+00:00",
       "title": "dflash 2 keep drafting parallel",
       "url": "reddit.com/r/LocalLLaMA/comments/1vs2tz1/dflash_2_keep_drafting_parallel"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsccit": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsf9eg": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsinej": {
       "at": "2026-08-19T20:13:45.261374+00:00",
@@ -24997,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-19T07:54:38.733375+00:00",
+  "updated_at": "2026-12-19T23:01:40.759068+00:00",
   "version": 2
 }
