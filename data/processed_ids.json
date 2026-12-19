@@ -5485,15 +5485,30 @@
       "title": "ask hn what is the point of licence in the ai age",
       "url": "news.ycombinator.com/item?id=50954030"
     },
+    "rss:https://news.ycombinator.com/item?id=50955160": {
+      "at": "2026-12-19T07:54:38.730671+00:00",
+      "title": "major us retailers pull ai chatbot toys after troubling consumer tests",
+      "url": "apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+    },
     "rss:https://news.ycombinator.com/item?id=50956920": {
       "at": "2026-12-18T23:42:57.932466+00:00",
       "title": "i resigned from google today i ran the ai interpretability team for 3 years",
       "url": "twitter.com/NeelNanda5/status/2134011578966216936"
     },
+    "rss:https://news.ycombinator.com/item?id=50960304": {
+      "at": "2026-12-19T07:54:38.730657+00:00",
+      "title": "expanding our safeguards on ai research",
+      "url": "anthropic.com/news/expanding-safeguards-ai-research"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
       "url": "openai.com/ads/customers/flipsnack"
+    },
+    "rss:https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "at": "2026-12-19T07:54:38.730700+00:00",
+      "title": "how a small wealth firm puts chatgpt codex and dots to work",
+      "url": "openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     "rss:https://openai.com/business/customer-stories/amplitude": {
       "at": "2026-11-13T01:06:54.458516+00:00",
@@ -5609,6 +5624,11 @@
       "at": "2026-12-04T14:03:30.134754+00:00",
       "title": "pillsbury is rethinking access to its collective legal knowledge",
       "url": "openai.com/business/customer-stories/pillsbury"
+    },
+    "rss:https://openai.com/business/customer-stories/qodo": {
+      "at": "2026-12-19T07:54:38.730639+00:00",
+      "title": "qodo reviews code 1 5x as fast with 50 fewer tokens",
+      "url": "openai.com/business/customer-stories/qodo"
     },
     "rss:https://openai.com/business/customer-stories/revolut": {
       "at": "2026-11-17T14:27:01.811130+00:00",
@@ -14355,6 +14375,11 @@
       "title": "openai adds live video chat to chatgpt",
       "url": "techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
     },
+    "rss:https://techcrunch.com/?p=3201166": {
+      "at": "2026-12-19T07:54:38.730682+00:00",
+      "title": "a16z star martin casado on why we shouldn t fear an ai security apocalypse",
+      "url": "techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+    },
     "rss:https://techcrunch.com/?p=3201173": {
       "at": "2026-12-18T23:42:57.932450+00:00",
       "title": "eff calls on google to let everyone turn off ai in search launches an ai removing extension",
@@ -15065,28 +15090,10 @@
       "title": "i pushed qwen3 8 27b to 124 tps on a single request on a rtx 3090",
       "url": "reddit.com/r/LocalLLaMA/comments/1vrw4sz/i_pushed_qwen3827b_to_124_tps_on_a_single_request"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vry2ns": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vryd3q": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs0wsl": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs2tsn": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs2tz1": {
       "at": "2026-08-19T14:23:12.191465+00:00",
       "title": "dflash 2 keep drafting parallel",
       "url": "reddit.com/r/LocalLLaMA/comments/1vs2tz1/dflash_2_keep_drafting_parallel"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs3joh": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs9zym": {
-      "at": "2026-08-19T12:14:50.156795+00:00"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsccit": {
       "at": "2026-08-19T12:14:50.156795+00:00"
@@ -24689,6 +24696,11 @@
       "title": "ainews gemini 4 carbon tops leaderboards launches for cyber defenders",
       "url": "latent.space/p/ainews-gemini-4-carbon"
     },
+    "rss:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9": {
+      "at": "2026-12-19T07:54:38.730590+00:00",
+      "title": "ainews live duplex ai from openai google and thinking machines under minimum wage plus atlassian ceo pod",
+      "url": "latent.space/p/ainews-gpt-live-1-2"
+    },
     "rss:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76": {
       "at": "2026-12-18T11:18:40.301351+00:00",
       "title": "ainews claude conjectures up to 100m to test hypotheses from 2 3 million ai generated leads",
@@ -24985,6 +24997,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-18T23:42:57.935130+00:00",
+  "updated_at": "2026-12-19T07:54:38.733375+00:00",
   "version": 2
 }
