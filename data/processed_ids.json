@@ -6645,11 +6645,6 @@
       "title": "our new blog for science",
       "url": "openai.com/index/our-new-blog-for-science"
     },
-    "rss:https://openai.com/index/pacing-model-development-cyber-capabilities": {
-      "at": "2026-08-19T12:28:12.501769+00:00",
-      "title": "pacing model development in an era of cyber critical capabilities",
-      "url": "openai.com/index/pacing-model-development-cyber-capabilities"
-    },
     "rss:https://openai.com/index/parallel-cuts-time-and-cost-with-astra": {
       "at": "2026-09-22T22:59:04.939983+00:00",
       "title": "parallel cut research time and cost in half with gpt 6 astra",
@@ -7684,6 +7679,11 @@
       "at": "2026-12-18T23:42:57.932364+00:00",
       "title": "search open data portals and import data into datasette datasette advent day 18",
       "url": "simonwillison.net/2026/Dec/18/search-open-data-portals"
+    },
+    "rss:https://simonwillison.net/2026/Dec/19/datasette-io/": {
+      "at": "2026-12-20T01:56:07.908489+00:00",
+      "title": "how datasette io and the datasette advent calendar are built on top of datasette advent day 19",
+      "url": "simonwillison.net/2026/Dec/19/datasette-io"
     },
     "rss:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
       "at": "2026-12-19T23:01:40.756666+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-19T23:01:40.759068+00:00",
+  "updated_at": "2026-12-20T01:56:07.910710+00:00",
   "version": 2
 }
