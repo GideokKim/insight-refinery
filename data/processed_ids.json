@@ -3030,11 +3030,6 @@
       "title": "mps in pytorch 2 15",
       "url": "huggingface.co/blog/mps-pytorch-2-15"
     },
-    "rss:https://huggingface.co/blog/multi-vector-encoder": {
-      "at": "2026-08-19T12:28:12.501794+00:00",
-      "title": "multi vector late interaction embedding models with sentence transformers",
-      "url": "huggingface.co/blog/multi-vector-encoder"
-    },
     "rss:https://huggingface.co/blog/muse-glimmer": {
       "at": "2026-08-19T17:19:19.683229+00:00",
       "title": "meta is back with muse glimmer local agentic multimodal and open source",
@@ -5500,6 +5495,11 @@
       "title": "cancel claude and keep ai research open",
       "url": "dumpclaude.com/"
     },
+    "rss:https://news.ycombinator.com/item?id=50977135": {
+      "at": "2026-12-20T20:34:52.024127+00:00",
+      "title": "ask hn future of ai",
+      "url": "news.ycombinator.com/item?id=50977135"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5759,11 +5759,6 @@
       "at": "2026-09-06T18:42:56.948103+00:00",
       "title": "an alien mind",
       "url": "openai.com/index/an-alien-mind"
-    },
-    "rss:https://openai.com/index/asana": {
-      "at": "2026-08-19T12:28:12.501782+00:00",
-      "title": "asana cleared 5 years of engineering work in 2 weeks with codex",
-      "url": "openai.com/index/asana"
     },
     "rss:https://openai.com/index/asana-browser-agent": {
       "at": "2026-10-10T00:02:59.439116+00:00",
@@ -9129,11 +9124,6 @@
       "at": "2026-08-19T12:28:12.501888+00:00",
       "title": "ai automation startup relay shuts down staff joins google s chrome team",
       "url": "techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team"
-    },
-    "rss:https://techcrunch.com/?p=3153733": {
-      "at": "2026-08-19T12:28:12.501808+00:00",
-      "title": "anthropic s annualized revenue surges to 65b",
-      "url": "techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b"
     },
     "rss:https://techcrunch.com/?p=3153940": {
       "at": "2026-08-19T14:23:12.191414+00:00",
@@ -14390,6 +14380,11 @@
       "title": "eff calls on google to let everyone turn off ai in search launches an ai removing extension",
       "url": "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
     },
+    "rss:https://techcrunch.com/?p=3201327": {
+      "at": "2026-12-20T20:34:52.024106+00:00",
+      "title": "a16z s martin casado has been so successful in ai he s building his own westworld",
+      "url": "techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld"
+    },
     "rss:https://techcrunch.com/?p=3201329": {
       "at": "2026-12-18T23:42:57.932377+00:00",
       "title": "anthropic wants to pace ai development wall street is betting on acceleration",
@@ -14404,6 +14399,11 @@
       "at": "2026-12-19T23:01:40.756716+00:00",
       "title": "faa whistleblower says ai rollout is leaving air traffic controllers confused and frustrated",
       "url": "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+    },
+    "rss:https://techcrunch.com/?p=3201781": {
+      "at": "2026-12-20T20:34:52.024059+00:00",
+      "title": "timothée chalamet closes snl with a plea for ai guardrails",
+      "url": "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-20T01:56:07.910710+00:00",
+  "updated_at": "2026-12-20T20:34:52.025570+00:00",
   "version": 2
 }
