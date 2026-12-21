@@ -3425,11 +3425,6 @@
       "title": "ai dr ai didn t read",
       "url": "rickmanelius.com/p/aidr-ai-didnt-read"
     },
-    "rss:https://news.ycombinator.com/item?id=49337392": {
-      "at": "2026-08-19T12:28:12.501898+00:00",
-      "title": "israel creates fake think tank in likely attempt to dupe ai chatbots",
-      "url": "responsiblestatecraft.org/israel-influence-chatgpt"
-    },
     "rss:https://news.ycombinator.com/item?id=49362728": {
       "at": "2026-08-19T23:12:49.502413+00:00",
       "title": "mathematics in the age of ai",
@@ -5490,6 +5485,26 @@
       "title": "ask hn future of ai",
       "url": "news.ycombinator.com/item?id=50977135"
     },
+    "rss:https://news.ycombinator.com/item?id=50983657": {
+      "at": "2026-12-21T08:53:44.508127+00:00",
+      "title": "anthropic s endgame ai guardrails enforced by law verified by cryptography",
+      "url": "danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    "rss:https://news.ycombinator.com/item?id=50984048": {
+      "at": "2026-12-21T08:53:44.508099+00:00",
+      "title": "anthropic to block claude from being used to pretrain new ai models",
+      "url": "cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=50984133": {
+      "at": "2026-12-21T08:53:44.508068+00:00",
+      "title": "openai halts ai experiment after agents begin pursuing own goals",
+      "url": "reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21"
+    },
+    "rss:https://news.ycombinator.com/item?id=50984235": {
+      "at": "2026-12-21T08:53:44.508112+00:00",
+      "title": "ey study finds ai value is lost where work hasn t been redesigned",
+      "url": "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5869,11 +5884,6 @@
       "at": "2026-10-26T21:39:27.933857+00:00",
       "title": "chatgpt s expanding world of work",
       "url": "openai.com/index/chatgpt-expanding-world-of-work"
-    },
-    "rss:https://openai.com/index/chatgpt-for-teens": {
-      "at": "2026-08-19T12:28:12.501880+00:00",
-      "title": "introducing chatgpt for teens built for learning backed by protections",
-      "url": "openai.com/index/chatgpt-for-teens"
     },
     "rss:https://openai.com/index/chatgpt-plus-for-veterans": {
       "at": "2026-11-11T09:26:37.824605+00:00",
@@ -9104,11 +9114,6 @@
       "at": "2026-08-19T12:28:12.501913+00:00",
       "title": "amazon which started off selling books is destroying rare texts to train ai",
       "url": "techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models"
-    },
-    "rss:https://techcrunch.com/?p=3153653": {
-      "at": "2026-08-19T12:28:12.501888+00:00",
-      "title": "ai automation startup relay shuts down staff joins google s chrome team",
-      "url": "techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team"
     },
     "rss:https://techcrunch.com/?p=3153940": {
       "at": "2026-08-19T14:23:12.191414+00:00",
@@ -15094,11 +15099,6 @@
       "at": "2026-08-31T21:43:04.495318+00:00",
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vro3vf": {
-      "at": "2026-08-19T12:28:12.501868+00:00",
-      "title": "linux improves vram management in 7 3 kernel",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vro3vf/linux_improves_vram_management_in_73_kernel"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs2tz1": {
       "at": "2026-08-19T14:23:12.191465+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-21T02:03:42.394146+00:00",
+  "updated_at": "2026-12-21T08:53:44.510057+00:00",
   "version": 2
 }
