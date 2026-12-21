@@ -2495,11 +2495,6 @@
       "title": "gpu management why idle gpus are the new grounded aircraft",
       "url": "huggingface.co/blog/Dharma-AI/gpu-management"
     },
-    "rss:https://huggingface.co/blog/Dharma-AI/gpu-management-pt2": {
-      "at": "2026-08-19T12:28:12.501822+00:00",
-      "title": "same cluster 33 points more utilization what changed was the order",
-      "url": "huggingface.co/blog/Dharma-AI/gpu-management-pt2"
-    },
     "rss:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
       "at": "2026-12-10T08:51:45.125988+00:00",
       "title": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx nvidia gb10",
@@ -3419,11 +3414,6 @@
       "at": "2026-08-19T12:28:12.501921+00:00",
       "title": "anthropic s war on open source ai",
       "url": "twitter.com/TheAhmadOsman/status/2065307070044234186"
-    },
-    "rss:https://news.ycombinator.com/item?id=49332751": {
-      "at": "2026-08-19T12:28:12.501848+00:00",
-      "title": "launch hn speko yc s26 openrouter for voice ai",
-      "url": "speko.ai/"
     },
     "rss:https://news.ycombinator.com/item?id=49336050": {
       "at": "2026-08-19T12:28:12.501906+00:00",
@@ -7695,6 +7685,11 @@
       "title": "datasette 1 0a47",
       "url": "simonwillison.net/2026/Dec/2/datasette"
     },
+    "rss:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": {
+      "at": "2026-12-21T02:03:42.392133+00:00",
+      "title": "the web component datasette advent day 20",
+      "url": "simonwillison.net/2026/Dec/20/datasette-lite-web-component"
+    },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
       "title": "creating tables and data entry in datasette datasette advent day 3",
@@ -9105,20 +9100,10 @@
       "title": "wispr raises 280m at 2b valuation as it looks beyond dictation",
       "url": "techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation"
     },
-    "rss:https://techcrunch.com/?p=3153419": {
-      "at": "2026-08-19T12:28:12.501859+00:00",
-      "title": "nvidia investing 1 5b in softbank data center developer behind openai project",
-      "url": "techcrunch.com/2026/08/17/nvidia-investing-1-5b-in-softbank-data-center-developer-behind-openai-project"
-    },
     "rss:https://techcrunch.com/?p=3153430": {
       "at": "2026-08-19T12:28:12.501913+00:00",
       "title": "amazon which started off selling books is destroying rare texts to train ai",
       "url": "techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models"
-    },
-    "rss:https://techcrunch.com/?p=3153443": {
-      "at": "2026-08-19T12:28:12.501837+00:00",
-      "title": "groq raises 350m to fuel its pivot from ai chips to neocloud",
-      "url": "techcrunch.com/2026/08/17/groq-raises-350m-to-fuel-its-pivot-from-ai-chips-to-neocloud"
     },
     "rss:https://techcrunch.com/?p=3153653": {
       "at": "2026-08-19T12:28:12.501888+00:00",
@@ -14390,6 +14375,11 @@
       "title": "anthropic wants to pace ai development wall street is betting on acceleration",
       "url": "techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
     },
+    "rss:https://techcrunch.com/?p=3201732": {
+      "at": "2026-12-21T02:03:42.392149+00:00",
+      "title": "in india astrology apps have overtaken dating apps with a boost from ai",
+      "url": "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
+    },
     "rss:https://techcrunch.com/?p=3201736": {
       "at": "2026-12-19T23:01:40.756739+00:00",
       "title": "is anthropic restricting ai research for safety or to kneecap its competitors",
@@ -14404,6 +14394,16 @@
       "at": "2026-12-20T20:34:52.024059+00:00",
       "title": "timothée chalamet closes snl with a plea for ai guardrails",
       "url": "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
+    },
+    "rss:https://techcrunch.com/?p=3201807": {
+      "at": "2026-12-21T02:03:42.392089+00:00",
+      "title": "us senate passes new chip export controls",
+      "url": "techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+    },
+    "rss:https://techcrunch.com/?p=3201818": {
+      "at": "2026-12-21T02:03:42.392162+00:00",
+      "title": "dune director says there s no ai in the film",
+      "url": "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-20T20:34:52.025570+00:00",
+  "updated_at": "2026-12-21T02:03:42.394146+00:00",
   "version": 2
 }
