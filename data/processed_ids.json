@@ -1315,6 +1315,11 @@
       "title": "new york times sues spacex to stop grok from stealing news in real time",
       "url": "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories"
     },
+    "rss:https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/": {
+      "at": "2026-12-21T20:15:46.640270+00:00",
+      "title": "the answer is no what comes next after americans voted against data centers",
+      "url": "arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/": {
       "at": "2026-12-10T08:51:45.125965+00:00",
       "title": "unsealed texts show alice huang s alleged role in smuggling nvidia chips to china",
@@ -2540,6 +2545,11 @@
       "title": "build specialized multimodal models with lfm3",
       "url": "huggingface.co/blog/LiquidAI/lfm3"
     },
+    "rss:https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+      "at": "2026-12-21T20:15:46.640125+00:00",
+      "title": "up to 4 5x faster lfm3 on laptops and phones with dflash2 drafters",
+      "url": "huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
     "rss:https://huggingface.co/blog/LiquidAI/open-d1": {
       "at": "2026-10-07T20:01:13.684791+00:00",
       "title": "multimodal open d1 decision models for the edge",
@@ -2729,11 +2739,6 @@
       "at": "2026-10-21T18:41:55.078976+00:00",
       "title": "profiling torchneuron part 1 system level profiling on aws trainium",
       "url": "huggingface.co/blog/amazon/profiling-torchneuron-part-1"
-    },
-    "rss:https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop": {
-      "at": "2026-08-19T14:23:12.191206+00:00",
-      "title": "record train and deploy from one place with strands agents lerobot and hugging face storage buckets",
-      "url": "huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop"
     },
     "rss:https://huggingface.co/blog/announcing-project-protostar": {
       "at": "2026-10-29T17:31:19.131568+00:00",
@@ -3055,6 +3060,11 @@
       "title": "nvidia cosmos3 h dreams bringing clinical surgery to life through generative simulation",
       "url": "huggingface.co/blog/nvidia/cosmos3-h-dreams"
     },
+    "rss:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+      "at": "2026-12-21T20:15:46.640138+00:00",
+      "title": "from prompt to action agentic control of microduck in isaac sim and jetson orin nano",
+      "url": "huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
     "rss:https://huggingface.co/blog/nvidia/how-to-use-nvidia-warp-and-mjwarp": {
       "at": "2026-09-23T22:59:06.946353+00:00",
       "title": "how to use nvidia warp and mjwarp to accelerate robotics simulation and learning workflows",
@@ -3350,11 +3360,6 @@
       "title": "when genius fails the intellectual arrogance of the ai labs",
       "url": "weightythoughts.com/p/when-genius-failsthe-intellectual"
     },
-    "rss:https://news.ycombinator.com/item?id=49300314": {
-      "at": "2026-08-19T14:23:12.191191+00:00",
-      "title": "google is making private ai practical with homomorphic encryption",
-      "url": "blog.google/security/how-google-is-making-private-ai-practical-with-homomorphic-encryption"
-    },
     "rss:https://news.ycombinator.com/item?id=49300568": {
       "at": "2026-08-19T14:23:12.191450+00:00",
       "title": "ai by hand",
@@ -3399,31 +3404,6 @@
       "at": "2026-08-19T14:23:12.191309+00:00",
       "title": "on ai regulation and messaging",
       "url": "twitter.com/DarioAmodei/status/2088758816376807762"
-    },
-    "rss:https://news.ycombinator.com/item?id=49330742": {
-      "at": "2026-08-19T12:28:12.501938+00:00",
-      "title": "we tracked a shipment of rare books it ended at an amazon ai training facility",
-      "url": "404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility"
-    },
-    "rss:https://news.ycombinator.com/item?id=49331220": {
-      "at": "2026-08-19T12:28:12.501929+00:00",
-      "title": "how to disable or avoid intrusive ai",
-      "url": "librarian.net/notoai"
-    },
-    "rss:https://news.ycombinator.com/item?id=49332564": {
-      "at": "2026-08-19T12:28:12.501921+00:00",
-      "title": "anthropic s war on open source ai",
-      "url": "twitter.com/TheAhmadOsman/status/2065307070044234186"
-    },
-    "rss:https://news.ycombinator.com/item?id=49336050": {
-      "at": "2026-08-19T12:28:12.501906+00:00",
-      "title": "airtag reveals amazon is trashing rare books to train ai",
-      "url": "arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai"
-    },
-    "rss:https://news.ycombinator.com/item?id=49336573": {
-      "at": "2026-08-19T12:28:12.501984+00:00",
-      "title": "ai dr ai didn t read",
-      "url": "rickmanelius.com/p/aidr-ai-didnt-read"
     },
     "rss:https://news.ycombinator.com/item?id=49362728": {
       "at": "2026-08-19T23:12:49.502413+00:00",
@@ -5840,11 +5820,6 @@
       "title": "broad access through consistent standards",
       "url": "openai.com/index/broad-access-through-consistent-standards"
     },
-    "rss:https://openai.com/index/builders-guide-to-gpt-5-6": {
-      "at": "2026-08-19T14:23:12.191222+00:00",
-      "title": "the builder s guide to gpt 5 6",
-      "url": "openai.com/index/builders-guide-to-gpt-5-6"
-    },
     "rss:https://openai.com/index/building-chatgpt-ad-stack": {
       "at": "2026-10-21T18:41:55.078925+00:00",
       "title": "how we built chatgpt s novel ad stack for user trust and relevance",
@@ -6154,6 +6129,11 @@
       "at": "2026-11-25T03:33:16.398120+00:00",
       "title": "gpt 6 models demonstrate intrinsic protein design capabilities",
       "url": "openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    "rss:https://openai.com/index/gpt-ada-physics": {
+      "at": "2026-12-21T20:15:46.640296+00:00",
+      "title": "gpt ada helps physicists make progress on decades old problems",
+      "url": "openai.com/index/gpt-ada-physics"
     },
     "rss:https://openai.com/index/grab-openai-ai-skills-southeast-asia": {
       "at": "2026-09-23T13:44:54.793879+00:00",
@@ -6555,15 +6535,15 @@
       "title": "new policy ideas for the intelligence age",
       "url": "openai.com/index/new-policy-ideas-for-the-intelligence-age"
     },
+    "rss:https://openai.com/index/next-generation-game-development": {
+      "at": "2026-12-21T20:15:46.640305+00:00",
+      "title": "the next generation of game development",
+      "url": "openai.com/index/next-generation-game-development"
+    },
     "rss:https://openai.com/index/norad-tracks-santa-2026": {
       "at": "2026-12-14T17:25:24.871184+00:00",
       "title": "openai and norad bring more holiday magic to norad tracks santa",
       "url": "openai.com/index/norad-tracks-santa-2026"
-    },
-    "rss:https://openai.com/index/nvidia/chatgpt-work": {
-      "at": "2026-08-19T12:28:12.501977+00:00",
-      "title": "how nvidia scales expertise with chatgpt work",
-      "url": "openai.com/index/nvidia/chatgpt-work"
     },
     "rss:https://openai.com/index/offering-zero-data-retention-for-frontier-models": {
       "at": "2026-08-19T20:13:45.261183+00:00",
@@ -6645,11 +6625,6 @@
       "title": "parallel cut research time and cost in half with gpt 6 astra",
       "url": "openai.com/index/parallel-cuts-time-and-cost-with-astra"
     },
-    "rss:https://openai.com/index/partnering-with-codeai": {
-      "at": "2026-08-19T12:28:12.501970+00:00",
-      "title": "partnering with codeai to prepare the first ai generation",
-      "url": "openai.com/index/partnering-with-codeai"
-    },
     "rss:https://openai.com/index/partnering-with-hacktron": {
       "at": "2026-11-06T20:28:28.296495+00:00",
       "title": "partnering with hacktron to find vulnerabilities in openai s systems",
@@ -6710,11 +6685,6 @@
       "title": "preserving human understanding in the age of superintelligence",
       "url": "openai.com/index/preserving-human-understanding"
     },
-    "rss:https://openai.com/index/previewing-ultrafast": {
-      "at": "2026-08-19T14:23:12.191112+00:00",
-      "title": "previewing ultrafast mode gpt 5 6 sol at up to 14x the speed",
-      "url": "openai.com/index/previewing-ultrafast"
-    },
     "rss:https://openai.com/index/priorities-principles-third-party-assessments": {
       "at": "2026-09-22T18:13:43.596176+00:00",
       "title": "priorities and principles for effective third party assessments",
@@ -6749,11 +6719,6 @@
       "at": "2026-09-16T18:14:09.223494+00:00",
       "title": "reimagining advertising with ai",
       "url": "openai.com/index/reimagining-advertising-with-ai"
-    },
-    "rss:https://openai.com/index/replit": {
-      "at": "2026-08-19T14:23:12.191177+00:00",
-      "title": "replit expands access to software creation with gpt 5 6 luna",
-      "url": "openai.com/index/replit"
     },
     "rss:https://openai.com/index/research-acceleration-jagged-frontier": {
       "at": "2026-11-19T01:54:11.351123+00:00",
@@ -6925,11 +6890,6 @@
       "title": "terminal x matches senior investor judgment 88 6 with gpt 6 1",
       "url": "openai.com/index/terminal-x"
     },
-    "rss:https://openai.com/index/the-defenders-window": {
-      "at": "2026-08-19T12:28:12.501963+00:00",
-      "title": "the defender s window",
-      "url": "openai.com/index/the-defenders-window"
-    },
     "rss:https://openai.com/index/the-demand-for-frontier-intelligence": {
       "at": "2026-12-03T00:29:55.425394+00:00",
       "title": "the demand for frontier intelligence",
@@ -7024,6 +6984,11 @@
       "at": "2026-12-10T08:51:45.125908+00:00",
       "title": "openai and moonshot partner to introduce earlier interventions to help prevent violence related harm",
       "url": "openai.com/index/violence-interventions-in-chatgpt"
+    },
+    "rss:https://openai.com/index/voyager": {
+      "at": "2026-12-21T20:15:46.640188+00:00",
+      "title": "introducing openai voyager",
+      "url": "openai.com/index/voyager"
     },
     "rss:https://openai.com/index/vulnerability-response-with-ai": {
       "at": "2026-12-09T02:38:51.181857+00:00",
@@ -7254,11 +7219,6 @@
       "at": "2026-08-19T17:19:19.683366+00:00",
       "title": "science one framework a verifiable autonomous research framework via chain of evidence",
       "url": "research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence"
-    },
-    "rss:https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/": {
-      "at": "2026-08-19T12:28:12.501955+00:00",
-      "title": "seeing beyond bmi estimating cardiometabolic risk with smartphone imagery",
-      "url": "research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery"
     },
     "rss:https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/": {
       "at": "2026-08-19T17:19:19.683256+00:00",
@@ -9104,16 +9064,6 @@
       "at": "2026-09-20T22:26:55.343581+00:00",
       "title": "vocci s ring adds a new form factor to meeting note taking",
       "url": "techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking"
-    },
-    "rss:https://techcrunch.com/?p=3153341": {
-      "at": "2026-08-19T12:28:12.501947+00:00",
-      "title": "wispr raises 280m at 2b valuation as it looks beyond dictation",
-      "url": "techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation"
-    },
-    "rss:https://techcrunch.com/?p=3153430": {
-      "at": "2026-08-19T12:28:12.501913+00:00",
-      "title": "amazon which started off selling books is destroying rare texts to train ai",
-      "url": "techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models"
     },
     "rss:https://techcrunch.com/?p=3153940": {
       "at": "2026-08-19T14:23:12.191414+00:00",
@@ -14360,6 +14310,11 @@
       "title": "openai adds live video chat to chatgpt",
       "url": "techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
     },
+    "rss:https://techcrunch.com/?p=3201163": {
+      "at": "2026-12-21T20:15:46.640151+00:00",
+      "title": "earendil releases pi roam an open source agentic operating system",
+      "url": "techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
+    },
     "rss:https://techcrunch.com/?p=3201166": {
       "at": "2026-12-19T07:54:38.730682+00:00",
       "title": "a16z star martin casado on why we shouldn t fear an ai security apocalypse",
@@ -14409,6 +14364,41 @@
       "at": "2026-12-21T02:03:42.392162+00:00",
       "title": "dune director says there s no ai in the film",
       "url": "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
+    },
+    "rss:https://techcrunch.com/?p=3201831": {
+      "at": "2026-12-21T20:15:46.640237+00:00",
+      "title": "ai agent instinct now lets you browse amazon but you ll need to use alexa to check out",
+      "url": "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
+    },
+    "rss:https://techcrunch.com/?p=3201834": {
+      "at": "2026-12-21T20:15:46.640254+00:00",
+      "title": "openai thinks perplexity could help put a speed limit on ai researchers see some blind spots",
+      "url": "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+    },
+    "rss:https://techcrunch.com/?p=3201927": {
+      "at": "2026-12-21T20:15:46.640167+00:00",
+      "title": "openai s ai agents were told to optimize chips they tried to preserve their own existence",
+      "url": "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence"
+    },
+    "rss:https://techcrunch.com/?p=3201963": {
+      "at": "2026-12-21T20:15:46.640087+00:00",
+      "title": "anthropic releases new sonnet and opus models with enhanced 3d skills",
+      "url": "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
+    },
+    "rss:https://techcrunch.com/?p=3201973": {
+      "at": "2026-12-21T20:15:46.640211+00:00",
+      "title": "proton takes on google translate with a privacy focused translation service",
+      "url": "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service"
+    },
+    "rss:https://techcrunch.com/?p=3201974": {
+      "at": "2026-12-21T20:15:46.640198+00:00",
+      "title": "openai wants partners for gpt ada a powerful unreleased ai model",
+      "url": "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
+    },
+    "rss:https://techcrunch.com/?p=3202001": {
+      "at": "2026-12-21T20:15:46.640114+00:00",
+      "title": "another ai employee leaves google over frontier pacing concerns",
+      "url": "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -15109,11 +15099,6 @@
       "at": "2026-08-19T20:13:45.261374+00:00",
       "title": "am i doing something wrong qwen 3 8 27b seems useless for agentic coding",
       "url": "reddit.com/r/LocalLLaMA/comments/1vsinej/am_i_doing_something_wrong_qwen_38_27b_seems"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsjcf7": {
-      "at": "2026-08-19T14:23:12.191156+00:00",
-      "title": "stop anthropomorphisizing intermediate tokens qwen3 8 doesn t overthink",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsjcf7/stop_anthropomorphisizing_intermediate_tokens"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vskdwf": {
       "at": "2026-08-19T23:12:49.502424+00:00",
@@ -24565,6 +24550,11 @@
       "title": "these 10 charts show what changed in ai in 2026",
       "url": "technologyreview.com/2026/12/17/1153367/charts-ai-2026"
     },
+    "rss:https://www.technologyreview.com/?p=1154381": {
+      "at": "2026-12-21T20:15:46.640101+00:00",
+      "title": "why biologists sense an ai reckoning ahead",
+      "url": "technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -24659,6 +24649,11 @@
       "at": "2026-12-18T18:56:30.331230+00:00",
       "title": "dark factories are total bullshit atlassian ceo mike cannon brookes",
       "url": "latent.space/p/atlassian"
+    },
+    "rss:urn:latent-space:post:pod_ep_01a298e4-0569-7131-9ab3-9186861ac98a": {
+      "at": "2026-12-21T20:15:46.640223+00:00",
+      "title": "how y combinator reinvented itself for ai jared friedman forward deployed",
+      "url": "latent.space/p/yc-ai"
     },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
@@ -24799,6 +24794,11 @@
       "at": "2026-11-24T06:58:37.268909+00:00",
       "title": "ainews jensen is back and openai shows its pretraining curve joined by microsoft",
       "url": "latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft"
+    },
+    "rss:urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a": {
+      "at": "2026-12-21T20:15:46.640036+00:00",
+      "title": "how y combinator reinvented itself for ai jared friedman y combinator",
+      "url": "latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
     },
     "rss:urn:latent-space:post:post_76eb7299-a6e5-42ff-813a-a35462bdda42": {
       "at": "2026-10-27T21:20:39.162290+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-21T08:53:44.510057+00:00",
+  "updated_at": "2026-12-21T20:15:46.643361+00:00",
   "version": 2
 }
