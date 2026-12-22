@@ -5455,6 +5455,11 @@
       "title": "ey study finds ai value is lost where work hasn t been redesigned",
       "url": "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
     },
+    "rss:https://news.ycombinator.com/item?id=51004044": {
+      "at": "2026-12-22T12:42:13.389914+00:00",
+      "title": "ask hn any way we could have an additional non ai frontpage",
+      "url": "news.ycombinator.com/item?id=51004044"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6534,11 +6539,6 @@
       "at": "2026-09-23T13:44:54.793894+00:00",
       "title": "openai extends cyber access to ukraine for civilian defense",
       "url": "openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense"
-    },
-    "rss:https://openai.com/index/openai-joins-ports-pike-project": {
-      "at": "2026-08-19T14:23:12.191427+00:00",
-      "title": "openai joins ports pike project",
-      "url": "openai.com/index/openai-joins-ports-pike-project"
     },
     "rss:https://openai.com/index/openai-models-google-cloud": {
       "at": "2026-10-21T13:53:20.859395+00:00",
@@ -9049,11 +9049,6 @@
       "at": "2026-09-20T22:26:55.343581+00:00",
       "title": "vocci s ring adds a new form factor to meeting note taking",
       "url": "techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking"
-    },
-    "rss:https://techcrunch.com/?p=3153940": {
-      "at": "2026-08-19T14:23:12.191414+00:00",
-      "title": "ai isn t close to curing cancer this startup says it knows what it will take",
-      "url": "techcrunch.com/2026/08/19/ai-isnt-close-to-curing-cancer-this-startup-says-it-knows-what-it-will-take"
     },
     "rss:https://techcrunch.com/?p=3154279": {
       "at": "2026-08-19T17:19:19.683295+00:00",
@@ -24500,6 +24495,11 @@
       "title": "openai s chief scientist we must establish a stopping point",
       "url": "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
     },
+    "rss:https://www.technologyreview.com/?p=1151371": {
+      "at": "2026-12-22T12:42:13.389874+00:00",
+      "title": "ai in science 5 existential questions answered",
+      "url": "technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered"
+    },
     "rss:https://www.technologyreview.com/?p=1151431": {
       "at": "2026-12-08T03:32:36.432857+00:00",
       "title": "ai s cryptography scare exposed a communication problem that isn t going away",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-22T03:57:53.255969+00:00",
+  "updated_at": "2026-12-22T12:42:13.391474+00:00",
   "version": 2
 }
