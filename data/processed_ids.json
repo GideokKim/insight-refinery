@@ -1305,6 +1305,11 @@
       "title": "ai vultures devour remains of bankrupt companies and feast on employee data",
       "url": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
     },
+    "rss:https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
+      "at": "2026-12-22T20:26:36.767330+00:00",
+      "title": "congress just made it a lot harder for trump to keep his trade truce with china",
+      "url": "arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china"
+    },
     "rss:https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
       "at": "2026-12-16T18:59:24.098271+00:00",
       "title": "google s hard stance on ai search in schools just cost it 1 billion",
@@ -1384,6 +1389,11 @@
       "at": "2026-10-22T18:36:58.486309+00:00",
       "title": "beyond tree cover mapping the world s forest types",
       "url": "deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types"
+    },
+    "rss:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+      "at": "2026-12-22T20:26:36.767384+00:00",
+      "title": "bringing real time security oversight to ai agents",
+      "url": "deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
     },
     "rss:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
       "at": "2026-12-11T21:58:57.313161+00:00",
@@ -2580,11 +2590,6 @@
       "title": "ash drives a real robot arm from an 8 gb jetson with skills learned in simulation",
       "url": "huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
     },
-    "rss:https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation": {
-      "at": "2026-08-19T17:19:19.683222+00:00",
-      "title": "making knowledge distillation cheap enough to run at scale",
-      "url": "huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation"
-    },
     "rss:https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source": {
       "at": "2026-09-29T16:55:08.088490+00:00",
       "title": "getting the source right not just the fact source aware verification for mcp agents",
@@ -2619,11 +2624,6 @@
       "at": "2026-12-03T00:29:55.425423+00:00",
       "title": "eva bench goes multilingual what english scores don t tell you",
       "url": "huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    },
-    "rss:https://huggingface.co/blog/agent-intrusion-technical-timeline": {
-      "at": "2026-08-19T17:19:19.683244+00:00",
-      "title": "anatomy of a frontier lab agent intrusion a technical timeline of the july 2026 incident",
-      "url": "huggingface.co/blog/agent-intrusion-technical-timeline"
     },
     "rss:https://huggingface.co/blog/agentic-evals": {
       "at": "2026-11-24T06:58:37.268993+00:00",
@@ -3035,11 +3035,6 @@
       "title": "mps in pytorch 2 15",
       "url": "huggingface.co/blog/mps-pytorch-2-15"
     },
-    "rss:https://huggingface.co/blog/muse-glimmer": {
-      "at": "2026-08-19T17:19:19.683229+00:00",
-      "title": "meta is back with muse glimmer local agentic multimodal and open source",
-      "url": "huggingface.co/blog/muse-glimmer"
-    },
     "rss:https://huggingface.co/blog/nvidia/autofa": {
       "at": "2026-12-04T22:03:16.339055+00:00",
       "title": "autofa towards targeted ai improvement",
@@ -3049,11 +3044,6 @@
       "at": "2026-11-26T10:53:38.398100+00:00",
       "title": "building on nemotron 3 5 parse open data fine tuning and faster inference",
       "url": "huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-    },
-    "rss:https://huggingface.co/blog/nvidia/cosmos-h-dreams": {
-      "at": "2026-08-19T17:19:19.683237+00:00",
-      "title": "nvidia cosmos h dreams bringing real time generative simulation to surgical robotics",
-      "url": "huggingface.co/blog/nvidia/cosmos-h-dreams"
     },
     "rss:https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation": {
       "at": "2026-11-05T21:08:12.372500+00:00",
@@ -3089,11 +3079,6 @@
       "at": "2026-09-29T16:55:08.088372+00:00",
       "title": "nvidia kumo tabular sets a new accuracy efficiency frontier for tabular prediction",
       "url": "huggingface.co/blog/nvidia/kumo-tabular"
-    },
-    "rss:https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents": {
-      "at": "2026-08-19T17:19:19.683212+00:00",
-      "title": "build low latency multilingual voice agents open weights full deployment control with nvidia magpie tts",
-      "url": "huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents"
     },
     "rss:https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
       "at": "2026-11-24T19:32:16.718995+00:00",
@@ -3354,26 +3339,6 @@
       "at": "2026-12-13T05:37:42.166340+00:00",
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
-    },
-    "rss:https://news.ycombinator.com/item?id=49299282": {
-      "at": "2026-08-19T14:23:12.191457+00:00",
-      "title": "when genius fails the intellectual arrogance of the ai labs",
-      "url": "weightythoughts.com/p/when-genius-failsthe-intellectual"
-    },
-    "rss:https://news.ycombinator.com/item?id=49300568": {
-      "at": "2026-08-19T14:23:12.191450+00:00",
-      "title": "ai by hand",
-      "url": "byhand.ai/"
-    },
-    "rss:https://news.ycombinator.com/item?id=49310719": {
-      "at": "2026-08-19T14:23:12.191444+00:00",
-      "title": "cloudflare s ai psychosis",
-      "url": "opensauce.it/cloudflare-ai-psychosis"
-    },
-    "rss:https://news.ycombinator.com/item?id=49323932": {
-      "at": "2026-08-19T14:23:12.191435+00:00",
-      "title": "young people hate ai ceos so passionately that it s almost hard to believe",
-      "url": "futurism.com/artificial-intelligence/young-people-ai-ceos-executives-poll"
     },
     "rss:https://news.ycombinator.com/item?id=49362728": {
       "at": "2026-08-19T23:12:49.502413+00:00",
@@ -5455,10 +5420,20 @@
       "title": "ey study finds ai value is lost where work hasn t been redesigned",
       "url": "ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
     },
+    "rss:https://news.ycombinator.com/item?id=50998800": {
+      "at": "2026-12-22T20:26:36.767413+00:00",
+      "title": "iacr board statement on ai and the future of open cryptographic research",
+      "url": "iacr.org/policy/ai_statement.html"
+    },
     "rss:https://news.ycombinator.com/item?id=51004044": {
       "at": "2026-12-22T12:42:13.389914+00:00",
       "title": "ask hn any way we could have an additional non ai frontpage",
       "url": "news.ycombinator.com/item?id=51004044"
+    },
+    "rss:https://news.ycombinator.com/item?id=51008586": {
+      "at": "2026-12-22T20:26:36.767342+00:00",
+      "title": "mistral discovery frontier ai in the hands of scientists",
+      "url": "mistral.ai/news/mistral-discovery"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -5839,6 +5814,11 @@
       "at": "2026-10-26T21:39:27.933857+00:00",
       "title": "chatgpt s expanding world of work",
       "url": "openai.com/index/chatgpt-expanding-world-of-work"
+    },
+    "rss:https://openai.com/index/chatgpt-financial-services-updates": {
+      "at": "2026-12-22T20:26:36.767292+00:00",
+      "title": "the new chatgpt for financial services gets smarter with gpt 6 3 astra",
+      "url": "openai.com/index/chatgpt-financial-services-updates"
     },
     "rss:https://openai.com/index/chatgpt-plus-for-veterans": {
       "at": "2026-11-11T09:26:37.824605+00:00",
@@ -6550,6 +6530,11 @@
       "title": "openai and poland s nask partner to advance ai safety and security",
       "url": "openai.com/index/openai-nask-ai-safety-security-partnership"
     },
+    "rss:https://openai.com/index/openai-safety-cases-update": {
+      "at": "2026-12-22T20:26:36.767405+00:00",
+      "title": "an update on openai s approach to safety cases",
+      "url": "openai.com/index/openai-safety-cases-update"
+    },
     "rss:https://openai.com/index/openai-servicenow-partnership-expansion": {
       "at": "2026-10-29T00:00:51.638874+00:00",
       "title": "openai and servicenow expand partnership across enterprise workflows",
@@ -6564,6 +6549,11 @@
       "at": "2026-11-04T20:51:32.121567+00:00",
       "title": "openai to acquire pierre computer company inc",
       "url": "openai.com/index/openai-to-acquire-pierre"
+    },
+    "rss:https://openai.com/index/opening-an-openai-office-in-canada": {
+      "at": "2026-12-22T20:26:36.767427+00:00",
+      "title": "opening an openai office in canada",
+      "url": "openai.com/index/opening-an-openai-office-in-canada"
     },
     "rss:https://openai.com/index/oracle": {
       "at": "2026-10-08T18:01:12.187016+00:00",
@@ -6995,11 +6985,6 @@
       "title": "accelerating gemini nano models on pixel with frozen multi token prediction",
       "url": "research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction"
     },
-    "rss:https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/": {
-      "at": "2026-08-19T17:19:19.683201+00:00",
-      "title": "advancing amie towards expert level audio visual clinical consultations",
-      "url": "research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations"
-    },
     "rss:https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/": {
       "at": "2026-11-14T00:54:36.322032+00:00",
       "title": "advancing science engineering with antigravity s teamwork",
@@ -7079,6 +7064,11 @@
       "at": "2026-10-06T17:13:03.297825+00:00",
       "title": "unlocking earth ai s planetary geospatial foundation models for global public health",
       "url": "research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health"
+    },
+    "rss:https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+      "at": "2026-12-22T20:26:36.767421+00:00",
+      "title": "embedding free topic discovery in google shopping",
+      "url": "research.google/blog/embedding-free-topic-discovery-in-google-shopping"
     },
     "rss:https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/": {
       "at": "2026-10-21T18:41:55.078956+00:00",
@@ -13940,6 +13930,11 @@
       "title": "ai s jevons paradox may be losing steam",
       "url": "techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
     },
+    "rss:https://techcrunch.com/?p=3197330": {
+      "at": "2026-12-22T20:26:36.767377+00:00",
+      "title": "are we in the middle of the next crypto war",
+      "url": "techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
+    },
     "rss:https://techcrunch.com/?p=3197412": {
       "at": "2026-12-10T08:51:45.125948+00:00",
       "title": "ai drug discovery startup valkai hits 1 5b valuation after checks from sequoia index a16z",
@@ -14389,6 +14384,21 @@
       "at": "2026-12-22T03:57:53.253632+00:00",
       "title": "openai is loosening restrictions on its models for cybersecurity pros",
       "url": "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
+    },
+    "rss:https://techcrunch.com/?p=3202466": {
+      "at": "2026-12-22T20:26:36.767395+00:00",
+      "title": "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assistants are allowed",
+      "url": "techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed"
+    },
+    "rss:https://techcrunch.com/?p=3202534": {
+      "at": "2026-12-22T20:26:36.767363+00:00",
+      "title": "have your muse talk to my muse and we ll get something on the calendar",
+      "url": "techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
+    },
+    "rss:https://techcrunch.com/?p=3202558": {
+      "at": "2026-12-22T20:26:36.767352+00:00",
+      "title": "cognition brings its ai coding agent devin to iphone and ipad",
+      "url": "techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -15080,11 +15090,6 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vs2tz1": {
-      "at": "2026-08-19T14:23:12.191465+00:00",
-      "title": "dflash 2 keep drafting parallel",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vs2tz1/dflash_2_keep_drafting_parallel"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsinej": {
       "at": "2026-08-19T20:13:45.261374+00:00",
       "title": "am i doing something wrong qwen 3 8 27b seems useless for agentic coding",
@@ -15119,11 +15124,6 @@
       "at": "2026-08-19T20:13:45.261201+00:00",
       "title": "antling ve open sourced 6 base model checkpoints for ling 3 0 tiny ling 3 0 flash covering pre trained mid trained and wsm merged stages",
       "url": "reddit.com/r/LocalLLaMA/comments/1vsqfmj/antlingve_opensourced_6_base_model_checkpoints"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsr67c": {
-      "at": "2026-08-19T17:19:19.683150+00:00",
-      "title": "introducing qwen3 8 27b dynamic v3 unsloth ggufs",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsr67c/introducing_qwen3827b_dynamic_v3_unsloth_ggufs"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vss944": {
       "at": "2026-08-19T23:12:49.502403+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-22T12:42:13.391474+00:00",
+  "updated_at": "2026-12-22T20:26:36.769967+00:00",
   "version": 2
 }

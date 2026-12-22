@@ -23,6 +23,72 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "OpenAI News",
+        "source_type": "rss",
+        "external_id": "https://openai.com/index/chatgpt-financial-services-updates",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "author": null,
+        "published_at": "2026-12-22T19:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "금융 서비스를 위한 GPT-6.3 Astra 기반 ChatGPT",
+        "summary_ko": [
+          "금융 서비스를 위한 새로운 ChatGPT가 향상된 GPT-6.3 Astra를 탑재하여 더욱 스마트해졌습니다.",
+          "이번 업데이트는 강력한 금융 추론 능력과 개선된 금융 검색 기능을 제공합니다.",
+          "또한 기업 스크리닝 도구와 확장된 금융 데이터를 통해 실무 활용성이 높아졌습니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Ars Technica AI",
+        "source_type": "rss",
+        "external_id": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+        "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+        "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+        "author": "Ashley Belanger",
+        "published_at": "2026-12-22T17:20:26+00:00"
+      },
+      "insight": {
+        "title_ko": "미 의회의 대중국 AI 칩 수출 통제 법안 통과",
+        "summary_ko": [
+          "미국 의회가 트럼프 행정부와 중국 간의 무역 휴전을 위협하는 강력한 AI 칩 수출 통제 패키지 법안을 만장일치로 통과시켰습니다.",
+          "이전 합의에 따르면 워싱턴은 중국에 대한 새로운 기술 제한을 유예하고 베이징은 미국에 핵심 광물을 공급하기로 되어 있었습니다.",
+          "이번에 하원을 통과한 법안은 사상 가장 강력한 수출 통제로 평가되며 트럼프의 대중국 무역 외교에 큰 난관이 될 것입니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51008586",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "author": "notfried",
+        "published_at": "2026-12-22T15:58:09+00:00"
+      },
+      "insight": {
+        "title_ko": "Mistral Discovery 발표",
+        "summary_ko": [
+          "Mistral AI가 과학자들을 위한 프론티어 AI 모델인 Mistral Discovery를 공개했습니다.",
+          "이 모델은 과학 연구 및 분석 작업에 최적화된 성능을 제공하는 것을 목표로 합니다.",
+          "과학 분야의 복잡한 문제를 해결하기 위해 첨단 AI 기술을 연구자들의 손에 직접 쥐어줍니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
