@@ -485,6 +485,11 @@
       "title": "robo soldier startup imploding after co founder firing missed payrolls",
       "url": "arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls"
     },
+    "rss:https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/": {
+      "at": "2026-12-22T03:57:53.253708+00:00",
+      "title": "robots build solar farms as us solar power growth faces labor shortage",
+      "url": "arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage"
+    },
     "rss:https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
       "at": "2026-12-16T18:59:24.098235+00:00",
       "title": "russia used anthropic openai and meta tools to recruit foreigners for putin s war",
@@ -494,6 +499,16 @@
       "at": "2026-12-14T17:25:24.871038+00:00",
       "title": "the free gemini agent begins rolling out in gemini app today",
       "url": "arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today"
+    },
+    "rss:https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": {
+      "at": "2026-12-22T03:57:53.253678+00:00",
+      "title": "vibe coders take on strava s 80 year in sport paywall",
+      "url": "arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall"
+    },
+    "rss:https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": {
+      "at": "2026-12-22T03:57:53.253695+00:00",
+      "title": "when ai can outthink us what still makes humans special",
+      "url": "arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special"
     },
     "rss:https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/": {
       "at": "2026-08-25T14:38:26.133930+00:00",
@@ -2555,11 +2570,6 @@
       "title": "multimodal open d1 decision models for the edge",
       "url": "huggingface.co/blog/LiquidAI/open-d1"
     },
-    "rss:https://huggingface.co/blog/LiquidAI/qad": {
-      "at": "2026-08-19T14:23:12.191277+00:00",
-      "title": "lfm2 5 q4 _0 checkpoints from quantization aware distillation",
-      "url": "huggingface.co/blog/LiquidAI/qad"
-    },
     "rss:https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
       "at": "2026-12-04T22:03:16.339024+00:00",
       "title": "ash a leading physical ai model built for the edge",
@@ -2980,11 +2990,6 @@
       "title": "time series models in the streamhouse a new frontier and use cases",
       "url": "huggingface.co/blog/ibm-research/time-series-powered-streamhouse"
     },
-    "rss:https://huggingface.co/blog/icml-2026-open-reproductions": {
-      "at": "2026-08-19T14:23:12.191244+00:00",
-      "title": "what we learned by reproducing 2 200 papers from icml",
-      "url": "huggingface.co/blog/icml-2026-open-reproductions"
-    },
     "rss:https://huggingface.co/blog/inkling-2-mini-inference-hillclimb": {
       "at": "2026-11-26T01:00:10.173655+00:00",
       "title": "hill climbing inkling 2 mini inference on one rtx pro 6000",
@@ -3245,11 +3250,6 @@
       "title": "post quantum ssh on the hub",
       "url": "huggingface.co/blog/ssh-post-quantum"
     },
-    "rss:https://huggingface.co/blog/state-of-open-models-summer-2026": {
-      "at": "2026-08-19T14:23:12.191390+00:00",
-      "title": "state of open models summer 2026 observations",
-      "url": "huggingface.co/blog/state-of-open-models-summer-2026"
-    },
     "rss:https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes": {
       "at": "2026-10-15T18:20:26.786862+00:00",
       "title": "apertus 1 5 release notes",
@@ -3365,45 +3365,15 @@
       "title": "ai by hand",
       "url": "byhand.ai/"
     },
-    "rss:https://news.ycombinator.com/item?id=49309451": {
-      "at": "2026-08-19T14:23:12.191378+00:00",
-      "title": "working with ai feels more like leadership than coding",
-      "url": "allen.bargi.org/notes/working-with-ai-feels-like-leadership"
-    },
     "rss:https://news.ycombinator.com/item?id=49310719": {
       "at": "2026-08-19T14:23:12.191444+00:00",
       "title": "cloudflare s ai psychosis",
       "url": "opensauce.it/cloudflare-ai-psychosis"
     },
-    "rss:https://news.ycombinator.com/item?id=49312845": {
-      "at": "2026-08-19T14:23:12.191364+00:00",
-      "title": "ai isn t outthinking mathematicians it s out remembering them",
-      "url": "davidepiffer.com/p/ai-isnt-outthinking-mathematicians"
-    },
-    "rss:https://news.ycombinator.com/item?id=49313367": {
-      "at": "2026-08-19T14:23:12.191349+00:00",
-      "title": "ai in drug discovery what it is where we stand and the path forward",
-      "url": "science.org/content/blog-post/so-how-ai-drug-discovery-doing-really"
-    },
-    "rss:https://news.ycombinator.com/item?id=49320611": {
-      "at": "2026-08-19T14:23:12.191338+00:00",
-      "title": "the ai credit resale economy",
-      "url": "vectoral.com/blog/who-are-the-token-brokers"
-    },
-    "rss:https://news.ycombinator.com/item?id=49323136": {
-      "at": "2026-08-19T14:23:12.191320+00:00",
-      "title": "red queen hypothesis a new way forward for self improving ai",
-      "url": "cst.cam.ac.uk/news/red-queen-hypothesis-new-way-forward-self-improving-ai"
-    },
     "rss:https://news.ycombinator.com/item?id=49323932": {
       "at": "2026-08-19T14:23:12.191435+00:00",
       "title": "young people hate ai ceos so passionately that it s almost hard to believe",
       "url": "futurism.com/artificial-intelligence/young-people-ai-ceos-executives-poll"
-    },
-    "rss:https://news.ycombinator.com/item?id=49325789": {
-      "at": "2026-08-19T14:23:12.191309+00:00",
-      "title": "on ai regulation and messaging",
-      "url": "twitter.com/DarioAmodei/status/2088758816376807762"
     },
     "rss:https://news.ycombinator.com/item?id=49362728": {
       "at": "2026-08-19T23:12:49.502413+00:00",
@@ -5535,6 +5505,11 @@
       "title": "hebbia sees improvements in financial research with gpt 6 astra",
       "url": "openai.com/business/customer-stories/hebbia"
     },
+    "rss:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+      "at": "2026-12-22T03:57:53.253764+00:00",
+      "title": "hebbia gets the right answer in 40 fewer steps with gpt 6 3",
+      "url": "openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
     "rss:https://openai.com/business/customer-stories/holiday-extras-dots": {
       "at": "2026-11-17T05:06:26.239035+00:00",
       "title": "at holiday extras dots get to work before anyone asks",
@@ -5950,11 +5925,6 @@
       "title": "cult fit builds operational muscle with codex",
       "url": "openai.com/index/cultfit-builds-with-codex"
     },
-    "rss:https://openai.com/index/dali-rajic-chief-revenue-officer": {
-      "at": "2026-08-19T14:23:12.191402+00:00",
-      "title": "openai appoints dali rajic as chief revenue officer",
-      "url": "openai.com/index/dali-rajic-chief-revenue-officer"
-    },
     "rss:https://openai.com/index/dan-driscoll-joins-openai": {
       "at": "2026-11-03T12:48:49.199190+00:00",
       "title": "openai appoints dan driscoll as senior counselor for national security modernization",
@@ -6305,6 +6275,11 @@
       "title": "introducing gpt 6 2 astra and sol",
       "url": "openai.com/index/introducing-gpt-6-2-astra-sol"
     },
+    "rss:https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "at": "2026-12-22T03:57:53.253642+00:00",
+      "title": "introducing gpt 6 2 cyber and cyber critical models in daybreak",
+      "url": "openai.com/index/introducing-gpt-6-2-cyber"
+    },
     "rss:https://openai.com/index/introducing-gpt-6-3-astra": {
       "at": "2026-12-11T21:58:57.313128+00:00",
       "title": "introducing gpt 6 3 astra",
@@ -6529,11 +6504,6 @@
       "at": "2026-10-06T01:19:01.155268+00:00",
       "title": "building advertising for the way people use ai",
       "url": "openai.com/index/new-chatgpt-ads-format-and-measurement"
-    },
-    "rss:https://openai.com/index/new-policy-ideas-for-the-intelligence-age": {
-      "at": "2026-08-19T14:23:12.191291+00:00",
-      "title": "new policy ideas for the intelligence age",
-      "url": "openai.com/index/new-policy-ideas-for-the-intelligence-age"
     },
     "rss:https://openai.com/index/next-generation-game-development": {
       "at": "2026-12-21T20:15:46.640305+00:00",
@@ -7659,6 +7629,21 @@
       "at": "2026-12-21T02:03:42.392133+00:00",
       "title": "the web component datasette advent day 20",
       "url": "simonwillison.net/2026/Dec/20/datasette-lite-web-component"
+    },
+    "rss:https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
+      "at": "2026-12-22T03:57:53.253608+00:00",
+      "title": "quoting artificial analysis",
+      "url": "simonwillison.net/2026/Dec/21/artificial-analysis"
+    },
+    "rss:https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+      "at": "2026-12-22T03:57:53.253621+00:00",
+      "title": "claude 5 6 sonnet and opus provided anthropic will let them work for you",
+      "url": "simonwillison.net/2026/Dec/21/claude-5-6"
+    },
+    "rss:https://simonwillison.net/2026/Dec/21/datasette-files/": {
+      "at": "2026-12-22T03:57:53.253719+00:00",
+      "title": "datasette files datasette advent day 21",
+      "url": "simonwillison.net/2026/Dec/21/datasette-files"
     },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
@@ -9069,11 +9054,6 @@
       "at": "2026-08-19T14:23:12.191414+00:00",
       "title": "ai isn t close to curing cancer this startup says it knows what it will take",
       "url": "techcrunch.com/2026/08/19/ai-isnt-close-to-curing-cancer-this-startup-says-it-knows-what-it-will-take"
-    },
-    "rss:https://techcrunch.com/?p=3154226": {
-      "at": "2026-08-19T14:23:12.191262+00:00",
-      "title": "calendly throws its hat into meeting note taker circus",
-      "url": "techcrunch.com/2026/08/19/calendly-throws-its-hat-into-meeting-note-taker-circus"
     },
     "rss:https://techcrunch.com/?p=3154279": {
       "at": "2026-08-19T17:19:19.683295+00:00",
@@ -14395,10 +14375,25 @@
       "title": "openai wants partners for gpt ada a powerful unreleased ai model",
       "url": "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
     },
+    "rss:https://techcrunch.com/?p=3201977": {
+      "at": "2026-12-22T03:57:53.253665+00:00",
+      "title": "microsoft ceo blasts ai labs for creating a cybersecurity crisis then cashing in on it",
+      "url": "techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+    },
     "rss:https://techcrunch.com/?p=3202001": {
       "at": "2026-12-21T20:15:46.640114+00:00",
       "title": "another ai employee leaves google over frontier pacing concerns",
       "url": "techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+    },
+    "rss:https://techcrunch.com/?p=3202041": {
+      "at": "2026-12-22T03:57:53.253729+00:00",
+      "title": "google blames editorial lapse for deleted blog post on ai search and traffic declines",
+      "url": "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines"
+    },
+    "rss:https://techcrunch.com/?p=3202086": {
+      "at": "2026-12-22T03:57:53.253632+00:00",
+      "title": "openai is loosening restrictions on its models for cybersecurity pros",
+      "url": "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -24785,6 +24780,11 @@
       "title": "decision models for security gemini leads jev is leaky and clef costs double",
       "url": "latent.space/p/decision-models-security"
     },
+    "rss:urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831": {
+      "at": "2026-12-22T03:57:53.253543+00:00",
+      "title": "ainews claude opus 5 6 and sonnet 5 6 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy",
+      "url": "latent.space/p/ainews-claude-opus-sonnet-5-6"
+    },
     "rss:urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9": {
       "at": "2026-12-18T18:56:30.331141+00:00",
       "title": "the battle for the context layer why databricks open sourced unity ontology",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-21T20:15:46.643361+00:00",
+  "updated_at": "2026-12-22T03:57:53.255969+00:00",
   "version": 2
 }
