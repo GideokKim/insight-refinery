@@ -445,6 +445,16 @@
       "title": "amazon tightens safety rules after ai toys teach kids about knives and sex",
       "url": "arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex"
     },
+    "rss:https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/": {
+      "at": "2026-12-23T19:59:02.218429+00:00",
+      "title": "us ai regulations from principles to a lack of actions",
+      "url": "arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action"
+    },
+    "rss:https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/": {
+      "at": "2026-12-23T19:59:02.218339+00:00",
+      "title": "avoid americanisms drowning in ai complaints uk judge suggests better prompts",
+      "url": "arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts"
+    },
     "rss:https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/": {
       "at": "2026-12-08T03:32:36.433015+00:00",
       "title": "paradox admits to ai assisted writing after crusader kings 3 fans get suspicious",
@@ -1304,6 +1314,11 @@
       "at": "2026-12-14T17:25:24.871096+00:00",
       "title": "ai vultures devour remains of bankrupt companies and feast on employee data",
       "url": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
+    },
+    "rss:https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": {
+      "at": "2026-12-23T19:59:02.218299+00:00",
+      "title": "chip crunch expected to worsen in 2027 as trump warns of large scale trade war",
+      "url": "arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
     },
     "rss:https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
       "at": "2026-12-22T20:26:36.767330+00:00",
@@ -5440,6 +5455,16 @@
       "title": "ask hn will ai safety and guardrails ultimately lead us to a dystopia",
       "url": "news.ycombinator.com/item?id=51020354"
     },
+    "rss:https://news.ycombinator.com/item?id=51022760": {
+      "at": "2026-12-23T19:59:02.218475+00:00",
+      "title": "the great ai freakout is coming",
+      "url": "fortressofdoors.com/the-great-ai-freakout-is-coming"
+    },
+    "rss:https://news.ycombinator.com/item?id=51026332": {
+      "at": "2026-12-23T19:59:02.218452+00:00",
+      "title": "show hn tracking hn sentiment on ai labs and their models",
+      "url": "adriankrebs.ch/hn-lab-sentiment"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -5704,6 +5729,11 @@
       "at": "2026-09-06T18:42:56.948103+00:00",
       "title": "an alien mind",
       "url": "openai.com/index/an-alien-mind"
+    },
+    "rss:https://openai.com/index/animating-worlds": {
+      "at": "2026-12-23T19:59:02.218443+00:00",
+      "title": "animating worlds",
+      "url": "openai.com/index/animating-worlds"
     },
     "rss:https://openai.com/index/asana-browser-agent": {
       "at": "2026-10-10T00:02:59.439116+00:00",
@@ -6500,11 +6530,6 @@
       "title": "openai and norad bring more holiday magic to norad tracks santa",
       "url": "openai.com/index/norad-tracks-santa-2026"
     },
-    "rss:https://openai.com/index/offering-zero-data-retention-for-frontier-models": {
-      "at": "2026-08-19T20:13:45.261183+00:00",
-      "title": "offering zero data retention for frontier models",
-      "url": "openai.com/index/offering-zero-data-retention-for-frontier-models"
-    },
     "rss:https://openai.com/index/openai-aws-reinvent-2026": {
       "at": "2026-12-01T23:53:59.582050+00:00",
       "title": "openai and aws expand partnership at re invent",
@@ -7070,16 +7095,6 @@
       "title": "empowering frontline maternal care with ai assisted ultrasound",
       "url": "research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound"
     },
-    "rss:https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/": {
-      "at": "2026-08-19T17:19:19.683361+00:00",
-      "title": "empty shelves or lost keys recall is the bottleneck for parametric factuality",
-      "url": "research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality"
-    },
-    "rss:https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities/": {
-      "at": "2026-08-19T17:19:19.683376+00:00",
-      "title": "expanding our heat resilience data to 50 global cities",
-      "url": "research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities"
-    },
     "rss:https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/": {
       "at": "2026-11-09T23:27:26.712746+00:00",
       "title": "exploring the world s languages with language explorer",
@@ -7165,11 +7180,6 @@
       "title": "research 2026 10 ways we re amplifying human ingenuity",
       "url": "research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity"
     },
-    "rss:https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/": {
-      "at": "2026-08-19T17:19:19.683366+00:00",
-      "title": "science one framework a verifiable autonomous research framework via chain of evidence",
-      "url": "research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence"
-    },
     "rss:https://research.google/blog/supercharging-transformer-residual-connections/": {
       "at": "2026-11-23T22:49:13.968914+00:00",
       "title": "supercharging transformer residual connections",
@@ -7179,11 +7189,6 @@
       "at": "2026-09-17T22:53:10.073411+00:00",
       "title": "the future of practice enabling teachers to create learning interactives with generative ui",
       "url": "research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui"
-    },
-    "rss:https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/": {
-      "at": "2026-08-19T17:19:19.683371+00:00",
-      "title": "the power of collaboration how we can reduce traffic congestion",
-      "url": "research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion"
     },
     "rss:https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/": {
       "at": "2026-10-27T21:20:39.162339+00:00",
@@ -7214,6 +7219,11 @@
       "at": "2026-09-03T21:59:42.659493+00:00",
       "title": "transfer learning for genomic prediction in underrepresented populations",
       "url": "research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations"
+    },
+    "rss:https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/": {
+      "at": "2026-12-23T19:59:02.218324+00:00",
+      "title": "transforming raw nmr spectra into precise molecular structures",
+      "url": "research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures"
     },
     "rss:https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/": {
       "at": "2026-11-12T01:55:03.664722+00:00",
@@ -9049,21 +9059,6 @@
       "at": "2026-08-20T23:15:04.808229+00:00",
       "title": "ok can we actually cool data centers with our pee",
       "url": "techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee"
-    },
-    "rss:https://techcrunch.com/?p=3154433": {
-      "at": "2026-08-19T20:13:45.261249+00:00",
-      "title": "ai was supposed to win people over by now it hasn t",
-      "url": "techcrunch.com/2026/08/19/ai-was-supposed-to-win-people-over-by-now-it-hasnt"
-    },
-    "rss:https://techcrunch.com/?p=3154456": {
-      "at": "2026-08-19T20:13:45.261293+00:00",
-      "title": "google packs search and gemini with new ai study tools",
-      "url": "techcrunch.com/2026/08/19/google-launches-new-study-tools-for-students-across-search-and-gemini"
-    },
-    "rss:https://techcrunch.com/?p=3154497": {
-      "at": "2026-08-19T20:13:45.261312+00:00",
-      "title": "researchers say openai revoked their access to limited cyber program",
-      "url": "techcrunch.com/2026/08/19/researchers-complain-that-openai-revoked-their-access-to-limited-cyber-program"
     },
     "rss:https://techcrunch.com/?p=3154506": {
       "at": "2026-08-19T23:12:49.502375+00:00",
@@ -14400,6 +14395,16 @@
       "title": "friend s ai pendant now does errands for a whopping 999 a month",
       "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
     },
+    "rss:https://techcrunch.com/?p=3203042": {
+      "at": "2026-12-23T19:59:02.218315+00:00",
+      "title": "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
+      "url": "techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
+    },
+    "rss:https://techcrunch.com/?p=3203045": {
+      "at": "2026-12-23T19:59:02.218264+00:00",
+      "title": "inside anthropic ai agents run the show and humans try to catch up",
+      "url": "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15099,26 +15104,6 @@
       "at": "2026-08-19T23:12:49.502424+00:00",
       "title": "waiting for a 122b because of world knowledge",
       "url": "reddit.com/r/LocalLLaMA/comments/1vskdwf/waiting_for_a_122b_because_of_world_knowledge"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsmdni": {
-      "at": "2026-08-19T17:19:19.683354+00:00",
-      "title": "updated unsloth qwen3 8 27b gguf hugging face",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsmdni/updated_unslothqwen3827bgguf_hugging_face"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsou3a": {
-      "at": "2026-08-19T20:13:45.261136+00:00",
-      "title": "ornith 1 5 397b deepswe 56 35b a3b 9b",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsou3a/ornith15_397b_deepswe_56_35ba3b_9b"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsq3zg": {
-      "at": "2026-08-19T20:13:45.261229+00:00",
-      "title": "nvfp4 on volta despite being built for blackwell i made four 2017 v100s run qwen 3 8 nvfp4 natively and match my 6000 rtx 5090",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsq3zg/nvfp4_on_volta_despite_being_built_for_blackwell"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsqfmj": {
-      "at": "2026-08-19T20:13:45.261201+00:00",
-      "title": "antling ve open sourced 6 base model checkpoints for ling 3 0 tiny ling 3 0 flash covering pre trained mid trained and wsm merged stages",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsqfmj/antlingve_opensourced_6_base_model_checkpoints"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vss944": {
       "at": "2026-08-19T23:12:49.502403+00:00",
@@ -24545,6 +24530,16 @@
       "title": "why biologists sense an ai reckoning ahead",
       "url": "technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
     },
+    "rss:https://www.technologyreview.com/?p=1154595": {
+      "at": "2026-12-23T19:59:02.218348+00:00",
+      "title": "see the data behind our investigation of deaths at the border",
+      "url": "technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border"
+    },
+    "rss:https://www.technologyreview.com/?p=1154786": {
+      "at": "2026-12-23T19:59:02.218463+00:00",
+      "title": "federal surveillance video could reveal the truth about border deaths but local investigators don t see it",
+      "url": "technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out"
+    },
     "rss:urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": {
       "at": "2026-10-27T21:20:39.162323+00:00",
       "title": "how anthropic ships the 1 llm in the world safely separating the brain from the hands",
@@ -24920,6 +24915,11 @@
       "title": "the case for ai systems engineering",
       "url": "latent.space/p/aisys"
     },
+    "rss:urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea": {
+      "at": "2026-12-23T19:59:02.218332+00:00",
+      "title": "openai best practices for persistent mode skydive and dots",
+      "url": "latent.space/p/openai-agentic-modes"
+    },
     "rss:urn:latent-space:post:post_d721d443-2cdb-44ba-8da8-666b8311df8b": {
       "at": "2026-11-25T15:37:17.170228+00:00",
       "title": "ainews gemini 4 neon marks gdm s full return as a frontier lab",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-23T12:19:02.173352+00:00",
+  "updated_at": "2026-12-23T19:59:02.221195+00:00",
   "version": 2
 }
