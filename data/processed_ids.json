@@ -5435,6 +5435,11 @@
       "title": "cloudflare s responsible ai page stops saying they don t train llms on your data",
       "url": "news.ycombinator.com/item?id=51016411"
     },
+    "rss:https://news.ycombinator.com/item?id=51020354": {
+      "at": "2026-12-23T12:19:02.171015+00:00",
+      "title": "ask hn will ai safety and guardrails ultimately lead us to a dystopia",
+      "url": "news.ycombinator.com/item?id=51020354"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -7170,11 +7175,6 @@
       "title": "supercharging transformer residual connections",
       "url": "research.google/blog/supercharging-transformer-residual-connections"
     },
-    "rss:https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/": {
-      "at": "2026-08-19T17:19:19.683340+00:00",
-      "title": "symptomai towards a conversational ai agent for everyday symptom assessment",
-      "url": "research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment"
-    },
     "rss:https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/": {
       "at": "2026-09-17T22:53:10.073411+00:00",
       "title": "the future of practice enabling teachers to create learning interactives with generative ui",
@@ -7209,16 +7209,6 @@
       "at": "2026-10-02T16:40:02.383233+00:00",
       "title": "toward provably private learning from federated data",
       "url": "research.google/blog/toward-provably-private-learning-from-federated-data"
-    },
-    "rss:https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/": {
-      "at": "2026-08-19T17:19:19.683345+00:00",
-      "title": "towards a quantum computer that learns from its errors",
-      "url": "research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors"
-    },
-    "rss:https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/": {
-      "at": "2026-08-19T17:19:19.683349+00:00",
-      "title": "towards demystifying the creativity of diffusion models",
-      "url": "research.google/blog/towards-demystifying-the-creativity-of-diffusion-models"
     },
     "rss:https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/": {
       "at": "2026-09-03T21:59:42.659493+00:00",
@@ -7639,6 +7629,11 @@
       "at": "2026-12-23T03:20:12.094784+00:00",
       "title": "using opentelemetry traces in datasette to fix slow sql datasette advent day 22",
       "url": "simonwillison.net/2026/Dec/22/opentelemetry-traces"
+    },
+    "rss:https://simonwillison.net/2026/Dec/23/boris-cherny/": {
+      "at": "2026-12-23T12:19:02.170925+00:00",
+      "title": "quoting boris cherny",
+      "url": "simonwillison.net/2026/Dec/23/boris-cherny"
     },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
@@ -24715,6 +24710,11 @@
       "title": "ainews nsa frontier labs and hyperscalers raise highest alert to move to post quantum cryptography now",
       "url": "latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n"
     },
+    "rss:urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac": {
+      "at": "2026-12-23T12:19:02.170994+00:00",
+      "title": "ainews the 100m market for your company s data",
+      "url": "latent.space/p/ainews-openhands-micro1"
+    },
     "rss:urn:latent-space:post:post_46e4845e-1c40-414a-8538-c0bf636fb11a": {
       "at": "2026-10-23T18:22:51.539062+00:00",
       "title": "ai is getting good at math here s why",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-23T03:20:12.097520+00:00",
+  "updated_at": "2026-12-23T12:19:02.173352+00:00",
   "version": 2
 }
