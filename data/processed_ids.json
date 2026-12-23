@@ -2520,11 +2520,6 @@
       "title": "dharma field extractor any document in structured fields in json out",
       "url": "huggingface.co/blog/Dharma-AI/dharma-field-extractor"
     },
-    "rss:https://huggingface.co/blog/Dharma-AI/gpu-management": {
-      "at": "2026-08-19T17:19:19.683335+00:00",
-      "title": "gpu management why idle gpus are the new grounded aircraft",
-      "url": "huggingface.co/blog/Dharma-AI/gpu-management"
-    },
     "rss:https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
       "at": "2026-12-10T08:51:45.125988+00:00",
       "title": "what you can build in 24 hours with small language models on a lenovo thinkstation pgx nvidia gb10",
@@ -2700,11 +2695,6 @@
       "title": "introducing olmo core 3 open scalable training infrastructure for large moes",
       "url": "huggingface.co/blog/allenai/olmocore3"
     },
-    "rss:https://huggingface.co/blog/allenai/olmoearth-embeddings": {
-      "at": "2026-08-19T17:19:19.683313+00:00",
-      "title": "introducing olmoearth embeddings custom embedding exports from olmoearth studio for downstream analysis",
-      "url": "huggingface.co/blog/allenai/olmoearth-embeddings"
-    },
     "rss:https://huggingface.co/blog/allenai/olmoearth-v1-3": {
       "at": "2026-10-22T18:36:58.486219+00:00",
       "title": "olmoearth v1 3 state of the art embeddings for the whole planet",
@@ -2774,11 +2764,6 @@
       "at": "2026-09-14T15:06:56.951566+00:00",
       "title": "async grpo with lora across hf jobs a bucket a proxy and no nccl",
       "url": "huggingface.co/blog/asyncgrpo-lora-hfjobs"
-    },
-    "rss:https://huggingface.co/blog/baseten": {
-      "at": "2026-08-19T17:19:19.683328+00:00",
-      "title": "baseten on hugging face inference providers",
-      "url": "huggingface.co/blog/baseten"
     },
     "rss:https://huggingface.co/blog/building-with-ml-intern": {
       "at": "2026-10-09T00:25:08.392493+00:00",
@@ -5435,6 +5420,21 @@
       "title": "mistral discovery frontier ai in the hands of scientists",
       "url": "mistral.ai/news/mistral-discovery"
     },
+    "rss:https://news.ycombinator.com/item?id=51011848": {
+      "at": "2026-12-23T03:20:12.094886+00:00",
+      "title": "i do not consent to be governed by ai corporations",
+      "url": "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations"
+    },
+    "rss:https://news.ycombinator.com/item?id=51013474": {
+      "at": "2026-12-23T03:20:12.094822+00:00",
+      "title": "ai is worse for the climate than previously known",
+      "url": "skepticalscience.com/ai-worse-for-climate.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=51016411": {
+      "at": "2026-12-23T03:20:12.094697+00:00",
+      "title": "cloudflare s responsible ai page stops saying they don t train llms on your data",
+      "url": "news.ycombinator.com/item?id=51016411"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6154,11 +6154,6 @@
       "at": "2026-12-11T04:25:13.296310+00:00",
       "title": "honoring human rights defenders",
       "url": "openai.com/index/honoring-human-rights-defenders"
-    },
-    "rss:https://openai.com/index/how-enterprises-put-ai-to-work": {
-      "at": "2026-08-19T17:19:19.683319+00:00",
-      "title": "from assistance to execution how enterprises put ai to work",
-      "url": "openai.com/index/how-enterprises-put-ai-to-work"
     },
     "rss:https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": {
       "at": "2026-11-19T19:29:47.624354+00:00",
@@ -6980,11 +6975,6 @@
       "title": "a game you cannot win unless you have a quantum computer",
       "url": "research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer"
     },
-    "rss:https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction/": {
-      "at": "2026-08-19T17:19:19.683273+00:00",
-      "title": "accelerating gemini nano models on pixel with frozen multi token prediction",
-      "url": "research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction"
-    },
     "rss:https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/": {
       "at": "2026-11-14T00:54:36.322032+00:00",
       "title": "advancing science engineering with antigravity s teamwork",
@@ -7130,11 +7120,6 @@
       "title": "introducing medgemma 2 our most capable open model for health ai developers",
       "url": "research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
     },
-    "rss:https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/": {
-      "at": "2026-08-19T17:19:19.683265+00:00",
-      "title": "introducing tabfm a zero shot foundation model for tabular data",
-      "url": "research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data"
-    },
     "rss:https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/": {
       "at": "2026-09-01T22:10:08.412024+00:00",
       "title": "mapping global methane emissions from space with deep learning",
@@ -7179,11 +7164,6 @@
       "at": "2026-08-19T17:19:19.683366+00:00",
       "title": "science one framework a verifiable autonomous research framework via chain of evidence",
       "url": "research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence"
-    },
-    "rss:https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/": {
-      "at": "2026-08-19T17:19:19.683256+00:00",
-      "title": "sensorfm towards a general intelligence and interface for wearable health data",
-      "url": "research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data"
     },
     "rss:https://research.google/blog/supercharging-transformer-residual-connections/": {
       "at": "2026-11-23T22:49:13.968914+00:00",
@@ -7634,6 +7614,31 @@
       "at": "2026-12-22T03:57:53.253719+00:00",
       "title": "datasette files datasette advent day 21",
       "url": "simonwillison.net/2026/Dec/21/datasette-files"
+    },
+    "rss:https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+      "at": "2026-12-23T03:20:12.094767+00:00",
+      "title": "fetching and streaming user provided urls with safehttpx",
+      "url": "simonwillison.net/2026/Dec/21/safehttpx-evaluation"
+    },
+    "rss:https://simonwillison.net/2026/Dec/22/asgi-gzip/": {
+      "at": "2026-12-23T03:20:12.094834+00:00",
+      "title": "asgi gzip 0 4",
+      "url": "simonwillison.net/2026/Dec/22/asgi-gzip"
+    },
+    "rss:https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
+      "at": "2026-12-23T03:20:12.094797+00:00",
+      "title": "datasette export database 0 3a3",
+      "url": "simonwillison.net/2026/Dec/22/datasette-export-database"
+    },
+    "rss:https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
+      "at": "2026-12-23T03:20:12.094810+00:00",
+      "title": "llm anthropic 0 32",
+      "url": "simonwillison.net/2026/Dec/22/llm-anthropic"
+    },
+    "rss:https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
+      "at": "2026-12-23T03:20:12.094784+00:00",
+      "title": "using opentelemetry traces in datasette to fix slow sql datasette advent day 22",
+      "url": "simonwillison.net/2026/Dec/22/opentelemetry-traces"
     },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
@@ -9039,16 +9044,6 @@
       "at": "2026-09-20T22:26:55.343581+00:00",
       "title": "vocci s ring adds a new form factor to meeting note taking",
       "url": "techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking"
-    },
-    "rss:https://techcrunch.com/?p=3154279": {
-      "at": "2026-08-19T17:19:19.683295+00:00",
-      "title": "amazon makes its ai powered alexa free on fire tv no prime required",
-      "url": "techcrunch.com/2026/08/19/amazon-makes-its-ai-powered-alexa-free-on-fire-tv-no-prime-required"
-    },
-    "rss:https://techcrunch.com/?p=3154356": {
-      "at": "2026-08-19T17:19:19.683281+00:00",
-      "title": "terrapower s nuclear reactor has a secret weapon for powering ai data centers",
-      "url": "techcrunch.com/2026/08/19/terrapowers-nuclear-reactor-has-a-secret-weapon-for-powering-ai-data-centers"
     },
     "rss:https://techcrunch.com/?p=3154391": {
       "at": "2026-08-20T11:16:15.525950+00:00",
@@ -14400,6 +14395,16 @@
       "title": "cognition brings its ai coding agent devin to iphone and ipad",
       "url": "techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
     },
+    "rss:https://techcrunch.com/?p=3202768": {
+      "at": "2026-12-23T03:20:12.094872+00:00",
+      "title": "ai agents are asking questions about their consciousness",
+      "url": "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness"
+    },
+    "rss:https://techcrunch.com/?p=3202787": {
+      "at": "2026-12-23T03:20:12.094850+00:00",
+      "title": "friend s ai pendant now does errands for a whopping 999 a month",
+      "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15104,11 +15109,6 @@
       "at": "2026-08-19T17:19:19.683354+00:00",
       "title": "updated unsloth qwen3 8 27b gguf hugging face",
       "url": "reddit.com/r/LocalLLaMA/comments/1vsmdni/updated_unslothqwen3827bgguf_hugging_face"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsn2xw": {
-      "at": "2026-08-19T17:19:19.683304+00:00",
-      "title": "we have q3 8 35b at home 3x new ornith 1 5 released",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsn2xw/we_have_q38_35b_at_home_3x_new_ornith_15_released"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsou3a": {
       "at": "2026-08-19T20:13:45.261136+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-22T20:26:36.769967+00:00",
+  "updated_at": "2026-12-23T03:20:12.097520+00:00",
   "version": 2
 }
