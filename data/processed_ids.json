@@ -5465,6 +5465,11 @@
       "title": "show hn tracking hn sentiment on ai labs and their models",
       "url": "adriankrebs.ch/hn-lab-sentiment"
     },
+    "rss:https://news.ycombinator.com/item?id=51028083": {
+      "at": "2026-12-24T08:52:11.170844+00:00",
+      "title": "firecracker vs gvisor for ai agent sandboxes",
+      "url": "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6850,6 +6855,11 @@
       "title": "supporting thailand s next generation of ai startups",
       "url": "openai.com/index/supporting-next-generation-ai-startups-thailand"
     },
+    "rss:https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "at": "2026-12-24T08:52:11.170856+00:00",
+      "title": "a sonnet for another machine",
+      "url": "openai.com/index/surprising-agent-behavior-in-eim1"
+    },
     "rss:https://openai.com/index/teaching-students-to-think-and-learn-through-questions": {
       "at": "2026-10-15T18:20:26.786849+00:00",
       "title": "teaching students to think and learn through questions",
@@ -7100,11 +7110,6 @@
       "title": "exploring the world s languages with language explorer",
       "url": "research.google/blog/exploring-the-worlds-languages-with-language-explorer"
     },
-    "rss:https://research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration/": {
-      "at": "2026-08-19T20:13:45.261360+00:00",
-      "title": "from pixels to planning earth ai for nature restoration",
-      "url": "research.google/blog/from-pixels-to-planning-earth-ai-for-nature-restoration"
-    },
     "rss:https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/": {
       "at": "2026-12-09T02:38:51.181960+00:00",
       "title": "global models local rivers our flood forecasting pilot with the wmo",
@@ -7160,11 +7165,6 @@
       "title": "open and emergent problems in agentic privacy and security a contextual angle",
       "url": "research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle"
     },
-    "rss:https://research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching/": {
-      "at": "2026-08-19T20:13:45.261390+00:00",
-      "title": "optimizing cloud economics with linear elastic caching",
-      "url": "research.google/blog/optimizing-cloud-economics-with-linear-elastic-caching"
-    },
     "rss:https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/": {
       "at": "2026-08-28T01:13:09.165255+00:00",
       "title": "planetary prediction engine automating global models via earth ai",
@@ -7194,11 +7194,6 @@
       "at": "2026-10-27T21:20:39.162339+00:00",
       "title": "the sleep framework a new way for llms to retain knowledge in continual learning",
       "url": "research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning"
-    },
-    "rss:https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms/": {
-      "at": "2026-08-19T20:13:45.261346+00:00",
-      "title": "thinking to recall how reasoning unlocks parametric knowledge in llms",
-      "url": "research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms"
     },
     "rss:https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/": {
       "at": "2026-08-31T21:43:04.495291+00:00",
@@ -7644,6 +7639,11 @@
       "at": "2026-12-23T12:19:02.170925+00:00",
       "title": "quoting boris cherny",
       "url": "simonwillison.net/2026/Dec/23/boris-cherny"
+    },
+    "rss:https://simonwillison.net/2026/Dec/23/datasette-edit/": {
+      "at": "2026-12-24T08:52:11.170871+00:00",
+      "title": "datasette edit datasette advent day 23",
+      "url": "simonwillison.net/2026/Dec/23/datasette-edit"
     },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
@@ -14405,6 +14405,11 @@
       "title": "inside anthropic ai agents run the show and humans try to catch up",
       "url": "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
     },
+    "rss:https://techcrunch.com/?p=3203112": {
+      "at": "2026-12-24T08:52:11.170882+00:00",
+      "title": "palo alto networks to acquire terra security to tackle ai security threats",
+      "url": "techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+    },
     "rss:https://techcrunch.com/?p=3203388": {
       "at": "2026-12-24T00:21:09.076992+00:00",
       "title": "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
@@ -15095,11 +15100,6 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsinej": {
-      "at": "2026-08-19T20:13:45.261374+00:00",
-      "title": "am i doing something wrong qwen 3 8 27b seems useless for agentic coding",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsinej/am_i_doing_something_wrong_qwen_38_27b_seems"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vskdwf": {
       "at": "2026-08-19T23:12:49.502424+00:00",
       "title": "waiting for a 122b because of world knowledge",
@@ -15114,11 +15114,6 @@
       "at": "2026-08-19T23:12:49.502391+00:00",
       "title": "dflash2 speeds qwen 3 8 27b up to 4 times",
       "url": "reddit.com/r/LocalLLaMA/comments/1vsuaoj/dflash2_speeds_qwen_38_27b_up_to_4_times"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsy4l2": {
-      "at": "2026-08-19T23:12:49.502322+00:00",
-      "title": "i pushed qwen3 8 27b limits again dflash2 134 tps on a rtx 3090",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsy4l2/i_pushed_qwen3827b_limits_again_dflash2_134_tps"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt0y1g": {
       "at": "2026-08-20T11:16:15.526003+00:00",
@@ -24765,6 +24760,11 @@
       "title": "ainews the no ai slop manifesto",
       "url": "latent.space/p/ainews-the-no-ai-slop-manifesto"
     },
+    "rss:urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401": {
+      "at": "2026-12-24T08:52:11.170810+00:00",
+      "title": "ainews agent oversight at openai eim 1 anthropic and thinking machines",
+      "url": "latent.space/p/ainews-agent-oversight"
+    },
     "rss:urn:latent-space:post:post_648fd7ef-adde-48f2-8823-488d55480202": {
       "at": "2026-11-04T20:51:32.121282+00:00",
       "title": "ainews behind latent space kill my saas jev ai in 2026 aiei shanghai",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-24T00:21:09.078957+00:00",
+  "updated_at": "2026-12-24T08:52:11.172785+00:00",
   "version": 2
 }
