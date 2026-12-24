@@ -3340,11 +3340,6 @@
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
-    "rss:https://news.ycombinator.com/item?id=49362728": {
-      "at": "2026-08-19T23:12:49.502413+00:00",
-      "title": "mathematics in the age of ai",
-      "url": "arxiv.org/abs/2608.16753"
-    },
     "rss:https://news.ycombinator.com/item?id=49371857": {
       "at": "2026-08-20T11:16:15.525967+00:00",
       "title": "don t paste the ai please",
@@ -5455,6 +5450,11 @@
       "title": "ask hn will ai safety and guardrails ultimately lead us to a dystopia",
       "url": "news.ycombinator.com/item?id=51020354"
     },
+    "rss:https://news.ycombinator.com/item?id=51022204": {
+      "at": "2026-12-24T17:44:28.854177+00:00",
+      "title": "a former student tricked me for a nyt story about ai he missed the point",
+      "url": "wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai"
+    },
     "rss:https://news.ycombinator.com/item?id=51022760": {
       "at": "2026-12-23T19:59:02.218475+00:00",
       "title": "the great ai freakout is coming",
@@ -5469,6 +5469,16 @@
       "at": "2026-12-24T08:52:11.170844+00:00",
       "title": "firecracker vs gvisor for ai agent sandboxes",
       "url": "e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
+    "rss:https://news.ycombinator.com/item?id=51028795": {
+      "at": "2026-12-24T17:44:28.854148+00:00",
+      "title": "anthropic s shadow company of ai agents",
+      "url": "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get"
+    },
+    "rss:https://news.ycombinator.com/item?id=51036170": {
+      "at": "2026-12-24T17:44:28.854093+00:00",
+      "title": "jensen huang says nvidia will now be a frontier ai model company",
+      "url": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -9060,20 +9070,10 @@
       "title": "ok can we actually cool data centers with our pee",
       "url": "techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee"
     },
-    "rss:https://techcrunch.com/?p=3154506": {
-      "at": "2026-08-19T23:12:49.502375+00:00",
-      "title": "openai seeks to one up anthropic with new customer privacy protections",
-      "url": "techcrunch.com/2026/08/19/openai-seeks-to-one-up-anthropic-with-new-customer-privacy-protections"
-    },
     "rss:https://techcrunch.com/?p=3154600": {
       "at": "2026-08-20T02:47:53.700617+00:00",
       "title": "stripe didn t really buy openrouter because of the singularity",
       "url": "techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity"
-    },
-    "rss:https://techcrunch.com/?p=3154652": {
-      "at": "2026-08-19T23:12:49.502435+00:00",
-      "title": "cognition ceo denies report that spacex tried to acquire the startup",
-      "url": "techcrunch.com/2026/08/19/cognition-ceo-denies-report-that-spacex-tried-to-acquire-the-startup"
     },
     "rss:https://techcrunch.com/?p=3154766": {
       "at": "2026-08-20T14:24:46.225448+00:00",
@@ -14395,6 +14395,11 @@
       "title": "friend s ai pendant now does errands for a whopping 999 a month",
       "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
     },
+    "rss:https://techcrunch.com/?p=3203041": {
+      "at": "2026-12-24T17:44:28.854155+00:00",
+      "title": "why tech made us feel insane this year",
+      "url": "techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year"
+    },
     "rss:https://techcrunch.com/?p=3203042": {
       "at": "2026-12-23T19:59:02.218315+00:00",
       "title": "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
@@ -14409,6 +14414,11 @@
       "at": "2026-12-24T08:52:11.170882+00:00",
       "title": "palo alto networks to acquire terra security to tackle ai security threats",
       "url": "techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+    },
+    "rss:https://techcrunch.com/?p=3203144": {
+      "at": "2026-12-24T17:44:28.854127+00:00",
+      "title": "popular to do app things now works with chatgpt and claude",
+      "url": "techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
     },
     "rss:https://techcrunch.com/?p=3203388": {
       "at": "2026-12-24T00:21:09.076992+00:00",
@@ -15099,21 +15109,6 @@
       "at": "2026-08-31T21:43:04.495318+00:00",
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vskdwf": {
-      "at": "2026-08-19T23:12:49.502424+00:00",
-      "title": "waiting for a 122b because of world knowledge",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vskdwf/waiting_for_a_122b_because_of_world_knowledge"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vss944": {
-      "at": "2026-08-19T23:12:49.502403+00:00",
-      "title": "lfm 2 5 qad",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vss944/lfm_25_qad"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vsuaoj": {
-      "at": "2026-08-19T23:12:49.502391+00:00",
-      "title": "dflash2 speeds qwen 3 8 27b up to 4 times",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vsuaoj/dflash2_speeds_qwen_38_27b_up_to_4_times"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt0y1g": {
       "at": "2026-08-20T11:16:15.526003+00:00",
@@ -24485,6 +24480,11 @@
       "title": "the creator of pokémon go has built an ai model that mirrors the real world",
       "url": "technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world"
     },
+    "rss:https://www.technologyreview.com/?p=1151655": {
+      "at": "2026-12-24T17:44:28.854140+00:00",
+      "title": "ai is giving people an extreme case of future shock",
+      "url": "technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+    },
     "rss:https://www.technologyreview.com/?p=1151901": {
       "at": "2026-12-09T19:01:11.513149+00:00",
       "title": "a landmark report forecast ai doom by 2030 we checked if it s on track",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-24T08:52:11.172785+00:00",
+  "updated_at": "2026-12-24T17:44:28.856159+00:00",
   "version": 2
 }

@@ -67,6 +67,28 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51036170",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "author": "theanonymousone",
+        "published_at": "2026-12-24T11:33:09+00:00"
+      },
+      "insight": {
+        "title_ko": "NVIDIA의 프론티어 AI 모델 기업 전환",
+        "summary_ko": [
+          "Jensen Huang은 NVIDIA가 하드웨어 공급업체를 넘어 프론티어 AI 모델 기업으로 도약할 것이라고 선언했습니다.",
+          "이번 발표는 AI 생태계 전반에서 NVIDIA의 역할과 사업 방향에 큰 변화가 생길 것을 예고합니다.",
+          "실무자들은 향후 NVIDIA가 자체 출시할 AI 모델과 기존 하드웨어 사업 간의 시너지에 주목할 필요가 있습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
