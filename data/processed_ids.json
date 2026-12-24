@@ -14405,6 +14405,11 @@
       "title": "inside anthropic ai agents run the show and humans try to catch up",
       "url": "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
     },
+    "rss:https://techcrunch.com/?p=3203388": {
+      "at": "2026-12-24T00:21:09.076992+00:00",
+      "title": "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
+      "url": "techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -14484,11 +14489,6 @@
       "at": "2026-11-26T01:00:10.173465+00:00",
       "title": "ai data centers are becoming harder to build and neoclouds are feeling it",
       "url": "techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it"
-    },
-    "rss:https://techcrunch.com/?post_type=tc_video&p=3154465": {
-      "at": "2026-08-19T20:13:45.261330+00:00",
-      "title": "meet the startup helping wall street put a price on ai compute",
-      "url": "techcrunch.com/video/meet-the-startup-helping-wall-street-put-a-price-on-ai-compute"
     },
     "rss:https://techcrunch.com/?post_type=tc_video&p=3160054": {
       "at": "2026-09-02T17:30:27.096428+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-23T19:59:02.221195+00:00",
+  "updated_at": "2026-12-24T00:21:09.078957+00:00",
   "version": 2
 }
