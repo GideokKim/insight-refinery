@@ -14445,6 +14445,11 @@
       "title": "in defense of openai s anti capitalist poet ai agents",
       "url": "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
     },
+    "rss:https://techcrunch.com/?p=3203654": {
+      "at": "2026-12-25T23:59:34.221834+00:00",
+      "title": "2026 was the year ai pace quitting became a thing",
+      "url": "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15149,11 +15154,6 @@
       "at": "2026-08-20T17:18:50.768156+00:00",
       "title": "qwen 3 8 27b kv f16 vs q8_0 are not equivalents",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtc4b4/qwen_38_27b_kv_f16_vs_q8_0_are_not_equivalents"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtecbq": {
-      "at": "2026-08-20T11:16:15.525959+00:00",
-      "title": "the local frontier is now smarter than sonnet 4 5",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtecbq/the_local_frontier_is_now_smarter_than_sonnet_45"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtf7mi": {
       "at": "2026-08-20T17:18:50.768087+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-25T17:45:26.539415+00:00",
+  "updated_at": "2026-12-25T23:59:34.224186+00:00",
   "version": 2
 }
