@@ -7655,6 +7655,11 @@
       "title": "datasette edit datasette advent day 23",
       "url": "simonwillison.net/2026/Dec/23/datasette-edit"
     },
+    "rss:https://simonwillison.net/2026/Dec/24/dbshare-town/": {
+      "at": "2026-12-25T00:17:43.578318+00:00",
+      "title": "sharing sqlite databases with others on dbshare town datasette advent day 24",
+      "url": "simonwillison.net/2026/Dec/24/dbshare-town"
+    },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
       "title": "creating tables and data entry in datasette datasette advent day 3",
@@ -9069,11 +9074,6 @@
       "at": "2026-08-20T23:15:04.808229+00:00",
       "title": "ok can we actually cool data centers with our pee",
       "url": "techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee"
-    },
-    "rss:https://techcrunch.com/?p=3154600": {
-      "at": "2026-08-20T02:47:53.700617+00:00",
-      "title": "stripe didn t really buy openrouter because of the singularity",
-      "url": "techcrunch.com/2026/08/19/stripe-didnt-really-buy-openrouter-because-of-the-singularity"
     },
     "rss:https://techcrunch.com/?p=3154766": {
       "at": "2026-08-20T14:24:46.225448+00:00",
@@ -14425,6 +14425,11 @@
       "title": "sam altman proposes a new federal agency says ai safety requires the attention of the federal government",
       "url": "techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
     },
+    "rss:https://techcrunch.com/?p=3203542": {
+      "at": "2026-12-25T00:17:43.578334+00:00",
+      "title": "in defense of openai s anti capitalist poet ai agents",
+      "url": "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15119,16 +15124,6 @@
       "at": "2026-08-20T17:18:50.768166+00:00",
       "title": "qwen 3 8 27b slopcodebench results",
       "url": "reddit.com/r/LocalLLaMA/comments/1vt2cjy/qwen_38_27b_slopcodebench_results"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt2jef": {
-      "at": "2026-08-20T02:47:53.700674+00:00",
-      "title": "qwen3 8 23b mini me a depth pruned qwen3 8 27b to 22 7bb",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vt2jef/qwen3823bminime_a_depthpruned_qwen3827b_to_227bb"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt78xd": {
-      "at": "2026-08-20T05:20:54.556623+00:00",
-      "title": "qwen3 8 27b has the highest level of agency i ve ever seen in a local model",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vt78xd/qwen3827b_has_the_highest_level_of_agency_ive"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt7l3e": {
       "at": "2026-08-20T08:23:37.526659+00:00",
@@ -24635,6 +24630,11 @@
       "title": "how y combinator reinvented itself for ai jared friedman forward deployed",
       "url": "latent.space/p/yc-ai"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89": {
+      "at": "2026-12-25T00:17:43.578269+00:00",
+      "title": "the death of human code review greptile ceo daksh gupta",
+      "url": "latent.space/p/greptile"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-24T17:44:28.856159+00:00",
+  "updated_at": "2026-12-25T00:17:43.580480+00:00",
   "version": 2
 }
