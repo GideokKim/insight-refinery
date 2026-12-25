@@ -5465,6 +5465,11 @@
       "title": "show hn tracking hn sentiment on ai labs and their models",
       "url": "adriankrebs.ch/hn-lab-sentiment"
     },
+    "rss:https://news.ycombinator.com/item?id=51027595": {
+      "at": "2026-12-25T09:00:43.879480+00:00",
+      "title": "open source ai backers are organizing for a washington fight",
+      "url": "semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
     "rss:https://news.ycombinator.com/item?id=51028083": {
       "at": "2026-12-24T08:52:11.170844+00:00",
       "title": "firecracker vs gvisor for ai agent sandboxes",
@@ -5479,6 +5484,11 @@
       "at": "2026-12-24T17:44:28.854093+00:00",
       "title": "jensen huang says nvidia will now be a frontier ai model company",
       "url": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    "rss:https://news.ycombinator.com/item?id=51039208": {
+      "at": "2026-12-25T09:00:43.879517+00:00",
+      "title": "ask hn is leasing apple studio m5 ultra 256gb ram the best ai subscription",
+      "url": "news.ycombinator.com/item?id=51039208"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -15125,11 +15135,6 @@
       "title": "qwen 3 8 27b slopcodebench results",
       "url": "reddit.com/r/LocalLLaMA/comments/1vt2cjy/qwen_38_27b_slopcodebench_results"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt7l3e": {
-      "at": "2026-08-20T08:23:37.526659+00:00",
-      "title": "qwen3 8 27b took a serious hit to knowledge vs 3 6",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vt7l3e/qwen3827b_took_a_serious_hit_to_knowledge_vs_36"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtboss": {
       "at": "2026-08-20T17:18:50.768196+00:00",
       "title": "spider man brand new day does peter self host his ai spoilers",
@@ -23775,11 +23780,6 @@
       "title": "looking for 1 teammate realpde competition neurips 2026 d",
       "url": "reddit.com/r/MachineLearning/comments/1vsjlzj/looking_for_1_teammate_realpde_competition"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vswdnf": {
-      "at": "2026-08-20T11:16:15.525907+00:00",
-      "title": "how much of the weight space perception gap is actually symmetry evidence from 1 8m fitted sirens r",
-      "url": "reddit.com/r/MachineLearning/comments/1vswdnf/how_much_of_the_weightspace_perception_gap_is"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vszsit": {
       "at": "2026-08-20T11:16:15.525983+00:00",
       "title": "same grpo recipe on three from scratch llms 353m 316m 672m gave three different outcomes with no clean relationship to scale p",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-25T00:17:43.580480+00:00",
+  "updated_at": "2026-12-25T09:00:43.881549+00:00",
   "version": 2
 }

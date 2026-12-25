@@ -1,5 +1,28 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-25T00:17:42.170926+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51027595",
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "author": "jorispeeters",
+        "published_at": "2026-12-23T19:17:45+00:00"
+      },
+      "insight": {
+        "title_ko": "오픈소스 AI 지지자들의 워싱턴 정책 대응 조직화",
+        "summary_ko": [
+          "오픈소스 AI 진영이 워싱턴에서 정책적 대응을 위한 조직화에 착수했다.",
+          "규제 논의 과정에서 오픈소스 생태계의 입장을 대변하기 위한 움직임이다.",
+          "향후 AI 관련 법안과 규제 방향성에 중요한 영향을 미칠 것으로 보인다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
