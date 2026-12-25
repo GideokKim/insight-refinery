@@ -7670,6 +7670,16 @@
       "title": "sharing sqlite databases with others on dbshare town datasette advent day 24",
       "url": "simonwillison.net/2026/Dec/24/dbshare-town"
     },
+    "rss:https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
+      "at": "2026-12-25T17:45:26.538199+00:00",
+      "title": "how i build and release datasette plugins datasette advent day 25",
+      "url": "simonwillison.net/2026/Dec/25/building-datasette-plugins"
+    },
+    "rss:https://simonwillison.net/2026/Dec/25/pelican-brass-band/": {
+      "at": "2026-12-25T17:45:26.538235+00:00",
+      "title": "pelican brass band christmas carols",
+      "url": "simonwillison.net/2026/Dec/25/pelican-brass-band"
+    },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
       "title": "creating tables and data entry in datasette datasette advent day 3",
@@ -9074,11 +9084,6 @@
       "at": "2026-09-20T22:26:55.343581+00:00",
       "title": "vocci s ring adds a new form factor to meeting note taking",
       "url": "techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking"
-    },
-    "rss:https://techcrunch.com/?p=3154391": {
-      "at": "2026-08-20T11:16:15.525950+00:00",
-      "title": "binance now lets ai agents trade but keeping them in check is largely up to users",
-      "url": "techcrunch.com/2026/08/20/binance-now-lets-ai-agents-trade-but-keeping-them-in-check-is-largely-up-to-users"
     },
     "rss:https://techcrunch.com/?p=3154392": {
       "at": "2026-08-20T23:15:04.808229+00:00",
@@ -23795,11 +23800,6 @@
       "title": "discussion thread for emnlp 2026 notifications results d",
       "url": "reddit.com/r/MachineLearning/comments/1vtdpve/discussion_thread_for_emnlp_2026"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtfimo": {
-      "at": "2026-08-20T11:16:15.525938+00:00",
-      "title": "the spectral neuron an ml primitive for scalable and interpretable models r",
-      "url": "reddit.com/r/MachineLearning/comments/1vtfimo/the_spectral_neuron_an_ml_primitive_for_scalable"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtgw1g": {
       "at": "2026-08-21T03:31:08.699972+00:00",
       "title": "ai generated code detection in ci cd looking for approaches and real world experience d",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-25T09:00:43.881549+00:00",
+  "updated_at": "2026-12-25T17:45:26.539415+00:00",
   "version": 2
 }
