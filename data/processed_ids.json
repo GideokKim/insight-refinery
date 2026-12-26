@@ -2935,11 +2935,6 @@
       "title": "your agent aced the task will it do it again",
       "url": "huggingface.co/blog/ibm-research/altk-evolve-consistency"
     },
-    "rss:https://huggingface.co/blog/ibm-research/altk-evolve-sldd": {
-      "at": "2026-08-20T11:16:15.525995+00:00",
-      "title": "thinking of ace we can do it with fewer tokens",
-      "url": "huggingface.co/blog/ibm-research/altk-evolve-sldd"
-    },
     "rss:https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
       "at": "2026-11-25T15:37:17.170316+00:00",
       "title": "an indic voice agent with cuga",
@@ -5484,6 +5479,11 @@
       "at": "2026-12-25T09:00:43.879517+00:00",
       "title": "ask hn is leasing apple studio m5 ultra 256gb ram the best ai subscription",
       "url": "news.ycombinator.com/item?id=51039208"
+    },
+    "rss:https://news.ycombinator.com/item?id=51062875": {
+      "at": "2026-12-26T20:53:56.945980+00:00",
+      "title": "frontier ai arrives in laptop sized open models approximately 11 months later",
+      "url": "epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -14454,6 +14454,11 @@
       "at": "2026-12-25T23:59:34.221834+00:00",
       "title": "2026 was the year ai pace quitting became a thing",
       "url": "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    },
+    "rss:https://techcrunch.com/?p=3203703": {
+      "at": "2026-12-26T20:53:56.945935+00:00",
+      "title": "study finds ai chatbots abandon safe medical advice when users push back",
+      "url": "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -23790,11 +23795,6 @@
       "title": "looking for 1 teammate realpde competition neurips 2026 d",
       "url": "reddit.com/r/MachineLearning/comments/1vsjlzj/looking_for_1_teammate_realpde_competition"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vszsit": {
-      "at": "2026-08-20T11:16:15.525983+00:00",
-      "title": "same grpo recipe on three from scratch llms 353m 316m 672m gave three different outcomes with no clean relationship to scale p",
-      "url": "reddit.com/r/MachineLearning/comments/1vszsit/same_grpo_recipe_on_three_fromscratch_llms"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtdpve": {
       "at": "2026-08-20T11:16:15.526043+00:00",
       "title": "discussion thread for emnlp 2026 notifications results d",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-26T16:51:42.324513+00:00",
+  "updated_at": "2026-12-26T20:53:56.947585+00:00",
   "version": 2
 }
