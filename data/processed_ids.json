@@ -3340,11 +3340,6 @@
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
-    "rss:https://news.ycombinator.com/item?id=49371857": {
-      "at": "2026-08-20T11:16:15.525967+00:00",
-      "title": "don t paste the ai please",
-      "url": "dontpastetheai.com/"
-    },
     "rss:https://news.ycombinator.com/item?id=49375719": {
       "at": "2026-08-21T02:54:03.029077+00:00",
       "title": "anti ai fonts are useless and harmful",
@@ -7679,6 +7674,11 @@
       "at": "2026-12-25T17:45:26.538235+00:00",
       "title": "pelican brass band christmas carols",
       "url": "simonwillison.net/2026/Dec/25/pelican-brass-band"
+    },
+    "rss:https://simonwillison.net/2026/Dec/26/sholto-douglas/": {
+      "at": "2026-12-26T08:39:08.558536+00:00",
+      "title": "quoting sholto douglas anthropic",
+      "url": "simonwillison.net/2026/Dec/26/sholto-douglas"
     },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-25T23:59:34.224186+00:00",
+  "updated_at": "2026-12-26T08:39:08.560583+00:00",
   "version": 2
 }
