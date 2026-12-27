@@ -5490,6 +5490,16 @@
       "title": "ask hn how are you hoping to build a business in the ai era",
       "url": "news.ycombinator.com/item?id=51063812"
     },
+    "rss:https://news.ycombinator.com/item?id=51068225": {
+      "at": "2026-12-27T11:47:54.333545+00:00",
+      "title": "us bill would require identity checks to download certain ai models",
+      "url": "biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    },
+    "rss:https://news.ycombinator.com/item?id=51072023": {
+      "at": "2026-12-27T11:47:54.333601+00:00",
+      "title": "japan s word of the year is gyurareru a term for losing your job to ai",
+      "url": "nippon.com/en/articles/-/58275"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -9099,11 +9109,6 @@
       "at": "2026-08-20T23:15:04.808229+00:00",
       "title": "ok can we actually cool data centers with our pee",
       "url": "techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee"
-    },
-    "rss:https://techcrunch.com/?p=3154766": {
-      "at": "2026-08-20T14:24:46.225448+00:00",
-      "title": "meta ai s new mac app wants you to talk to your apps",
-      "url": "techcrunch.com/2026/08/20/meta-ais-new-mac-app-wants-you-to-talk-to-your-apps"
     },
     "rss:https://techcrunch.com/?p=3154850": {
       "at": "2026-08-25T17:21:53.012174+00:00",
@@ -15194,11 +15199,6 @@
       "at": "2026-08-20T17:18:50.768177+00:00",
       "title": "aurora 80k releases a modern tiny language model",
       "url": "reddit.com/r/LocalLLaMA/comments/1vth6n3/aurora80k_releases_a_modern_tiny_language_model"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vthcwk": {
-      "at": "2026-08-20T14:24:46.225497+00:00",
-      "title": "the boring way to run deepseek v4 flash 0731 130 150 tks 16x5060ti 16gb over 2 plx88096 switches",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vthcwk/the_boring_way_to_run_deepseek_v4_flash0731"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtoqr9": {
       "at": "2026-08-20T23:15:04.808219+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-27T02:34:30.033442+00:00",
+  "updated_at": "2026-12-27T11:47:54.335422+00:00",
   "version": 2
 }

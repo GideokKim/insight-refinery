@@ -1,5 +1,28 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-27T02:34:28.310051+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51068225",
+        "title": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "author": "rasengan0",
+        "published_at": "2026-12-26T23:38:35+00:00"
+      },
+      "insight": {
+        "title_ko": "미국 AI 모델 다운로드 신원확인 법안 발의",
+        "summary_ko": [
+          "미국에서 특정 AI 모델을 다운로드할 때 신원 확인을 의무화하는 법안이 추진되고 있습니다.",
+          "해당 규제가 통과될 경우 오픈소스 및 상용 AI 모델의 배포 방식에 큰 변화가 생길 수 있습니다.",
+          "AI 실무자와 개발자들은 향후 규제 동향과 법안의 구체적인 적용 범위를 면밀히 주시해야 합니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
