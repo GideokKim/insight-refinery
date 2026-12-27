@@ -5510,6 +5510,11 @@
       "title": "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023",
       "url": "epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
+    "rss:https://news.ycombinator.com/item?id=51077249": {
+      "at": "2026-12-27T23:53:42.604061+00:00",
+      "title": "ai debt insurance cost surges to record level",
+      "url": "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -9139,11 +9144,6 @@
       "at": "2026-08-25T17:21:53.012174+00:00",
       "title": "gamma acquires accel backed design startup lica",
       "url": "techcrunch.com/2026/08/25/gamma-acquires-accel-backed-design-startup-lica"
-    },
-    "rss:https://techcrunch.com/?p=3154855": {
-      "at": "2026-08-20T17:18:50.768147+00:00",
-      "title": "inertia enterprises finds a way to make its fusion fuel fast",
-      "url": "techcrunch.com/2026/08/20/inertia-enterprises-finds-a-way-to-make-its-fusion-fuel-fast"
     },
     "rss:https://techcrunch.com/?p=3154941": {
       "at": "2026-08-20T20:16:03.387804+00:00",
@@ -14495,6 +14495,16 @@
       "title": "asia pacific ends 2026 on high cyber alert",
       "url": "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
     },
+    "rss:https://techcrunch.com/?p=3203724": {
+      "at": "2026-12-27T23:53:42.604041+00:00",
+      "title": "google says it s adding guardrails to prevent gemini from weakening cryptography",
+      "url": "techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+    },
+    "rss:https://techcrunch.com/?p=3203733": {
+      "at": "2026-12-27T23:53:42.603951+00:00",
+      "title": "trump warns republicans that chip export bill would make attack on taiwan inevitable",
+      "url": "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15180,20 +15190,10 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt2cjy": {
-      "at": "2026-08-20T17:18:50.768166+00:00",
-      "title": "qwen 3 8 27b slopcodebench results",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vt2cjy/qwen_38_27b_slopcodebench_results"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtboss": {
       "at": "2026-08-20T17:18:50.768196+00:00",
       "title": "spider man brand new day does peter self host his ai spoilers",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtboss/spiderman_brand_new_day_does_peter_self_host_his"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtc4b4": {
-      "at": "2026-08-20T17:18:50.768156+00:00",
-      "title": "qwen 3 8 27b kv f16 vs q8_0 are not equivalents",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtc4b4/qwen_38_27b_kv_f16_vs_q8_0_are_not_equivalents"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vth6n3": {
       "at": "2026-08-20T17:18:50.768177+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-27T18:53:09.235170+00:00",
+  "updated_at": "2026-12-27T23:53:42.606126+00:00",
   "version": 2
 }
