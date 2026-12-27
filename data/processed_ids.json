@@ -1420,6 +1420,11 @@
       "title": "cellgemma predicting cell responses to help accelerate cancer research",
       "url": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
     },
+    "rss:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+      "at": "2026-12-27T18:53:09.232727+00:00",
+      "title": "dedicated cryptanalysis safeguards for gemini",
+      "url": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
     "rss:https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/": {
       "at": "2026-10-13T20:18:11.652261+00:00",
       "title": "developing gemini 4 argon responsibly and safely",
@@ -2569,11 +2574,6 @@
       "at": "2026-10-13T20:18:11.652140+00:00",
       "title": "run fast private agents on device with lfm2 5 24b a2b",
       "url": "huggingface.co/blog/LiquidAI/lfm25-24b-a2b"
-    },
-    "rss:https://huggingface.co/blog/LiquidAI/lfm25-dspark": {
-      "at": "2026-08-20T17:18:50.768043+00:00",
-      "title": "up to 3 2x faster inference with lfm2 5 dspark",
-      "url": "huggingface.co/blog/LiquidAI/lfm25-dspark"
     },
     "rss:https://huggingface.co/blog/LiquidAI/lfm3": {
       "at": "2026-10-27T21:20:39.162484+00:00",
@@ -5495,10 +5495,20 @@
       "title": "us bill would require identity checks to download certain ai models",
       "url": "biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
     },
+    "rss:https://news.ycombinator.com/item?id=51070459": {
+      "at": "2026-12-27T18:53:09.232834+00:00",
+      "title": "intel gpu d270 software ready for evolving ai models",
+      "url": "intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    },
     "rss:https://news.ycombinator.com/item?id=51072023": {
       "at": "2026-12-27T11:47:54.333601+00:00",
       "title": "japan s word of the year is gyurareru a term for losing your job to ai",
       "url": "nippon.com/en/articles/-/58275"
+    },
+    "rss:https://news.ycombinator.com/item?id=51073598": {
+      "at": "2026-12-27T18:53:09.232767+00:00",
+      "title": "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023",
+      "url": "epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -7700,6 +7710,21 @@
       "title": "quoting sholto douglas anthropic",
       "url": "simonwillison.net/2026/Dec/26/sholto-douglas"
     },
+    "rss:https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+      "at": "2026-12-27T18:53:09.232806+00:00",
+      "title": "endings and beginnings",
+      "url": "simonwillison.net/2026/Dec/27/endings-and-beginnings"
+    },
+    "rss:https://simonwillison.net/2026/Dec/27/git-repos-static/": {
+      "at": "2026-12-27T18:53:09.232851+00:00",
+      "title": "publishing git repos with a static site generator",
+      "url": "simonwillison.net/2026/Dec/27/git-repos-static"
+    },
+    "rss:https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+      "at": "2026-12-27T18:53:09.232819+00:00",
+      "title": "you can t force people to fix things an interview with colin percival",
+      "url": "simonwillison.net/2026/Dec/27/hn-51072289"
+    },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
       "title": "creating tables and data entry in datasette datasette advent day 3",
@@ -9115,20 +9140,10 @@
       "title": "gamma acquires accel backed design startup lica",
       "url": "techcrunch.com/2026/08/25/gamma-acquires-accel-backed-design-startup-lica"
     },
-    "rss:https://techcrunch.com/?p=3154851": {
-      "at": "2026-08-20T17:18:50.768112+00:00",
-      "title": "ramp launches its own ai model router called router",
-      "url": "techcrunch.com/2026/08/20/ramp-launches-its-own-ai-model-router-called-router"
-    },
     "rss:https://techcrunch.com/?p=3154855": {
       "at": "2026-08-20T17:18:50.768147+00:00",
       "title": "inertia enterprises finds a way to make its fusion fuel fast",
       "url": "techcrunch.com/2026/08/20/inertia-enterprises-finds-a-way-to-make-its-fusion-fuel-fast"
-    },
-    "rss:https://techcrunch.com/?p=3154881": {
-      "at": "2026-08-20T17:18:50.768129+00:00",
-      "title": "meta brings pocket an app that lets you vibe code and share games to us users",
-      "url": "techcrunch.com/2026/08/20/meta-brings-pocket-an-app-that-lets-you-vibe-code-and-share-games-to-us-users"
     },
     "rss:https://techcrunch.com/?p=3154941": {
       "at": "2026-08-20T20:16:03.387804+00:00",
@@ -14475,6 +14490,11 @@
       "title": "north korean crypto hacks are reportedly powered by ai and social engineering",
       "url": "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
     },
+    "rss:https://techcrunch.com/?p=3203711": {
+      "at": "2026-12-27T18:53:09.232791+00:00",
+      "title": "asia pacific ends 2026 on high cyber alert",
+      "url": "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15174,26 +15194,6 @@
       "at": "2026-08-20T17:18:50.768156+00:00",
       "title": "qwen 3 8 27b kv f16 vs q8_0 are not equivalents",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtc4b4/qwen_38_27b_kv_f16_vs_q8_0_are_not_equivalents"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtf7mi": {
-      "at": "2026-08-20T17:18:50.768087+00:00",
-      "title": "tinysearch v0 6 1 still a lightweight web research tool for local llms now with bring your own browser support",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtf7mi/tinysearch_v061_still_a_lightweight_web_research"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtfcpu": {
-      "at": "2026-08-20T14:24:46.225551+00:00",
-      "title": "new benchmark just dropped",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtfcpu/new_benchmark_just_dropped"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vth1c3": {
-      "at": "2026-08-20T14:24:46.225535+00:00",
-      "title": "i just built a mini kimi k3 from scratch under 250 already beats gpt 2 124m",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vth1c3/i_just_built_a_mini_kimik3_from_scratch_under_250"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vth4lo": {
-      "at": "2026-08-20T14:24:46.225519+00:00",
-      "title": "tencent begins testing its new flagship model hunyuan hy4",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vth4lo/tencent_begins_testing_its_new_flagship_model"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vth6n3": {
       "at": "2026-08-20T17:18:50.768177+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-27T11:47:54.335422+00:00",
+  "updated_at": "2026-12-27T18:53:09.235170+00:00",
   "version": 2
 }

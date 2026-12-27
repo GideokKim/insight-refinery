@@ -23,6 +23,50 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Google DeepMind",
+        "source_type": "rss",
+        "external_id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "author": null,
+        "published_at": "2026-12-27T14:50:31+00:00"
+      },
+      "insight": {
+        "title_ko": "Gemini 전용 암호 분석 안전장치 도입",
+        "summary_ko": [
+          "Google DeepMind가 Gemini 모델을 위한 전용 암호 분석 안전장치(cryptanalysis safeguards)를 발표했습니다.",
+          "이번 조치는 AI 모델이 악용될 수 있는 암호 분석 관련 위험을 선제적으로 예방하기 위해 마련되었습니다.",
+          "향후 AI 시스템의 보안성과 안전성을 강화하는 데 중요한 실무적 참고 자료가 될 것입니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51073598",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "author": "acossta",
+        "published_at": "2026-12-27T13:29:24+00:00"
+      },
+      "insight": {
+        "title_ko": "Nvidia의 EUV 노광 장비 점유율 급증",
+        "summary_ko": [
+          "Nvidia의 AI 칩이 전 세계 EUV 노광 장비 생산 용량에서 차지하는 비중이 크게 증가했습니다.",
+          "2023년 단 1%였던 EUV 장비 점유율이 6~9% 수준으로 급상승한 것으로 나타났습니다.",
+          "이는 AI 하드웨어 수요 폭증과 최첨단 반도체 공정 집중 현상을 보여주는 중요한 지표입니다."
+        ],
+        "category": "Infra",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
