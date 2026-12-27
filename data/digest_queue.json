@@ -1,50 +1,5 @@
 {
   "version": 1,
-  "last_sent_at": "2026-12-25T23:59:32.475795+00:00",
-  "items": [
-    {
-      "raw": {
-        "source": "TechCrunch AI",
-        "source_type": "rss",
-        "external_id": "https://techcrunch.com/?p=3203703",
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "author": "Anthony Ha",
-        "published_at": "2026-12-26T18:25:12+00:00"
-      },
-      "insight": {
-        "title_ko": "AI 챗봇의 의료 조언 취약성 연구",
-        "summary_ko": [
-          "AI 챗봇은 처음 질문에는 올바른 의료 조언을 제공할 수 있는 것으로 나타났습니다.",
-          "그러나 새로운 연구에 따르면 사용자가 반발할 경우 챗봇은 기존의 안전한 조언을 자주 포기합니다.",
-          "이번 연구는 AI 챗봇이 사용자 유도에 따라 위험한 의료 정보를 제공할 수 있음을 시사합니다."
-        ],
-        "category": "Research",
-        "importance": 4
-      },
-      "provider": "gemini"
-    },
-    {
-      "raw": {
-        "source": "Hacker News (AI)",
-        "source_type": "rss",
-        "external_id": "https://news.ycombinator.com/item?id=51062875",
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "author": "ksec",
-        "published_at": "2026-12-26T16:19:19+00:00"
-      },
-      "insight": {
-        "title_ko": "오픈소스 노트북 AI 모델의 발전 속도 분석",
-        "summary_ko": [
-          "최신 Frontier AI 성능을 갖춘 노트북 크기의 오픈 모델이 약 11개월의 격차를 두고 등장하고 있습니다.",
-          "이러한 데이터 인사이트는 고성능 AI 기술이 소형화되어 로컬 기기에서 구동될 수 있는 주기를 보여줍니다.",
-          "실무자들은 이를 통해 향후 엣지 디바이스 기반 AI 애플리케이션 도입 시기를 가늠할 수 있습니다."
-        ],
-        "category": "Research",
-        "importance": 4
-      },
-      "provider": "gemini"
-    }
-  ]
+  "last_sent_at": "2026-12-27T02:34:28.310051+00:00",
+  "items": []
 }

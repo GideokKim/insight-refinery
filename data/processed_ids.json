@@ -5485,6 +5485,11 @@
       "title": "frontier ai arrives in laptop sized open models approximately 11 months later",
       "url": "epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
+    "rss:https://news.ycombinator.com/item?id=51063812": {
+      "at": "2026-12-27T02:34:30.030873+00:00",
+      "title": "ask hn how are you hoping to build a business in the ai era",
+      "url": "news.ycombinator.com/item?id=51063812"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -14460,6 +14465,11 @@
       "title": "study finds ai chatbots abandon safe medical advice when users push back",
       "url": "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
     },
+    "rss:https://techcrunch.com/?p=3203707": {
+      "at": "2026-12-27T02:34:30.030847+00:00",
+      "title": "north korean crypto hacks are reportedly powered by ai and social engineering",
+      "url": "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15144,11 +15154,6 @@
       "at": "2026-08-31T21:43:04.495318+00:00",
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt0y1g": {
-      "at": "2026-08-20T11:16:15.526003+00:00",
-      "title": "anyone not on full auto when coding with local llms",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vt0y1g/anyone_not_on_full_auto_when_coding_with_local"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vt2cjy": {
       "at": "2026-08-20T17:18:50.768166+00:00",
@@ -23790,16 +23795,6 @@
       "title": "gemma on a printer",
       "url": "reddit.com/r/LocalLLaMA/comments/1xyjkts/gemma_on_a_printer"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vsjlzj": {
-      "at": "2026-08-20T11:16:15.526011+00:00",
-      "title": "looking for 1 teammate realpde competition neurips 2026 d",
-      "url": "reddit.com/r/MachineLearning/comments/1vsjlzj/looking_for_1_teammate_realpde_competition"
-    },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtdpve": {
-      "at": "2026-08-20T11:16:15.526043+00:00",
-      "title": "discussion thread for emnlp 2026 notifications results d",
-      "url": "reddit.com/r/MachineLearning/comments/1vtdpve/discussion_thread_for_emnlp_2026"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtgw1g": {
       "at": "2026-08-21T03:31:08.699972+00:00",
       "title": "ai generated code detection in ci cd looking for approaches and real world experience d",
@@ -24630,6 +24625,11 @@
       "title": "how y combinator reinvented itself for ai jared friedman forward deployed",
       "url": "latent.space/p/yc-ai"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a": {
+      "at": "2026-12-27T02:34:30.030770+00:00",
+      "title": "do ai models know when they re cheating daniel balsam goodfire cto",
+      "url": "latent.space/p/goodfire-2"
+    },
     "rss:urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89": {
       "at": "2026-12-25T00:17:43.578269+00:00",
       "title": "the death of human code review greptile ceo daksh gupta",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-26T20:53:56.947585+00:00",
+  "updated_at": "2026-12-27T02:34:30.033442+00:00",
   "version": 2
 }
