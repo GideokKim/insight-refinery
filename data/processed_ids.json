@@ -5510,10 +5510,20 @@
       "title": "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023",
       "url": "epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
+    "rss:https://news.ycombinator.com/item?id=51077159": {
+      "at": "2026-12-28T09:49:19.961114+00:00",
+      "title": "things ai won t do in 2027",
+      "url": "arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027"
+    },
     "rss:https://news.ycombinator.com/item?id=51077249": {
       "at": "2026-12-27T23:53:42.604061+00:00",
       "title": "ai debt insurance cost surges to record level",
       "url": "ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    "rss:https://news.ycombinator.com/item?id=51079804": {
+      "at": "2026-12-28T09:49:19.961159+00:00",
+      "title": "ai in 2050 three obsessions and a utopia",
+      "url": "royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -6854,11 +6864,6 @@
       "at": "2026-10-16T22:52:10.810100+00:00",
       "title": "stack overflow for agents triples signups with chatgpt plugin",
       "url": "openai.com/index/stack-overflow-chatgpt-plugin"
-    },
-    "rss:https://openai.com/index/stampli": {
-      "at": "2026-08-20T17:18:50.768188+00:00",
-      "title": "how chatgpt work helps stampli move ideas to market",
-      "url": "openai.com/index/stampli"
     },
     "rss:https://openai.com/index/step-toward-defining-the-standard-model": {
       "at": "2026-11-15T23:58:33.436439+00:00",
@@ -15194,11 +15199,6 @@
       "at": "2026-08-20T17:18:50.768196+00:00",
       "title": "spider man brand new day does peter self host his ai spoilers",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtboss/spiderman_brand_new_day_does_peter_self_host_his"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vth6n3": {
-      "at": "2026-08-20T17:18:50.768177+00:00",
-      "title": "aurora 80k releases a modern tiny language model",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vth6n3/aurora80k_releases_a_modern_tiny_language_model"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtoqr9": {
       "at": "2026-08-20T23:15:04.808219+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-27T23:53:42.606126+00:00",
+  "updated_at": "2026-12-28T09:49:19.963349+00:00",
   "version": 2
 }
