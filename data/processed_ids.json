@@ -1005,6 +1005,11 @@
       "title": "grok build coding agent leaks oodles of confidential info some belonging to spacexsi",
       "url": "arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi"
     },
+    "rss:https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": {
+      "at": "2026-12-28T21:30:20.401429+00:00",
+      "title": "2026 was the year that ai changed security forever",
+      "url": "arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever"
+    },
     "rss:https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": {
       "at": "2026-12-01T23:53:59.582126+00:00",
       "title": "forget the hyperbole here s what anthropic s encryption paper really means",
@@ -5525,6 +5530,16 @@
       "title": "ai in 2050 three obsessions and a utopia",
       "url": "royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia"
     },
+    "rss:https://news.ycombinator.com/item?id=51086663": {
+      "at": "2026-12-28T21:30:20.401450+00:00",
+      "title": "somebodygpt humans replace ai",
+      "url": "somebodygpt.com/"
+    },
+    "rss:https://news.ycombinator.com/item?id=51091536": {
+      "at": "2026-12-28T21:30:20.401381+00:00",
+      "title": "mistral ai discloses breach asks users to rotate credentials",
+      "url": "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -9150,16 +9165,6 @@
       "title": "gamma acquires accel backed design startup lica",
       "url": "techcrunch.com/2026/08/25/gamma-acquires-accel-backed-design-startup-lica"
     },
-    "rss:https://techcrunch.com/?p=3154941": {
-      "at": "2026-08-20T20:16:03.387804+00:00",
-      "title": "a third of web pages published since chatgpt s launch show signs of ai authorship study finds",
-      "url": "techcrunch.com/2026/08/20/a-third-of-webpages-published-since-chatgpts-launch-show-signs-of-ai-authorship-study-finds"
-    },
-    "rss:https://techcrunch.com/?p=3154952": {
-      "at": "2026-08-20T20:16:03.387829+00:00",
-      "title": "runlayer rippling drop lawsuits but the brouhaha is still a cautionary tale for founders",
-      "url": "techcrunch.com/2026/08/20/runlayer-rippling-drop-lawsuits-but-the-brouhaha-is-still-a-cautionary-tale-for-founders"
-    },
     "rss:https://techcrunch.com/?p=3154977": {
       "at": "2026-08-20T20:16:03.387875+00:00",
       "title": "grok keeps sending gibberish responses to users",
@@ -9179,11 +9184,6 @@
       "at": "2026-08-21T14:23:34.524078+00:00",
       "title": "starcloud raises 250 million for orbital data centers as launch options dry up",
       "url": "techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up"
-    },
-    "rss:https://techcrunch.com/?p=3155082": {
-      "at": "2026-08-20T20:16:03.387701+00:00",
-      "title": "google gives publishers a new way to fight ai driven traffic losses",
-      "url": "techcrunch.com/2026/08/20/google-gives-publishers-a-new-way-to-fight-ai-driven-traffic-losses"
     },
     "rss:https://techcrunch.com/?p=3155131": {
       "at": "2026-08-21T23:14:09.859723+00:00",
@@ -14420,6 +14420,11 @@
       "title": "openai is loosening restrictions on its models for cybersecurity pros",
       "url": "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros"
     },
+    "rss:https://techcrunch.com/?p=3202321": {
+      "at": "2026-12-28T21:30:20.401440+00:00",
+      "title": "when openai ships your roadmap 5 lessons for ai founders in 2027",
+      "url": "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
+    },
     "rss:https://techcrunch.com/?p=3202466": {
       "at": "2026-12-22T20:26:36.767395+00:00",
       "title": "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assistants are allowed",
@@ -15195,11 +15200,6 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtboss": {
-      "at": "2026-08-20T17:18:50.768196+00:00",
-      "title": "spider man brand new day does peter self host his ai spoilers",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtboss/spiderman_brand_new_day_does_peter_self_host_his"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtoqr9": {
       "at": "2026-08-20T23:15:04.808219+00:00",
       "title": "getting better at coding doesn t make a model better at everything else",
@@ -15209,11 +15209,6 @@
       "at": "2026-08-20T23:15:04.808248+00:00",
       "title": "qwenmix 3 7 kept seeing posts about qwen3 8 and 3 6 sharing the same structure so i had qwen3 8 combine them",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtozjq/qwenmix37_kept_seeing_posts_about_qwen38_and_36"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtpsqf": {
-      "at": "2026-08-20T20:16:03.387776+00:00",
-      "title": "ling 3 0 released all 6 base checkpoints 2 sizes 3 stages",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtpsqf/ling30_released_all_6_base_checkpoints_2_sizes_3"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtqd5d": {
       "at": "2026-08-21T14:23:34.524106+00:00",
@@ -24680,6 +24675,11 @@
       "title": "ainews live duplex ai from openai google and thinking machines under minimum wage plus atlassian ceo pod",
       "url": "latent.space/p/ainews-gpt-live-1-2"
     },
+    "rss:urn:latent-space:post:post_2eef7528-527b-4c65-893f-50a51194ec7c": {
+      "at": "2026-12-28T21:30:20.401416+00:00",
+      "title": "ai media in 2026 the rise of ai entertainment and interactive worlds",
+      "url": "latent.space/p/ai-media-2026"
+    },
     "rss:urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76": {
       "at": "2026-12-18T11:18:40.301351+00:00",
       "title": "ainews claude conjectures up to 100m to test hypotheses from 2 3 million ai generated leads",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-28T09:49:19.963349+00:00",
+  "updated_at": "2026-12-28T21:30:20.403605+00:00",
   "version": 2
 }
