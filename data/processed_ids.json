@@ -5495,6 +5495,11 @@
       "title": "ask hn how are you hoping to build a business in the ai era",
       "url": "news.ycombinator.com/item?id=51063812"
     },
+    "rss:https://news.ycombinator.com/item?id=51065739": {
+      "at": "2026-12-29T04:39:26.086653+00:00",
+      "title": "biology won t fall to ai the way math did",
+      "url": "bartkolendowski.com/writing/biology-is-not-math.html"
+    },
     "rss:https://news.ycombinator.com/item?id=51068225": {
       "at": "2026-12-27T11:47:54.333545+00:00",
       "title": "us bill would require identity checks to download certain ai models",
@@ -9169,11 +9174,6 @@
       "at": "2026-08-20T20:16:03.387875+00:00",
       "title": "grok keeps sending gibberish responses to users",
       "url": "techcrunch.com/2026/08/20/grok-keeps-sending-gibberish-responses-to-users"
-    },
-    "rss:https://techcrunch.com/?p=3155017": {
-      "at": "2026-08-20T20:16:03.387860+00:00",
-      "title": "linkdaze s smart calendar is built to run a household not just track a schedule",
-      "url": "techcrunch.com/2026/08/20/linkdazes-smart-calendar-is-built-to-run-a-household-not-just-track-a-schedule"
     },
     "rss:https://techcrunch.com/?p=3155023": {
       "at": "2026-08-22T20:10:21.608501+00:00",
@@ -14515,6 +14515,11 @@
       "title": "trump warns republicans that chip export bill would make attack on taiwan inevitable",
       "url": "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
     },
+    "rss:https://techcrunch.com/?p=3203814": {
+      "at": "2026-12-29T04:39:26.086577+00:00",
+      "title": "ai s gift to workers in 2027 could be more security holes to patch",
+      "url": "techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15219,11 +15224,6 @@
       "at": "2026-08-20T20:16:03.387904+00:00",
       "title": "ladies and gentlemen i present to you qwen3 8 27b 1bit brain damage quant",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtr3h0/ladies_and_gentlemen_i_present_to_you_qwen38_27b"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtrxeg": {
-      "at": "2026-08-20T20:16:03.387847+00:00",
-      "title": "unsloth dynamic 3 0 ggufs",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtrxeg/unsloth_dynamic_30_ggufs"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vttdss": {
       "at": "2026-08-20T23:15:04.808239+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-28T21:30:20.403605+00:00",
+  "updated_at": "2026-12-29T04:39:26.089229+00:00",
   "version": 2
 }
