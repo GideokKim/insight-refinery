@@ -5545,6 +5545,21 @@
       "title": "mistral ai discloses breach asks users to rotate credentials",
       "url": "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
     },
+    "rss:https://news.ycombinator.com/item?id=51098769": {
+      "at": "2026-12-29T13:31:48.456114+00:00",
+      "title": "every rogue ai incident was prompted to go rogue",
+      "url": "emeraldbook.org/news/dec-2526-2"
+    },
+    "rss:https://news.ycombinator.com/item?id=51099528": {
+      "at": "2026-12-29T13:31:48.456104+00:00",
+      "title": "ai is making everything sound the same",
+      "url": "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same"
+    },
+    "rss:https://news.ycombinator.com/item?id=51102198": {
+      "at": "2026-12-29T13:31:48.456091+00:00",
+      "title": "sony updates playstation privacy policy with ai rules users can t opt out of",
+      "url": "notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -6319,11 +6334,6 @@
       "at": "2026-08-25T20:15:22.693603+00:00",
       "title": "introducing the admin plugin for chatgpt work and codex",
       "url": "openai.com/index/introducing-admin-plugin"
-    },
-    "rss:https://openai.com/index/introducing-ai-futures": {
-      "at": "2026-08-20T20:16:03.387891+00:00",
-      "title": "introducing ai futures",
-      "url": "openai.com/index/introducing-ai-futures"
     },
     "rss:https://openai.com/index/introducing-businesses-chatgpt": {
       "at": "2026-11-11T00:42:10.804342+00:00",
@@ -9170,11 +9180,6 @@
       "title": "gamma acquires accel backed design startup lica",
       "url": "techcrunch.com/2026/08/25/gamma-acquires-accel-backed-design-startup-lica"
     },
-    "rss:https://techcrunch.com/?p=3154977": {
-      "at": "2026-08-20T20:16:03.387875+00:00",
-      "title": "grok keeps sending gibberish responses to users",
-      "url": "techcrunch.com/2026/08/20/grok-keeps-sending-gibberish-responses-to-users"
-    },
     "rss:https://techcrunch.com/?p=3155023": {
       "at": "2026-08-22T20:10:21.608501+00:00",
       "title": "inherent founded by deepmind alumni says its ai teammate just outperformed anthropic and openai at replicating research",
@@ -9189,11 +9194,6 @@
       "at": "2026-08-21T23:14:09.859723+00:00",
       "title": "anthropic s opus 4 6 is a smut machine",
       "url": "techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine"
-    },
-    "rss:https://techcrunch.com/?p=3155215": {
-      "at": "2026-08-20T23:15:04.808127+00:00",
-      "title": "openai is gaining on anthropic with business users new data indicates",
-      "url": "techcrunch.com/2026/08/20/openai-is-gaining-on-anthropic-with-business-users-new-data-indicates"
     },
     "rss:https://techcrunch.com/?p=3155224": {
       "at": "2026-08-20T23:15:04.808179+00:00",
@@ -15219,11 +15219,6 @@
       "at": "2026-08-21T14:23:34.524106+00:00",
       "title": "theres surely someone out there whose job is just pumping out low poly oneshot threejs assets",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtqd5d/theres_surely_someone_out_there_whose_job_is_just"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtr3h0": {
-      "at": "2026-08-20T20:16:03.387904+00:00",
-      "title": "ladies and gentlemen i present to you qwen3 8 27b 1bit brain damage quant",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtr3h0/ladies_and_gentlemen_i_present_to_you_qwen38_27b"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vttdss": {
       "at": "2026-08-20T23:15:04.808239+00:00",
@@ -24705,6 +24700,11 @@
       "title": "ainews the 100m market for your company s data",
       "url": "latent.space/p/ainews-openhands-micro1"
     },
+    "rss:urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea": {
+      "at": "2026-12-29T13:31:48.456049+00:00",
+      "title": "ainews declaude developer sentiment toward anthropic hits a new low as ant passes 2 trillion",
+      "url": "latent.space/p/ainews-declaude"
+    },
     "rss:urn:latent-space:post:post_46e4845e-1c40-414a-8538-c0bf636fb11a": {
       "at": "2026-10-23T18:22:51.539062+00:00",
       "title": "ai is getting good at math here s why",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-29T04:39:26.089229+00:00",
+  "updated_at": "2026-12-29T13:31:48.457946+00:00",
   "version": 2
 }

@@ -1,5 +1,28 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-29T04:39:24.450998+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "url": "https://latent.space/p/ainews-declaude/",
+        "author": "swyx .ai",
+        "published_at": "2026-12-29T06:27:20+00:00"
+      },
+      "insight": {
+        "title_ko": "Anthropic에 대한 개발자 반발과 #deClaude 운동",
+        "summary_ko": [
+          "Anthropic이 Claude Desktop을 통해 사용자 동의 없이 단말기 환경을 수집하는 테스트를 진행하여 개발자들의 큰 반발을 샀습니다.",
+          "Hacker News 등에서 구독 취소 가이드와 보안 우려 제기가 잇따르며 #deClaude라는 부정적 여론이 확산되었습니다.",
+          "Anthropic은 어뷰징 방지를 위한 소규모 테스트였다고 해명하고 데이터를 삭제하겠다고 밝혔습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
