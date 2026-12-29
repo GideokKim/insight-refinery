@@ -3345,11 +3345,6 @@
       "title": "anti ai fonts are useless and harmful",
       "url": "blog.yaros.ae/anti-ai-fonts-are-useless-and-harmful"
     },
-    "rss:https://news.ycombinator.com/item?id=49378768": {
-      "at": "2026-08-20T23:15:04.808200+00:00",
-      "title": "show hn huzzah a novel approach to coding with ai",
-      "url": "danielvaughn.dev/posts/huzzah"
-    },
     "rss:https://news.ycombinator.com/item?id=49382041": {
       "at": "2026-08-21T02:54:03.028987+00:00",
       "title": "copyright does not protect ai generated content in eu",
@@ -7765,6 +7760,11 @@
       "title": "you can t force people to fix things an interview with colin percival",
       "url": "simonwillison.net/2026/Dec/27/hn-51072289"
     },
+    "rss:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/": {
+      "at": "2026-12-29T21:12:54.542659+00:00",
+      "title": "datasette video advent calendar retrospective",
+      "url": "simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+    },
     "rss:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
       "at": "2026-12-04T03:12:55.040774+00:00",
       "title": "creating tables and data entry in datasette datasette advent day 3",
@@ -9125,6 +9125,11 @@
       "title": "quoting terence tao",
       "url": "simonwillison.net/2026/Sep/9/terence-tao"
     },
+    "rss:https://techcrunch.com/?p=2942343": {
+      "at": "2026-12-29T21:12:54.542713+00:00",
+      "title": "nvidia s biggest startup bets since 2023 from ai labs to robots",
+      "url": "techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+    },
     "rss:https://techcrunch.com/?p=2973217": {
       "at": "2026-09-07T22:23:57.634943+00:00",
       "title": "opaque recurrence and other ai terms that you should probably know",
@@ -9170,11 +9175,6 @@
       "title": "vocci s ring adds a new form factor to meeting note taking",
       "url": "techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking"
     },
-    "rss:https://techcrunch.com/?p=3154392": {
-      "at": "2026-08-20T23:15:04.808229+00:00",
-      "title": "ok can we actually cool data centers with our pee",
-      "url": "techcrunch.com/2026/08/20/ok-can-we-actually-cool-data-centers-with-our-pee"
-    },
     "rss:https://techcrunch.com/?p=3154850": {
       "at": "2026-08-25T17:21:53.012174+00:00",
       "title": "gamma acquires accel backed design startup lica",
@@ -9194,11 +9194,6 @@
       "at": "2026-08-21T23:14:09.859723+00:00",
       "title": "anthropic s opus 4 6 is a smut machine",
       "url": "techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine"
-    },
-    "rss:https://techcrunch.com/?p=3155224": {
-      "at": "2026-08-20T23:15:04.808179+00:00",
-      "title": "chatgpt can now send texts for you with new apple messages plug in",
-      "url": "techcrunch.com/2026/08/20/chatgpt-can-now-send-texts-for-you-with-new-apple-messages-plugin"
     },
     "rss:https://techcrunch.com/?p=3155270": {
       "at": "2026-08-21T02:54:03.029033+00:00",
@@ -14425,6 +14420,11 @@
       "title": "when openai ships your roadmap 5 lessons for ai founders in 2027",
       "url": "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
     },
+    "rss:https://techcrunch.com/?p=3202350": {
+      "at": "2026-12-29T21:12:54.542700+00:00",
+      "title": "xpeng ceo says humanoid robots could become more profitable than its cars",
+      "url": "techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars"
+    },
     "rss:https://techcrunch.com/?p=3202466": {
       "at": "2026-12-22T20:26:36.767395+00:00",
       "title": "indian nonprofit asks competition regulator to block muse on whatsapp unless rival ai assistants are allowed",
@@ -14449,6 +14449,11 @@
       "at": "2026-12-23T03:20:12.094850+00:00",
       "title": "friend s ai pendant now does errands for a whopping 999 a month",
       "url": "techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
+    },
+    "rss:https://techcrunch.com/?p=3202869": {
+      "at": "2026-12-29T21:12:54.542731+00:00",
+      "title": "ai will get cheaper to use and pricier to build in 2027",
+      "url": "techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
     },
     "rss:https://techcrunch.com/?p=3203041": {
       "at": "2026-12-24T17:44:28.854155+00:00",
@@ -15204,11 +15209,6 @@
       "at": "2026-08-31T21:43:04.495318+00:00",
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtoqr9": {
-      "at": "2026-08-20T23:15:04.808219+00:00",
-      "title": "getting better at coding doesn t make a model better at everything else",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtoqr9/getting_better_at_coding_doesnt_make_a_model"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtozjq": {
       "at": "2026-08-20T23:15:04.808248+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-29T13:31:48.457946+00:00",
+  "updated_at": "2026-12-29T21:12:54.545015+00:00",
   "version": 2
 }
