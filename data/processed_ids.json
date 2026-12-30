@@ -3345,11 +3345,6 @@
       "title": "anti ai fonts are useless and harmful",
       "url": "blog.yaros.ae/anti-ai-fonts-are-useless-and-harmful"
     },
-    "rss:https://news.ycombinator.com/item?id=49382041": {
-      "at": "2026-08-21T02:54:03.028987+00:00",
-      "title": "copyright does not protect ai generated content in eu",
-      "url": "mathstodon.xyz/@maxpool/117128107757895678"
-    },
     "rss:https://news.ycombinator.com/item?id=49383026": {
       "at": "2026-08-21T05:22:34.128001+00:00",
       "title": "ai companies destroy physical books let s scan rare books before it s too late",
@@ -7780,6 +7775,16 @@
       "title": "quoting matthew prince",
       "url": "simonwillison.net/2026/Dec/3/matthew-prince"
     },
+    "rss:https://simonwillison.net/2026/Dec/30/amos-wenger/": {
+      "at": "2026-12-30T03:31:29.055829+00:00",
+      "title": "quoting amos wenger",
+      "url": "simonwillison.net/2026/Dec/30/amos-wenger"
+    },
+    "rss:https://simonwillison.net/2026/Dec/30/jarvis/": {
+      "at": "2026-12-30T03:31:29.055762+00:00",
+      "title": "jarvis",
+      "url": "simonwillison.net/2026/Dec/30/jarvis"
+    },
     "rss:https://simonwillison.net/2026/Dec/4/datasette-lite/": {
       "at": "2026-12-05T04:22:52.951531+00:00",
       "title": "datasette in webassembly using datasette lite datasette advent day 4",
@@ -9194,11 +9199,6 @@
       "at": "2026-08-21T23:14:09.859723+00:00",
       "title": "anthropic s opus 4 6 is a smut machine",
       "url": "techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine"
-    },
-    "rss:https://techcrunch.com/?p=3155270": {
-      "at": "2026-08-21T02:54:03.029033+00:00",
-      "title": "ai data startup micro1 reaches 500m gross run rate amid ai training boom",
-      "url": "techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom"
     },
     "rss:https://techcrunch.com/?p=3155284": {
       "at": "2026-08-21T20:12:48.536064+00:00",
@@ -14490,6 +14490,11 @@
       "title": "in defense of openai s anti capitalist poet ai agents",
       "url": "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
     },
+    "rss:https://techcrunch.com/?p=3203609": {
+      "at": "2026-12-30T03:31:29.055854+00:00",
+      "title": "we dug we pestered we published our favorite scoops of 2026",
+      "url": "techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
+    },
     "rss:https://techcrunch.com/?p=3203654": {
       "at": "2026-12-25T23:59:34.221834+00:00",
       "title": "2026 was the year ai pace quitting became a thing",
@@ -14524,6 +14529,11 @@
       "at": "2026-12-29T04:39:26.086577+00:00",
       "title": "ai s gift to workers in 2027 could be more security holes to patch",
       "url": "techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+    },
+    "rss:https://techcrunch.com/?p=3203884": {
+      "at": "2026-12-30T03:31:29.055840+00:00",
+      "title": "meta has been selling a sunny story about ai but in private its chief ai officer painted a different picture",
+      "url": "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
     },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
@@ -15210,30 +15220,15 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtozjq": {
-      "at": "2026-08-20T23:15:04.808248+00:00",
-      "title": "qwenmix 3 7 kept seeing posts about qwen3 8 and 3 6 sharing the same structure so i had qwen3 8 combine them",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtozjq/qwenmix37_kept_seeing_posts_about_qwen38_and_36"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtqd5d": {
       "at": "2026-08-21T14:23:34.524106+00:00",
       "title": "theres surely someone out there whose job is just pumping out low poly oneshot threejs assets",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtqd5d/theres_surely_someone_out_there_whose_job_is_just"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vttdss": {
-      "at": "2026-08-20T23:15:04.808239+00:00",
-      "title": "any speculation on whether or not google will announce a new gemma model at the gemma sf celebration tonight",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vttdss/any_speculation_on_whether_or_not_google_will"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vttie3": {
       "at": "2026-08-21T14:23:34.524058+00:00",
       "title": "nvidia dropped an nvidia hosted cuda mcp for ai assisted cuda operations such as searching official up to date documentation writing optimized gpu code and analyzing performance data",
       "url": "reddit.com/r/LocalLLaMA/comments/1vttie3/nvidia_dropped_an_nvidiahosted_cuda_mcp_for"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtu555": {
-      "at": "2026-08-21T02:54:03.029050+00:00",
-      "title": "if you are wondering why ornith 1 5 35b a3b with mtp is so slow this is why",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtu555/if_you_are_wondering_why_ornith_15_35b_a3b_with"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtz1o1": {
       "at": "2026-08-21T02:54:03.029091+00:00",
@@ -24625,6 +24620,11 @@
       "title": "the death of human code review greptile ceo daksh gupta",
       "url": "latent.space/p/greptile"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91": {
+      "at": "2026-12-30T03:31:29.055810+00:00",
+      "title": "the future of computing is a conversation kwindla hultman kramer deepgram",
+      "url": "latent.space/p/dailygram"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-29T21:12:54.545015+00:00",
+  "updated_at": "2026-12-30T03:31:29.058383+00:00",
   "version": 2
 }
