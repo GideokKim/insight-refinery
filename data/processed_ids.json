@@ -3340,11 +3340,6 @@
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
-    "rss:https://news.ycombinator.com/item?id=49375719": {
-      "at": "2026-08-21T02:54:03.029077+00:00",
-      "title": "anti ai fonts are useless and harmful",
-      "url": "blog.yaros.ae/anti-ai-fonts-are-useless-and-harmful"
-    },
     "rss:https://news.ycombinator.com/item?id=49383026": {
       "at": "2026-08-21T05:22:34.128001+00:00",
       "title": "ai companies destroy physical books let s scan rare books before it s too late",
@@ -5544,6 +5539,11 @@
       "at": "2026-12-29T13:31:48.456104+00:00",
       "title": "ai is making everything sound the same",
       "url": "thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same"
+    },
+    "rss:https://news.ycombinator.com/item?id=51102137": {
+      "at": "2026-12-30T12:50:40.498032+00:00",
+      "title": "show hn trapman endless honeypot maze for ai attack agents like artex",
+      "url": "github.com/colombo-77/trapman"
     },
     "rss:https://news.ycombinator.com/item?id=51102198": {
       "at": "2026-12-29T13:31:48.456091+00:00",
@@ -7779,6 +7779,11 @@
       "at": "2026-12-30T03:31:29.055829+00:00",
       "title": "quoting amos wenger",
       "url": "simonwillison.net/2026/Dec/30/amos-wenger"
+    },
+    "rss:https://simonwillison.net/2026/Dec/30/helen-toner/": {
+      "at": "2026-12-30T12:50:40.497969+00:00",
+      "title": "quoting helen toner",
+      "url": "simonwillison.net/2026/Dec/30/helen-toner"
     },
     "rss:https://simonwillison.net/2026/Dec/30/jarvis/": {
       "at": "2026-12-30T03:31:29.055762+00:00",
@@ -15229,11 +15234,6 @@
       "at": "2026-08-21T14:23:34.524058+00:00",
       "title": "nvidia dropped an nvidia hosted cuda mcp for ai assisted cuda operations such as searching official up to date documentation writing optimized gpu code and analyzing performance data",
       "url": "reddit.com/r/LocalLLaMA/comments/1vttie3/nvidia_dropped_an_nvidiahosted_cuda_mcp_for"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtz1o1": {
-      "at": "2026-08-21T02:54:03.029091+00:00",
-      "title": "gonna be huge for us open source",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtz1o1/gonna_be_huge_for_us_open_source"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu0u2v": {
       "at": "2026-08-21T03:31:08.699958+00:00",
@@ -23795,11 +23795,6 @@
       "title": "mapping intrinsic rank and informational gravity in complex tabular data i developed a non parametric model agnostic information theoretic diagnostic to bypass the limits of linear rank and euclidean baselines r",
       "url": "reddit.com/r/MachineLearning/comments/1vtjotb/mapping_intrinsic_rank_and_informational_gravity"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtrdem": {
-      "at": "2026-08-21T03:31:08.699846+00:00",
-      "title": "is kv cache in a high dimensional vector space d",
-      "url": "reddit.com/r/MachineLearning/comments/1vtrdem/is_kv_cache_in_a_high_dimensional_vector_space_d"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vu8zag": {
       "at": "2026-08-21T23:14:09.859889+00:00",
       "title": "emnlp 2026 findings worth attending in person d",
@@ -24665,6 +24660,11 @@
       "title": "ainews gemini 4 carbon tops leaderboards launches for cyber defenders",
       "url": "latent.space/p/ainews-gemini-4-carbon"
     },
+    "rss:urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8": {
+      "at": "2026-12-30T12:50:40.498007+00:00",
+      "title": "ainews ai engineer europe the major themes of 2027",
+      "url": "latent.space/p/ainews-gemini-4-breach"
+    },
     "rss:urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9": {
       "at": "2026-12-19T07:54:38.730590+00:00",
       "title": "ainews live duplex ai from openai google and thinking machines under minimum wage plus atlassian ceo pod",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-30T03:31:29.058383+00:00",
+  "updated_at": "2026-12-30T12:50:40.500289+00:00",
   "version": 2
 }
