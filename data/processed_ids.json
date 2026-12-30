@@ -5530,6 +5530,11 @@
       "title": "mistral ai discloses breach asks users to rotate credentials",
       "url": "bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
     },
+    "rss:https://news.ycombinator.com/item?id=51096430": {
+      "at": "2026-12-30T20:46:48.499323+00:00",
+      "title": "american companies must protect open weight ai from regulatory capture",
+      "url": "fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act"
+    },
     "rss:https://news.ycombinator.com/item?id=51098769": {
       "at": "2026-12-29T13:31:48.456114+00:00",
       "title": "every rogue ai incident was prompted to go rogue",
@@ -5549,6 +5554,16 @@
       "at": "2026-12-29T13:31:48.456091+00:00",
       "title": "sony updates playstation privacy policy with ai rules users can t opt out of",
       "url": "notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=51113632": {
+      "at": "2026-12-30T20:46:48.499335+00:00",
+      "title": "ai artist crash spotify biggest ai acts lost 68 of their listeners in 6 months",
+      "url": "soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    "rss:https://news.ycombinator.com/item?id=51121955": {
+      "at": "2026-12-30T20:46:48.499293+00:00",
+      "title": "spacex covertly used anthropic ai to train grok",
+      "url": "nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -9149,6 +9164,11 @@
       "at": "2026-10-25T17:39:43.496083+00:00",
       "title": "the hottest ai wearables and gadgets you should know about",
       "url": "techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about"
+    },
+    "rss:https://techcrunch.com/?p=3134048": {
+      "at": "2026-12-30T20:46:48.499345+00:00",
+      "title": "how to get the ai pop ups in your google docs to go away",
+      "url": "techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs"
     },
     "rss:https://techcrunch.com/?p=3137969": {
       "at": "2026-09-03T00:47:52.878208+00:00",
@@ -15234,11 +15254,6 @@
       "at": "2026-08-21T14:23:34.524058+00:00",
       "title": "nvidia dropped an nvidia hosted cuda mcp for ai assisted cuda operations such as searching official up to date documentation writing optimized gpu code and analyzing performance data",
       "url": "reddit.com/r/LocalLLaMA/comments/1vttie3/nvidia_dropped_an_nvidiahosted_cuda_mcp_for"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu0u2v": {
-      "at": "2026-08-21T03:31:08.699958+00:00",
-      "title": "qwen 3 8 27b pi agent vs opencode",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu0u2v/qwen_38_27b_pi_agent_vs_opencode"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu1e3u": {
       "at": "2026-08-21T05:22:34.128054+00:00",
@@ -23780,21 +23795,6 @@
       "title": "gemma on a printer",
       "url": "reddit.com/r/LocalLLaMA/comments/1xyjkts/gemma_on_a_printer"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtgw1g": {
-      "at": "2026-08-21T03:31:08.699972+00:00",
-      "title": "ai generated code detection in ci cd looking for approaches and real world experience d",
-      "url": "reddit.com/r/MachineLearning/comments/1vtgw1g/aigenerated_code_detection_in_cicd_looking_for"
-    },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vth6d9": {
-      "at": "2026-08-21T03:31:08.699989+00:00",
-      "title": "resizing images from flutter camera stream for tflite modle p",
-      "url": "reddit.com/r/MachineLearning/comments/1vth6d9/resizing_images_from_flutter_camera_stream_for"
-    },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vtjotb": {
-      "at": "2026-08-21T03:31:08.699926+00:00",
-      "title": "mapping intrinsic rank and informational gravity in complex tabular data i developed a non parametric model agnostic information theoretic diagnostic to bypass the limits of linear rank and euclidean baselines r",
-      "url": "reddit.com/r/MachineLearning/comments/1vtjotb/mapping_intrinsic_rank_and_informational_gravity"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vu8zag": {
       "at": "2026-08-21T23:14:09.859889+00:00",
       "title": "emnlp 2026 findings worth attending in person d",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-30T12:50:40.500289+00:00",
+  "updated_at": "2026-12-30T20:46:48.501396+00:00",
   "version": 2
 }

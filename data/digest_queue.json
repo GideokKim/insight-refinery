@@ -67,6 +67,50 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51121955",
+        "title": "SpaceX covertly used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "author": "mraniki",
+        "published_at": "2026-12-30T18:09:34+00:00"
+      },
+      "insight": {
+        "title_ko": "SpaceX의 Anthropic AI 무단 사용 논란",
+        "summary_ko": [
+          "SpaceX가 Anthropic의 AI를 비밀리에 사용하여 Grok을 훈련했다는 보도가 나왔습니다.",
+          "이 사건은 AI 업계 내에서 경쟁사 모델의 무단 활용과 데이터 수집 관행에 대한 논란을 불러일으키고 있습니다.",
+          "해당 이슈는 AI 모델 학습에 사용되는 데이터의 출처와 라이선스 규정에 대한 실무적 경각심을 높입니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51096430",
+        "title": "American companies must protect 'open-weight' AI from regulatory capture",
+        "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+        "author": "ibash",
+        "published_at": "2026-12-28T23:38:45+00:00"
+      },
+      "insight": {
+        "title_ko": "미국 기업의 오픈웨이트 AI 규제 포획 방어 필요성",
+        "summary_ko": [
+          "미국 기업들이 오픈웨이트 AI를 규제 포획으로부터 보호해야 한다는 주장이 제기되었습니다.",
+          "관련 법안인 TRACE Act와 Safe AI Act 등이 오픈웨이트 AI 생태계에 미칠 영향이 주목받고 있습니다.",
+          "이 논의는 향후 AI 규제 방향성과 오픈소스 및 오픈웨이트 기술의 발전 실무에 큰 영향을 미칩니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
