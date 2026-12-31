@@ -2645,6 +2645,11 @@
       "title": "how to build and maintain an agentic evaluation",
       "url": "huggingface.co/blog/agentic-evals"
     },
+    "rss:https://huggingface.co/blog/agentic-resource-discovery": {
+      "at": "2026-12-31T20:55:48.719065+00:00",
+      "title": "agentic resource discovery 1 0 and banyan connecting agents to the world s open data",
+      "url": "huggingface.co/blog/agentic-resource-discovery"
+    },
     "rss:https://huggingface.co/blog/allenai/astabrief": {
       "at": "2026-10-02T16:40:02.383141+00:00",
       "title": "open sourcing astabrief the fast report generation model in asta",
@@ -2774,11 +2779,6 @@
       "at": "2026-10-20T13:35:40.766668+00:00",
       "title": "anylanguagemodel 1 0 one year of local models on apple platforms",
       "url": "huggingface.co/blog/anylanguagemodel-1-0"
-    },
-    "rss:https://huggingface.co/blog/asr-benchmark-optimization": {
-      "at": "2026-08-21T14:23:34.524095+00:00",
-      "title": "measuring benchmark optimization in speech recognition",
-      "url": "huggingface.co/blog/asr-benchmark-optimization"
     },
     "rss:https://huggingface.co/blog/asyncgrpo-lora-hfjobs": {
       "at": "2026-09-14T15:06:56.951566+00:00",
@@ -5549,6 +5549,11 @@
       "at": "2026-12-29T13:31:48.456091+00:00",
       "title": "sony updates playstation privacy policy with ai rules users can t opt out of",
       "url": "notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=51103500": {
+      "at": "2026-12-31T20:55:48.719164+00:00",
+      "title": "researcher used an iphone camera and ai to reconstruct sound from a vinyl record",
+      "url": "petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record"
     },
     "rss:https://news.ycombinator.com/item?id=51113632": {
       "at": "2026-12-30T20:46:48.499335+00:00",
@@ -9224,11 +9229,6 @@
       "at": "2026-08-22T20:10:21.608501+00:00",
       "title": "inherent founded by deepmind alumni says its ai teammate just outperformed anthropic and openai at replicating research",
       "url": "techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research"
-    },
-    "rss:https://techcrunch.com/?p=3155064": {
-      "at": "2026-08-21T14:23:34.524078+00:00",
-      "title": "starcloud raises 250 million for orbital data centers as launch options dry up",
-      "url": "techcrunch.com/2026/08/21/starcloud-raises-200-million-for-orbital-data-centers-as-launch-options-dry-up"
     },
     "rss:https://techcrunch.com/?p=3155131": {
       "at": "2026-08-21T23:14:09.859723+00:00",
@@ -14570,6 +14570,11 @@
       "title": "meta has been selling a sunny story about ai but in private its chief ai officer painted a different picture",
       "url": "techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
     },
+    "rss:https://techcrunch.com/?p=3203975": {
+      "at": "2026-12-31T20:55:48.719146+00:00",
+      "title": "ai is coming up with math that even experts find strange",
+      "url": "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
       "at": "2026-08-21T17:19:01.959746+00:00",
       "title": "the doj is investigating a16z what does this mean for venture capital",
@@ -15259,11 +15264,6 @@
       "at": "2026-08-21T14:23:34.524106+00:00",
       "title": "theres surely someone out there whose job is just pumping out low poly oneshot threejs assets",
       "url": "reddit.com/r/LocalLLaMA/comments/1vtqd5d/theres_surely_someone_out_there_whose_job_is_just"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vttie3": {
-      "at": "2026-08-21T14:23:34.524058+00:00",
-      "title": "nvidia dropped an nvidia hosted cuda mcp for ai assisted cuda operations such as searching official up to date documentation writing optimized gpu code and analyzing performance data",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vttie3/nvidia_dropped_an_nvidiahosted_cuda_mcp_for"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu620d": {
       "at": "2026-08-21T20:12:48.536185+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-31T13:06:25.296803+00:00",
+  "updated_at": "2026-12-31T20:55:48.723867+00:00",
   "version": 2
 }

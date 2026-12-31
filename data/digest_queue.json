@@ -45,6 +45,28 @@
         "importance": 4
       },
       "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Hugging Face Blog",
+        "source_type": "rss",
+        "external_id": "https://huggingface.co/blog/agentic-resource-discovery",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "author": null,
+        "published_at": "2026-12-30T00:00:00+00:00"
+      },
+      "insight": {
+        "title_ko": "Agentic Resource Discovery 1.0과 Banyan 공개",
+        "summary_ko": [
+          "Hugging Face 블로그를 통해 AI 에이전트와 오픈 데이터를 연결하는 기술이 공개되었습니다.",
+          "이번에 발표된 Agentic Resource Discovery 1.0과 Banyan은 에이전트가 외부의 다양한 데이터에 접근하는 방식을 개선합니다.",
+          "이 도구들은 에이전트 기반 시스템의 활용 범위를 넓히고 실무 데이터 연동을 강화하는 데 기여합니다."
+        ],
+        "category": "Product",
+        "importance": 4
+      },
+      "provider": "gemini"
     }
   ]
 }
