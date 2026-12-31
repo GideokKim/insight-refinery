@@ -3340,11 +3340,6 @@
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
-    "rss:https://news.ycombinator.com/item?id=49383026": {
-      "at": "2026-08-21T05:22:34.128001+00:00",
-      "title": "ai companies destroy physical books let s scan rare books before it s too late",
-      "url": "annas-archive.gl/blog/physical-destruction.html"
-    },
     "rss:https://news.ycombinator.com/item?id=49386699": {
       "at": "2026-08-21T17:19:01.959797+00:00",
       "title": "i m becoming ai blind",
@@ -5564,6 +5559,11 @@
       "at": "2026-12-30T20:46:48.499293+00:00",
       "title": "spacex covertly used anthropic ai to train grok",
       "url": "nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    "rss:https://news.ycombinator.com/item?id=51123733": {
+      "at": "2026-12-31T03:42:32.116448+00:00",
+      "title": "nobody asked for this ai future",
+      "url": "natesilver.net/p/nobody-asked-for-this-ai-future"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -15255,11 +15255,6 @@
       "title": "nvidia dropped an nvidia hosted cuda mcp for ai assisted cuda operations such as searching official up to date documentation writing optimized gpu code and analyzing performance data",
       "url": "reddit.com/r/LocalLLaMA/comments/1vttie3/nvidia_dropped_an_nvidiahosted_cuda_mcp_for"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu1e3u": {
-      "at": "2026-08-21T05:22:34.128054+00:00",
-      "title": "i did it i m free it s been 7 hours since i used claudecode",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu1e3u/i_did_it_im_free_its_been_7_hours_since_i_used"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu620d": {
       "at": "2026-08-21T20:12:48.536185+00:00",
       "title": "new stealth model ox alpha look like glm or mimo new model",
@@ -24810,6 +24805,11 @@
       "title": "how canva competes in the ai era models evals mcp",
       "url": "latent.space/p/canva"
     },
+    "rss:urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a": {
+      "at": "2026-12-31T03:42:32.116384+00:00",
+      "title": "how ai agents are transforming healthcare dhruv parthasarathy commure",
+      "url": "latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure"
+    },
     "rss:urn:latent-space:post:post_7c4df2dc-89b9-4ffa-a212-174cf579b0ee": {
       "at": "2026-11-09T23:27:26.712506+00:00",
       "title": "what frontier labs buy a data deep dive with handshake ai garrett lord team",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-30T20:46:48.501396+00:00",
+  "updated_at": "2026-12-31T03:42:32.119453+00:00",
   "version": 2
 }
