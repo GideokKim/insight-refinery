@@ -1,5 +1,50 @@
 {
   "version": 1,
   "last_sent_at": "2026-12-31T03:42:30.690602+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51129875",
+        "title": "California outlaws free AI tools that won't tag your pictures",
+        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "author": "Brajeshwar",
+        "published_at": "2026-12-31T08:00:01+00:00"
+      },
+      "insight": {
+        "title_ko": "캘리포니아, 이미지 태깅 없는 AI 도구 금지",
+        "summary_ko": [
+          "캘리포니아주에서 생성형 이미지에 태깅을 지원하지 않는 무료 AI 도구의 사용을 금지하는 법안이 제기되었습니다.",
+          "이 규제는 AI로 생성된 이미지의 출처를 명확히 밝히고 허위 정보 확산을 방지하기 위한 목적으로 시행됩니다.",
+          "관련 AI 툴 개발사와 실무자들은 규정 준수를 위한 이미지 워터마킹 및 메타데이터 태깅 도입을 검토해야 합니다."
+        ],
+        "category": "Policy",
+        "importance": 4
+      },
+      "provider": "gemini"
+    },
+    {
+      "raw": {
+        "source": "Latent Space",
+        "source_type": "rss",
+        "external_id": "urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
+        "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+        "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+        "author": "swyx .ai",
+        "published_at": "2026-12-31T06:33:49+00:00"
+      },
+      "insight": {
+        "title_ko": "Alibaba Qwen 신규 모델 공개 및 Anthropic 논란",
+        "summary_ko": [
+          "Alibaba는 세계 최고 수준의 성능을 갖춘 Qwen Image 3.5와 Qwen Audio 4를 공개했으나 오픈 웨이트로는 배포하지 않았습니다.",
+          "Anthropic의 Claude Desktop에서 추가적인 기기 지문 수집 기능이 발견되었으며 기업용 ZDR 정책이 변경되어 개발자들의 반발을 사고 있습니다.",
+          "보안 및 프라이버시 문제와 과도한 프롬프트 거부 현상으로 인해 일부 엔지니어들은 자체 호스팅 모델이나 OpenAI 제품으로 마이그레이션을 검토하고 있습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }

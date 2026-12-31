@@ -5565,6 +5565,16 @@
       "title": "nobody asked for this ai future",
       "url": "natesilver.net/p/nobody-asked-for-this-ai-future"
     },
+    "rss:https://news.ycombinator.com/item?id=51129875": {
+      "at": "2026-12-31T13:06:25.294367+00:00",
+      "title": "california outlaws free ai tools that won t tag your pictures",
+      "url": "reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    },
+    "rss:https://news.ycombinator.com/item?id=51130327": {
+      "at": "2026-12-31T13:06:25.294435+00:00",
+      "title": "sri lankan academy trains hundreds to flood britain with ai generated hate",
+      "url": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -15260,11 +15270,6 @@
       "title": "new stealth model ox alpha look like glm or mimo new model",
       "url": "reddit.com/r/LocalLLaMA/comments/1vu620d/new_stealth_model_ox_alpha_look_like_glm_or_mimo"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu6lok": {
-      "at": "2026-08-21T08:25:19.853167+00:00",
-      "title": "ox alpha stealth model glm5 air mimo v3 or",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu6lok/ox_alpha_stealth_model_glm5_air_mimo_v3_or"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu7yce": {
       "at": "2026-08-21T20:12:48.536118+00:00",
       "title": "qwen3 8 27b at 262k context on a strix halo rtx 3090 ti 9 5 153 tok s and it beats a dual 3090 vllm box on humaneval",
@@ -15274,16 +15279,6 @@
       "at": "2026-08-21T20:12:48.536197+00:00",
       "title": "new stealth model on openrouter ox alph",
       "url": "reddit.com/r/LocalLLaMA/comments/1vu8n8i/new_stealth_model_on_openrouter_ox_alph"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vub9od": {
-      "at": "2026-08-21T14:23:34.524011+00:00",
-      "title": "fastest nvfp4 quant of qwen3 8 27b out there",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vub9od/fastest_nvfp4_quant_of_qwen38_27b_out_there"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vubb20": {
-      "at": "2026-08-21T11:15:47.336745+00:00",
-      "title": "deepseek v4 flash vision exp",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vubb20/deepseekv4flashvisionexp"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vubpn4": {
       "at": "2026-08-22T05:16:30.556530+00:00",
@@ -24650,6 +24645,11 @@
       "title": "ainews anthropic files for 2t ipo in 2 weeks 1400 growth rate 48 of revenue through cloud partners 85 margin 1b op profit in q2 134b cash in bank and 10b lifetime burn",
       "url": "latent.space/p/ainews-anthropic-s1"
     },
+    "rss:urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0": {
+      "at": "2026-12-31T13:06:25.294416+00:00",
+      "title": "ainews alibaba ships the 3 image model and the 1 tts model qwen image 3 5 and qwen audio 4 but no longer open",
+      "url": "latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo"
+    },
     "rss:urn:latent-space:post:post_211d308e-4494-4480-adc1-9d69c85efd19": {
       "at": "2026-10-29T08:28:54.599471+00:00",
       "title": "ainews gemini 4 carbon tops leaderboards launches for cyber defenders",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-31T03:42:32.119453+00:00",
+  "updated_at": "2026-12-31T13:06:25.296803+00:00",
   "version": 2
 }
