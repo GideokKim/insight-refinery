@@ -5590,6 +5590,21 @@
       "title": "ai isn t out of control its ceos are",
       "url": "broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
     },
+    "rss:https://news.ycombinator.com/item?id=51146328": {
+      "at": "2027-01-01T21:20:26.973286+00:00",
+      "title": "ask hn what career will you switch to when ai replaces developers",
+      "url": "news.ycombinator.com/item?id=51146328"
+    },
+    "rss:https://news.ycombinator.com/item?id=51147543": {
+      "at": "2027-01-01T21:20:26.973274+00:00",
+      "title": "silicon valley s obsession with ai looks a lot like religion 2024",
+      "url": "thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion"
+    },
+    "rss:https://news.ycombinator.com/item?id=51147905": {
+      "at": "2027-01-01T21:20:26.973262+00:00",
+      "title": "the frustrations of show hn in the ai age",
+      "url": "timjansen.id/p/feed/post/21"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -7239,11 +7254,6 @@
       "at": "2026-11-21T01:31:59.747680+00:00",
       "title": "how google duplex evolved to also call businesses for you in gemini",
       "url": "research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini"
-    },
-    "rss:https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place/": {
-      "at": "2026-08-21T20:12:48.536153+00:00",
-      "title": "how mobility gives language models a deeper understanding of place",
-      "url": "research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place"
     },
     "rss:https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/": {
       "at": "2026-12-04T03:12:55.040698+00:00",
@@ -9199,6 +9209,11 @@
       "at": "2026-10-25T17:39:43.496083+00:00",
       "title": "the hottest ai wearables and gadgets you should know about",
       "url": "techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about"
+    },
+    "rss:https://techcrunch.com/?p=3133770": {
+      "at": "2027-01-01T21:20:26.973217+00:00",
+      "title": "how to regain control of your feed if you re sticking with social media",
+      "url": "techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
     },
     "rss:https://techcrunch.com/?p=3134048": {
       "at": "2026-12-30T20:46:48.499345+00:00",
@@ -15275,11 +15290,6 @@
       "title": "new stealth model ox alpha look like glm or mimo new model",
       "url": "reddit.com/r/LocalLLaMA/comments/1vu620d/new_stealth_model_ox_alpha_look_like_glm_or_mimo"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu7yce": {
-      "at": "2026-08-21T20:12:48.536118+00:00",
-      "title": "qwen3 8 27b at 262k context on a strix halo rtx 3090 ti 9 5 153 tok s and it beats a dual 3090 vllm box on humaneval",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu7yce/qwen3827b_at_262k_context_on_a_strix_halo_rtx"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu8n8i": {
       "at": "2026-08-21T20:12:48.536197+00:00",
       "title": "new stealth model on openrouter ox alph",
@@ -15289,11 +15299,6 @@
       "at": "2026-08-22T05:16:30.556530+00:00",
       "title": "i got fed up with locked down autocomplete so i forked continue and stripped it down to just tab completion any model no subscription and no remote telemetry",
       "url": "reddit.com/r/LocalLLaMA/comments/1vubpn4/i_got_fed_up_with_lockeddown_autocomplete_so_i"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vuce59": {
-      "at": "2026-08-21T20:12:48.536168+00:00",
-      "title": "ornith 1 5 35b a3b ninfer 250 tok s 5 8k prefill 5090",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vuce59/ornith1535ba3bninfer_250_toks_58k_prefill_5090"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vuf4pb": {
       "at": "2026-08-22T11:10:21.448548+00:00",
@@ -15319,11 +15324,6 @@
       "at": "2026-08-22T14:10:47.643221+00:00",
       "title": "model add dots3 note by ngxson pull request 27060 ggml org llama cpp",
       "url": "reddit.com/r/LocalLLaMA/comments/1vunrrp/model_add_dots3note_by_ngxson_pull_request_27060"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vuotqr": {
-      "at": "2026-08-21T20:12:48.536139+00:00",
-      "title": "qwen3 8 27b q6 is a beast at agentic coding",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vuotqr/qwen3827b_q6_is_a_beast_at_agentic_coding"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vurjwc": {
       "at": "2026-08-22T20:10:21.608547+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2027-01-01T13:40:08.687644+00:00",
+  "updated_at": "2027-01-01T21:20:26.975234+00:00",
   "version": 2
 }
