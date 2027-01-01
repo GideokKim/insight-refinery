@@ -3340,20 +3340,10 @@
       "title": "import ai 484 semi autonomous ai research google s cell llm and a love letter for an ai",
       "url": "importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
-    "rss:https://news.ycombinator.com/item?id=49386699": {
-      "at": "2026-08-21T17:19:01.959797+00:00",
-      "title": "i m becoming ai blind",
-      "url": "cymerys.com/w/im-becoming-ai-blind"
-    },
     "rss:https://news.ycombinator.com/item?id=49387959": {
       "at": "2026-08-23T02:53:46.962940+00:00",
       "title": "how a texas student blew the whistle on a rogue ai hacking attempt",
       "url": "reuters.com/world/how-texas-student-blew-whistle-rogue-ai-hacking-attempt-2026-08-20"
-    },
-    "rss:https://news.ycombinator.com/item?id=49389565": {
-      "at": "2026-08-21T17:19:01.959704+00:00",
-      "title": "ai boosted homework scores by 18 then exam scores dropped 20 study shows",
-      "url": "canews24.online/?p=71"
     },
     "rss:https://news.ycombinator.com/item?id=49405657": {
       "at": "2026-08-24T20:16:52.945220+00:00",
@@ -5580,6 +5570,16 @@
       "title": "sri lankan academy trains hundreds to flood britain with ai generated hate",
       "url": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
     },
+    "rss:https://news.ycombinator.com/item?id=51139415": {
+      "at": "2027-01-01T03:49:02.505592+00:00",
+      "title": "honest errors or fraud ai audits of scientific papers raise host of questions",
+      "url": "science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    },
+    "rss:https://news.ycombinator.com/item?id=51141318": {
+      "at": "2027-01-01T03:49:02.505604+00:00",
+      "title": "ai isn t out of control its ceos are",
+      "url": "broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -7130,11 +7130,6 @@
       "title": "agile deliberation how ai helps humans define the gray areas",
       "url": "research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas"
     },
-    "rss:https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data/": {
-      "at": "2026-08-21T17:19:01.959766+00:00",
-      "title": "an ai tool for prioritizing candidate biomarkers from wearable sensor data",
-      "url": "research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data"
-    },
     "rss:https://research.google/blog/analyzing-technical-documents-with-deep-review/": {
       "at": "2026-10-14T18:40:13.644932+00:00",
       "title": "analyzing technical documents with deep review",
@@ -7819,6 +7814,16 @@
       "at": "2026-12-30T03:31:29.055762+00:00",
       "title": "jarvis",
       "url": "simonwillison.net/2026/Dec/30/jarvis"
+    },
+    "rss:https://simonwillison.net/2026/Dec/31/grok-5-river-1/": {
+      "at": "2027-01-01T03:49:02.505582+00:00",
+      "title": "grok 5 and river 1 base",
+      "url": "simonwillison.net/2026/Dec/31/grok-5-river-1"
+    },
+    "rss:https://simonwillison.net/2026/Dec/31/unkernel/": {
+      "at": "2027-01-01T03:49:02.505570+00:00",
+      "title": "unkernel",
+      "url": "simonwillison.net/2026/Dec/31/unkernel"
     },
     "rss:https://simonwillison.net/2026/Dec/4/datasette-lite/": {
       "at": "2026-12-05T04:22:52.951531+00:00",
@@ -9164,6 +9169,11 @@
       "at": "2026-09-09T00:48:36.623998+00:00",
       "title": "quoting terence tao",
       "url": "simonwillison.net/2026/Sep/9/terence-tao"
+    },
+    "rss:https://simonwillison.net/2027/Jan/1/ben-collins/": {
+      "at": "2027-01-01T03:49:02.505624+00:00",
+      "title": "quoting ben collins",
+      "url": "simonwillison.net/2027/Jan/1/ben-collins"
     },
     "rss:https://techcrunch.com/?p=2942343": {
       "at": "2026-12-29T21:12:54.542713+00:00",
@@ -14575,11 +14585,6 @@
       "title": "ai is coming up with math that even experts find strange",
       "url": "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
     },
-    "rss:https://techcrunch.com/?post_type=tc_podcast&p=3155475": {
-      "at": "2026-08-21T17:19:01.959746+00:00",
-      "title": "the doj is investigating a16z what does this mean for venture capital",
-      "url": "techcrunch.com/podcast/the-doj-is-investigating-a16z-what-does-this-mean-for-venture-capital"
-    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3160051": {
       "at": "2026-09-02T17:30:27.096443+00:00",
       "title": "we re dangerously close to dead internet theory says pangram s ceo",
@@ -15260,11 +15265,6 @@
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vtqd5d": {
-      "at": "2026-08-21T14:23:34.524106+00:00",
-      "title": "theres surely someone out there whose job is just pumping out low poly oneshot threejs assets",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vtqd5d/theres_surely_someone_out_there_whose_job_is_just"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu620d": {
       "at": "2026-08-21T20:12:48.536185+00:00",
       "title": "new stealth model ox alpha look like glm or mimo new model",
@@ -15295,20 +15295,10 @@
       "title": "buying a v100 older nvidia gpu run this to check for older memory issues",
       "url": "reddit.com/r/LocalLLaMA/comments/1vuf4pb/buying_a_v100older_nvidia_gpu_run_this_to_check"
     },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vugryn": {
-      "at": "2026-08-21T17:19:01.959781+00:00",
-      "title": "qwen 3 8 27b is strong even at q3_xxs",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vugryn/qwen_38_27b_is_strong_even_at_q3_xxs"
-    },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vugyfe": {
       "at": "2026-08-21T20:12:48.536102+00:00",
       "title": "deepseek harness v0 1 1 released",
       "url": "reddit.com/r/LocalLLaMA/comments/1vugyfe/deepseek_harness_v011_released"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vuh7to": {
-      "at": "2026-08-21T17:19:01.959646+00:00",
-      "title": "nvidia avo got 100 on arc agi 3 it completed all 183 levels across all 25 public environments figuring out what to do with no instructions explicit rules or stated goals",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vuh7to/nvidia_avo_got_100_on_arcagi3_it_completed_all"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vukf57": {
       "at": "2026-08-22T14:10:47.643261+00:00",
@@ -24610,6 +24600,11 @@
       "title": "the future of computing is a conversation kwindla hultman kramer deepgram",
       "url": "latent.space/p/dailygram"
     },
+    "rss:urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193": {
+      "at": "2027-01-01T03:49:02.505613+00:00",
+      "title": "creating luck and latent space ft gergely orosz and 2026 greatest hits year in review",
+      "url": "latent.space/p/2026-recap"
+    },
     "rss:urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d": {
       "at": "2026-12-05T04:22:52.951425+00:00",
       "title": "ainews anthropic joins openai and mai to shows its pretraining curve",
@@ -24910,6 +24905,11 @@
       "title": "how stanford teaches ai native engineering mihail eric monaco",
       "url": "latent.space/p/cs146s"
     },
+    "rss:urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f": {
+      "at": "2027-01-01T03:49:02.505524+00:00",
+      "title": "ainews grok 5 beats neon puts spacexsi back on the frontier 3 overall 1 in knowledge work and ai research",
+      "url": "latent.space/p/ainews-grok-5"
+    },
     "rss:urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d": {
       "at": "2026-12-07T01:52:44.807517+00:00",
       "title": "the case for ai systems engineering",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2026-12-31T20:55:48.723867+00:00",
+  "updated_at": "2027-01-01T03:49:02.507910+00:00",
   "version": 2
 }
