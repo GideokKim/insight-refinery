@@ -520,6 +520,11 @@
       "title": "when ai can outthink us what still makes humans special",
       "url": "arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special"
     },
+    "rss:https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": {
+      "at": "2027-01-01T13:40:08.684947+00:00",
+      "title": "physical ai s big year came with warning signs of a possible slowdown",
+      "url": "arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing"
+    },
     "rss:https://arstechnica.com/apple/2026/08/with-new-mac-studio-and-mac-mini-apple-leans-hard-into-local-ai-inference/": {
       "at": "2026-08-25T14:38:26.133930+00:00",
       "title": "apple s new desktop computers are designed specifically for local ai development",
@@ -5570,6 +5575,11 @@
       "title": "sri lankan academy trains hundreds to flood britain with ai generated hate",
       "url": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
     },
+    "rss:https://news.ycombinator.com/item?id=51137617": {
+      "at": "2027-01-01T13:40:08.684898+00:00",
+      "title": "google treated consent as a speed bump in the ai race a 1b miscalculation",
+      "url": "theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+    },
     "rss:https://news.ycombinator.com/item?id=51139415": {
       "at": "2027-01-01T03:49:02.505592+00:00",
       "title": "honest errors or fraud ai audits of scientific papers raise host of questions",
@@ -9244,11 +9254,6 @@
       "at": "2026-08-21T23:14:09.859723+00:00",
       "title": "anthropic s opus 4 6 is a smut machine",
       "url": "techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine"
-    },
-    "rss:https://techcrunch.com/?p=3155284": {
-      "at": "2026-08-21T20:12:48.536064+00:00",
-      "title": "nvidia just showed that the harness not the ai model is now the real hero",
-      "url": "techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero"
     },
     "rss:https://techcrunch.com/?p=3155518": {
       "at": "2026-08-22T17:10:29.602182+00:00",
@@ -15294,11 +15299,6 @@
       "at": "2026-08-22T11:10:21.448548+00:00",
       "title": "buying a v100 older nvidia gpu run this to check for older memory issues",
       "url": "reddit.com/r/LocalLLaMA/comments/1vuf4pb/buying_a_v100older_nvidia_gpu_run_this_to_check"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vugyfe": {
-      "at": "2026-08-21T20:12:48.536102+00:00",
-      "title": "deepseek harness v0 1 1 released",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vugyfe/deepseek_harness_v011_released"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vukf57": {
       "at": "2026-08-22T14:10:47.643261+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2027-01-01T03:49:02.507910+00:00",
+  "updated_at": "2027-01-01T13:40:08.687644+00:00",
   "version": 2
 }
