@@ -9215,6 +9215,11 @@
       "title": "quoting ben collins",
       "url": "simonwillison.net/2027/Jan/1/ben-collins"
     },
+    "rss:https://simonwillison.net/2027/Jan/2/trivial/": {
+      "at": "2027-01-02T12:14:19.408684+00:00",
+      "title": "no more trivial problems",
+      "url": "simonwillison.net/2027/Jan/2/trivial"
+    },
     "rss:https://techcrunch.com/?p=2942343": {
       "at": "2026-12-29T21:12:54.542713+00:00",
       "title": "nvidia s biggest startup bets since 2023 from ai labs to robots",
@@ -9284,11 +9289,6 @@
       "at": "2026-08-22T20:10:21.608501+00:00",
       "title": "inherent founded by deepmind alumni says its ai teammate just outperformed anthropic and openai at replicating research",
       "url": "techcrunch.com/2026/08/22/inherent-founded-by-deepmind-alumni-says-its-ai-teammate-just-outperformed-anthropic-and-openai-at-replicating-research"
-    },
-    "rss:https://techcrunch.com/?p=3155131": {
-      "at": "2026-08-21T23:14:09.859723+00:00",
-      "title": "anthropic s opus 4 6 is a smut machine",
-      "url": "techcrunch.com/2026/08/21/anthropics-opus-4-6-is-a-smut-machine"
     },
     "rss:https://techcrunch.com/?p=3155518": {
       "at": "2026-08-22T17:10:29.602182+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2027-01-02T03:30:05.024975+00:00",
+  "updated_at": "2027-01-02T12:14:19.412065+00:00",
   "version": 2
 }
