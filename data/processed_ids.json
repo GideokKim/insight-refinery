@@ -5595,6 +5595,11 @@
       "title": "ask hn what career will you switch to when ai replaces developers",
       "url": "news.ycombinator.com/item?id=51146328"
     },
+    "rss:https://news.ycombinator.com/item?id=51147014": {
+      "at": "2027-01-02T03:30:05.022590+00:00",
+      "title": "ask hn what tools are you using to avoid ai lock in",
+      "url": "news.ycombinator.com/item?id=51147014"
+    },
     "rss:https://news.ycombinator.com/item?id=51147543": {
       "at": "2027-01-01T21:20:26.973274+00:00",
       "title": "silicon valley s obsession with ai looks a lot like religion 2024",
@@ -5604,6 +5609,16 @@
       "at": "2027-01-01T21:20:26.973262+00:00",
       "title": "the frustrations of show hn in the ai age",
       "url": "timjansen.id/p/feed/post/21"
+    },
+    "rss:https://news.ycombinator.com/item?id=51148392": {
+      "at": "2027-01-02T03:30:05.022611+00:00",
+      "title": "crusader kings iii and ai use",
+      "url": "forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809"
+    },
+    "rss:https://news.ycombinator.com/item?id=51152038": {
+      "at": "2027-01-02T03:30:05.022578+00:00",
+      "title": "detecting speech without ai in just 18 kib of c",
+      "url": "arxiv.org/abs/2612.49265"
     },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
@@ -9189,6 +9204,11 @@
       "at": "2026-09-09T00:48:36.623998+00:00",
       "title": "quoting terence tao",
       "url": "simonwillison.net/2026/Sep/9/terence-tao"
+    },
+    "rss:https://simonwillison.net/2027/Jan/1/2026-in-llms/": {
+      "at": "2027-01-02T03:30:05.022532+00:00",
+      "title": "2026 in llms the year of tools in a loop",
+      "url": "simonwillison.net/2027/Jan/1/2026-in-llms"
     },
     "rss:https://simonwillison.net/2027/Jan/1/ben-collins/": {
       "at": "2027-01-01T03:49:02.505624+00:00",
@@ -15284,16 +15304,6 @@
       "at": "2026-08-31T21:43:04.495318+00:00",
       "title": "gigapath flash and gigatime flash toward population scale discovery with efficient pathology foundation models",
       "url": "microsoft.com/en-us/research/blog/gigapath-flash-and-gigatime-flash-toward-population-scale-discovery-with-efficient-pathology-foundation-models"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu620d": {
-      "at": "2026-08-21T20:12:48.536185+00:00",
-      "title": "new stealth model ox alpha look like glm or mimo new model",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu620d/new_stealth_model_ox_alpha_look_like_glm_or_mimo"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vu8n8i": {
-      "at": "2026-08-21T20:12:48.536197+00:00",
-      "title": "new stealth model on openrouter ox alph",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vu8n8i/new_stealth_model_on_openrouter_ox_alph"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vubpn4": {
       "at": "2026-08-22T05:16:30.556530+00:00",
@@ -23805,11 +23815,6 @@
       "title": "i have a mid sized gpu cluster and was thinking about giving free compute d",
       "url": "reddit.com/r/MachineLearning/comments/1vulefc/i_have_a_midsized_gpu_cluster_and_was_thinking"
     },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vulfei": {
-      "at": "2026-08-21T23:14:09.859696+00:00",
-      "title": "does telling an llm to be concise actually save you money we measured it across 9 models compressing the output can save you money and keep accuracy compressing the input prompt does not r",
-      "url": "reddit.com/r/MachineLearning/comments/1vulfei/does_telling_an_llm_to_be_concise_actually_save"
-    },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vuloyq": {
       "at": "2026-08-21T23:14:09.859853+00:00",
       "title": "research internship at msr d",
@@ -23839,11 +23844,6 @@
       "at": "2026-08-21T23:14:09.859805+00:00",
       "title": "hybrid collaborative filtering recommendation system for judging and suggesting books based on their covers p",
       "url": "reddit.com/r/MachineLearning/comments/1vus26i/hybrid_collaborative_filtering_recommendation"
-    },
-    "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vut9wm": {
-      "at": "2026-08-21T23:14:09.859651+00:00",
-      "title": "on prem mlops in a hospital advice needed for production monitoring of self built and vendor models d",
-      "url": "reddit.com/r/MachineLearning/comments/1vut9wm/onprem_mlops_in_a_hospital_advice_needed_for"
     },
     "rss:https://www.reddit.com/r/MachineLearning/top/t3_1vv2nkh": {
       "at": "2026-08-22T23:10:13.749483+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2027-01-01T21:20:26.975234+00:00",
+  "updated_at": "2027-01-02T03:30:05.024975+00:00",
   "version": 2
 }

@@ -1,28 +1,5 @@
 {
   "version": 1,
-  "last_sent_at": "2027-01-01T03:48:59.992835+00:00",
-  "items": [
-    {
-      "raw": {
-        "source": "Hacker News (AI)",
-        "source_type": "rss",
-        "external_id": "https://news.ycombinator.com/item?id=51137617",
-        "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-        "author": "billybuckwheat",
-        "published_at": "2026-12-31T19:27:22+00:00"
-      },
-      "insight": {
-        "title_ko": "구글의 AI 경쟁 속 동의 절차 무시 논란",
-        "summary_ko": [
-          "구글이 AI 개발 경쟁 과정에서 사용자 동의 절차를 속도 방해물로 취급하며 무시했다는 보도가 나왔다.",
-          "이번 사안은 AI 데이터 수집과 저작권 및 프라이버시 동의 문제에 있어 큰 재정적 손실을 야기할 수 있다.",
-          "실무자들은 AI 학습 데이터 수집 시 법적 기준과 동의 절차 준수의 중요성을 재인식해야 한다."
-        ],
-        "category": "Policy",
-        "importance": 4
-      },
-      "provider": "gemini"
-    }
-  ]
+  "last_sent_at": "2027-01-02T03:30:03.632641+00:00",
+  "items": []
 }
