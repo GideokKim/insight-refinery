@@ -5620,6 +5620,11 @@
       "title": "detecting speech without ai in just 18 kib of c",
       "url": "arxiv.org/abs/2612.49265"
     },
+    "rss:https://news.ycombinator.com/item?id=51161766": {
+      "at": "2027-01-02T19:27:25.030844+00:00",
+      "title": "ai doesn t seem to have lifted productivity",
+      "url": "economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity"
+    },
     "rss:https://openai.com/ads/customers/flipsnack": {
       "at": "2026-11-06T03:27:37.209494+00:00",
       "title": "flipsnack grows product signups with conversion optimization",
@@ -9299,11 +9304,6 @@
       "at": "2026-08-23T17:11:20.168556+00:00",
       "title": "is it legal to train ai models on copyrighted books it s complicated",
       "url": "techcrunch.com/2026/08/23/is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated"
-    },
-    "rss:https://techcrunch.com/?p=3155585": {
-      "at": "2026-08-21T23:14:09.859745+00:00",
-      "title": "nvidia partners with data center developer cloverleaf",
-      "url": "techcrunch.com/2026/08/21/nvidia-partners-with-data-center-developer-cloverleaf"
     },
     "rss:https://techcrunch.com/?p=3155800": {
       "at": "2026-08-24T20:16:52.945167+00:00",
@@ -14625,6 +14625,16 @@
       "title": "ai is coming up with math that even experts find strange",
       "url": "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
     },
+    "rss:https://techcrunch.com/?p=3204006": {
+      "at": "2027-01-02T19:27:25.030923+00:00",
+      "title": "a bad week for anthropic and privacy",
+      "url": "techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy"
+    },
+    "rss:https://techcrunch.com/?p=3204009": {
+      "at": "2027-01-02T19:27:25.030894+00:00",
+      "title": "xbox ceo says 2027 will be a year when gaming advances superintelligence",
+      "url": "techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence"
+    },
     "rss:https://techcrunch.com/?post_type=tc_podcast&p=3160051": {
       "at": "2026-09-02T17:30:27.096443+00:00",
       "title": "we re dangerously close to dead internet theory says pangram s ceo",
@@ -15339,16 +15349,6 @@
       "at": "2026-08-22T20:10:21.608547+00:00",
       "title": "i feel like i finally graduated",
       "url": "reddit.com/r/LocalLLaMA/comments/1vurjwc/i_feel_like_i_finally_graduated"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vus4ko": {
-      "at": "2026-08-21T23:14:09.859772+00:00",
-      "title": "qwen 3 8 low and medium are goated",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vus4ko/qwen_38_low_and_medium_are_goated"
-    },
-    "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vusds8": {
-      "at": "2026-08-21T23:14:09.859759+00:00",
-      "title": "qwen3 8 27b different thinking levels",
-      "url": "reddit.com/r/LocalLLaMA/comments/1vusds8/qwen3827b_different_thinking_levels"
     },
     "rss:https://www.reddit.com/r/LocalLLaMA/top/t3_1vuvx0t": {
       "at": "2026-08-22T02:44:45.989326+00:00",
@@ -25001,6 +25001,6 @@
       "url": "latent.space/p/time-travel"
     }
   },
-  "updated_at": "2027-01-02T12:14:19.412065+00:00",
+  "updated_at": "2027-01-02T19:27:25.034487+00:00",
   "version": 2
 }

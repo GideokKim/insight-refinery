@@ -1,5 +1,28 @@
 {
   "version": 1,
   "last_sent_at": "2027-01-02T03:30:03.632641+00:00",
-  "items": []
+  "items": [
+    {
+      "raw": {
+        "source": "Hacker News (AI)",
+        "source_type": "rss",
+        "external_id": "https://news.ycombinator.com/item?id=51161766",
+        "title": "AI doesn't seem to have lifted productivity",
+        "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+        "author": "michaelchisari",
+        "published_at": "2027-01-02T16:32:42+00:00"
+      },
+      "insight": {
+        "title_ko": "AI 도입의 생산성 향상 효과에 대한 분석",
+        "summary_ko": [
+          "최근 경제 분석에 따르면 AI 기술이 아직 거시 경제적 차원의 생산성 향상으로 이어지지 않았다는 지적이 제기되었습니다.",
+          "이 기사는 AI가 기업과 산업 전반에 미치는 실제 경제적 영향과 기대치 사이의 간극을 다루고 있습니다.",
+          "실무자와 연구자들은 AI 도입의 실질적인 투자 대비 효과와 생산성 정체 원인을 재검토할 필요가 있습니다."
+        ],
+        "category": "Industry",
+        "importance": 4
+      },
+      "provider": "gemini"
+    }
+  ]
 }
